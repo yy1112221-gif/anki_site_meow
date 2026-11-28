@@ -1,14 +1,15 @@
 {
- "updated": "2026-11-27T22:14:33.060725Z",
+ "updated": "2026-11-28T22:03:52.236565Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
    "n": 35,
    "src": [
+    "bing_news",
     "google_news"
    ],
-   "s": 37,
+   "s": 39,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -18,22 +19,43 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 50
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 49
   },
   {
-   "t": "delulu",
-   "n": 4,
+   "t": "aura farming",
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 8,
+   "s": 7,
+   "first": "2026-11-24",
+   "def": [
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma"
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
+    "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
+   ],
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 11
+  },
+  {
+   "t": "delulu",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
    "first": "2026-11-18",
    "def": [
-    "Delusional",
-    "Delusion ; delusional attitudes or thoughts",
-    "Another term that the government now recognises as an acronym for delusions is \"Delulu.\" It refers to someone believing things that are unrealistic, often out of choice."
+    "If someone calls you \"delulu,\" what does that mean?",
+    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?",
+    "Delusional"
    ],
    "ex": [
     "\"If being delulu is wrong, I don't want to be right.\"",
@@ -41,21 +63,20 @@
     "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
     "Meanwhile, words like Delulu are shortened versions of existing words."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 7
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 11
   },
   {
    "t": "clock it",
-   "n": 3,
+   "n": 2,
    "src": [
-    "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 4,
    "first": "2026-11-18",
    "def": [
-    "A congratulation of success",
     "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success",
     "A congratulation of success ."
    ],
    "ex": [
@@ -63,49 +84,25 @@
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 5
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 7
   },
   {
-   "t": "rizz",
+   "t": "crashing out",
    "n": 2,
    "src": [
     "bing_news"
    ],
    "s": 4,
-   "first": "2026-11-27",
-   "def": [
-    "To “rizz” someone means to charm or seduce them.",
-    "In contrast, unspoken rizz refers to the ability to exude charm without saying a word."
-   ],
+   "first": "2026-11-28",
+   "def": [],
    "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun.",
-    "Rizz is an ability to attract or flirt successfully with potential romantic interests."
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions.",
+    "Well, not literally — though, plenty of people actually are crashing out."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 22
-  },
-  {
-   "t": "sus",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-27",
-   "def": [
-    "\"Sus\" is the top slang word used by teens in 2023, with 62% of parents hearing it from their kids, and 65% understanding its meaning.",
-    "\"Sus\" as a noun also means \"suspect\" and is \"usually used to define someone or something that looks suspicious or untrustworthy,\" says the website."
-   ],
-   "ex": [
-    "Although Cooper wasn't aware of \"sus\" at the time, he was struck by its familiarity to students.",
-    "Misuse a slang word and you'll reveal yourself as an outsider, says Cooper.",
-    "\"You didn't text me back last night — you're acting sus.\""
-   ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 12
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 2
   },
   {
    "t": "zebi",
@@ -120,21 +117,8 @@
     "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
     "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 2
-  },
-  {
-   "t": "blue sweep",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 1
   },
   {
    "t": "friendslop",
@@ -148,12 +132,12 @@
     "Co-operative multi-player video games as a genre , typified by low-budget , low-cost indie games intended to motivate friend groups to purchase and play together"
    ],
    "ex": [
+    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics.",
     "So, sure: You could look at the crudeness of friendslop and deem it a deficiency.",
-    "The flaws, however, might be the precise thing that makes friendslop trustworthy and approachable as a genre.",
-    "Friendslop is chopped, and mogging is sigma.",
-    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics."
+    "Many friendslop games generate a new environment for each session.",
+    "The flaws, however, might be the precise thing that makes friendslop trustworthy and approachable as a genre."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 2
   },
   {
@@ -169,7 +153,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 1
   },
   {
@@ -187,7 +171,7 @@
     "In MobLand, the insult is not thrown casually.",
     "MobLand Episode 10, the season finale, is now streaming on Paramount+."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 5
   },
   {
@@ -206,20 +190,23 @@
    "ex": [
     "But often something simple can end up being ratioed as it goes unexpectedly viral."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 1
   },
   {
-   "t": "calling me unc",
+   "t": "senior high",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-11-22",
+   "first": "2026-11-28",
    "def": [],
-   "ex": [],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "ex": [
+    "I'm a senior high school student.",
+    "Are you a senior high school student?"
+   ],
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 1
   },
   {
@@ -241,29 +228,8 @@
     "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
     "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 11
-  },
-  {
-   "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
-   ],
-   "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !",
-    "But this community of enthusiasts also offers deep insights into human nature.",
-    "Their fresh and accessible translations remind us that love is both ever-changing and eternally essential to human life."
-   ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 2
   },
   {
    "t": "huss",
@@ -284,7 +250,7 @@
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
     "This meme might have been the final push that the term \"huss\" needed to go mainstream."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 19
   },
   {
@@ -299,7 +265,7 @@
     "What Does the 'Tante-Tante Code' Mean?"
    ],
    "ex": [],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 1
   },
   {
@@ -312,7 +278,7 @@
    "first": "2026-11-27",
    "def": [],
    "ex": [],
-   "at": "2026-11-27T22:14:33.060725Z",
+   "at": "2026-11-28T22:03:52.236565Z",
    "cue": 2
   },
   {
@@ -330,14 +296,94 @@
    "ex": [
     "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
     "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
-    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang.",
-    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox."
+    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
+    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
    ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 5
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 3
   },
   {
-   "t": "crashing out",
+   "t": "preppy",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-26",
+   "def": [
+    "Getty Images Share Add TODAY to Google We all know what \"preppy\" means — don't we?"
+   ],
+   "ex": [
+    "It was a snobbish club full of preppy airheads.",
+    "She had a posh accent, a private education, and a wardrobe of preppy clothes.",
+    "Alphas have tried to explain the 'new' definition of preppy on TikTok.",
+    "Like other fashion trends, many embrace the preppy look, while others find it unappealing."
+   ],
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 12
+  },
+  {
+   "t": "tweaking",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-28",
+   "def": [
+    "While the term originally had a muc...\",\"headline\":\"What Does ‘Tweaking’ Mean?",
+    "Like \"tweaking,\" the term \"LARPing\" evolved far beyond its original meaning online."
+   ],
+   "ex": [
+    "Today, \"tweaking\" can describe anything from overreacting to acting weird, awkward, emotional or intense.",
+    "Today, people often say things like \"bro is tweaking\" or \"I started tweaking\" in completely everyday situations.",
+    "As \"tweaking\" became common slang across the internet, the term also inspired several memes."
+   ],
+   "at": "2026-11-28T22:03:52.236565Z",
+   "cue": 15
+  },
+  {
+   "t": "rizz",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "shrek",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "atp",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "charismatic",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "gts",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "demure",
    "n": 1,
    "src": [
     "bing_news"
@@ -361,7 +407,23 @@
    "s": 3
   },
   {
-   "t": "or",
+   "t": "daddy cool",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "king",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "sus",
    "n": 1,
    "src": [
     "bing_news"
@@ -385,7 +447,7 @@
    "s": 3
   },
   {
-   "t": "fomo",
+   "t": "or",
    "n": 1,
    "src": [
     "bing_news"
@@ -393,12 +455,49 @@
    "s": 3
   },
   {
-   "t": "brain rot",
+   "t": "huzz",
    "n": 1,
    "src": [
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "unc",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "chopped",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "human",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
+   ],
+   "ex": [
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !",
+    "But this community of enthusiasts also offers deep insights into human nature.",
+    "Their fresh and accessible translations remind us that love is both ever-changing and eternally essential to human life."
+   ],
+   "at": "2026-11-27T22:14:33.060725Z",
+   "cue": 2
   },
   {
    "t": "maxxing",
@@ -437,88 +536,6 @@
    "cue": 11
   },
   {
-   "t": "chopped",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-25",
-   "def": [
-    "Chopped is slang for being unattractive and uncool.",
-    "\"Chopped\" is used to describe someone who's not looking their sharpest, while someone who has messed up is \"cooked.\"",
-    "So, what does \"chopped\" actually mean in slang?"
-   ],
-   "ex": [
-    "\"Chopped ,\" at number seven, is a synonym for something that is ugly, undesirable or unattractive.",
-    "Chopped is believed to have roots in African American English and culture.",
-    "Recently, chopped has popped up in tween vocabulary and in online spaces like Reddit, TikTok and X.",
-    "\"I look chopped in this picture.\" — A self-deprecating way of saying the photo is unflattering."
-   ],
-   "at": "2026-11-26T22:16:01.948698Z",
-   "cue": 5
-  },
-  {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-21",
-   "def": [
-    "Old; old-fashioned; out-of-touch; no longer versed in or relevant to current youth culture; or acting older than their age",
-    "Clipping of uncle",
-    "Curious about the meaning behind the TikTok slang term “unc” ?"
-   ],
-   "ex": [
-    "The use of “unc” on TikTok often conveys both humor and lighthearted criticism.",
-    "If you're wondering this, you probably are \\\"unc\\\"—but that may not be a bad thing.",
-    "“Unc” also has roots in broader cultural contexts, particularly within AAVE, where it traditionally referred to actual family members."
-   ],
-   "at": "2026-11-26T22:16:01.948698Z",
-   "cue": 6
-  },
-  {
-   "t": "preppy",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-26",
-   "def": [],
-   "ex": [
-    "It was a snobbish club full of preppy airheads.",
-    "She had a posh accent, a private education, and a wardrobe of preppy clothes.",
-    "Alphas have tried to explain the 'new' definition of preppy on TikTok.",
-    "Like other fashion trends, many embrace the preppy look, while others find it unappealing."
-   ],
-   "at": "2026-11-26T22:16:01.948698Z",
-   "cue": 8
-  },
-  {
-   "t": "shrek",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-26",
-   "def": [
-    "This time, though, people are referencing Shrek to refer to something a little toxic in the dating world.",
-    "One student shared, \"I've never heard of the term getting Shrek'n, but I mean, I think I've seen it firsthand.\""
-   ],
-   "ex": [
-    "\"Shrek\" means \"fear\" in Yiddish.",
-    "Welcome back to Shrek's swamp.",
-    "Overall, the students seemed to agree that while \"Shrek'n\" is currently popular, it may not have lasting power in everyday language.",
-    "The conversation also touched on the concept of \\\"getting Shrek'n,\\\" which refers to attempting to date down but still facing rejection."
-   ],
-   "at": "2026-11-26T22:16:01.948698Z",
-   "cue": 2
-  },
-  {
    "t": "firewave",
    "n": 1,
    "src": [
@@ -552,26 +569,6 @@
    ],
    "at": "2026-11-25T22:16:05.111463Z",
    "cue": 1
-  },
-  {
-   "t": "aura farming",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-24",
-   "def": [
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma"
-   ],
-   "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
-    "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
-   ],
-   "at": "2026-11-24T22:15:26.468142Z",
-   "cue": 8
   },
   {
    "t": "looksmaxxing",
