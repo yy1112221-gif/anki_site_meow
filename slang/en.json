@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28T22:03:52.236565Z",
+ "updated": "2026-11-29T22:07:26.919836Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 35,
+   "n": 44,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 39,
+   "s": 48,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -19,17 +19,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 49
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 61
   },
   {
    "t": "aura farming",
-   "n": 3,
+   "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 8,
    "first": "2026-11-24",
    "def": [
     "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
@@ -40,39 +40,17 @@
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
     "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 11
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 12
   },
   {
-   "t": "delulu",
-   "n": 2,
+   "t": "clock it",
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 6,
-   "first": "2026-11-18",
-   "def": [
-    "If someone calls you \"delulu,\" what does that mean?",
-    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?",
-    "Delusional"
-   ],
-   "ex": [
-    "\"If being delulu is wrong, I don't want to be right.\"",
-    "Within online spaces, using \"delulu\" to describe someone means they have unrealistic ideas about their interest.",
-    "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
-    "Meanwhile, words like Delulu are shortened versions of existing words."
-   ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 11
-  },
-  {
-   "t": "clock it",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
+   "s": 7,
    "first": "2026-11-18",
    "def": [
     "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
@@ -84,8 +62,93 @@
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 7
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 5
+  },
+  {
+   "t": "delulu",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-11-18",
+   "def": [
+    "Another term that the government now recognises as an acronym for delusions is \"Delulu.\" It refers to someone believing things that are unrealistic, often out of choice.",
+    "If someone calls you \"delulu,\" what does that mean?",
+    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?"
+   ],
+   "ex": [
+    "\"If being delulu is wrong, I don't want to be right.\"",
+    "Within online spaces, using \"delulu\" to describe someone means they have unrealistic ideas about their interest.",
+    "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
+    "Meanwhile, words like Delulu are shortened versions of existing words."
+   ],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 5
+  },
+  {
+   "t": "friendslop",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-23",
+   "def": [
+    "Co-operative multi-player video games as a genre , typified by low-budget , low-cost indie games intended to motivate friend groups to purchase and play together"
+   ],
+   "ex": [
+    "Friendslop is chopped, and mogging is sigma.",
+    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics.",
+    "So, sure: You could look at the crudeness of friendslop and deem it a deficiency.",
+    "Many friendslop games generate a new environment for each session."
+   ],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 3
+  },
+  {
+   "t": "human",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
+   ],
+   "ex": [
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !",
+    "But this community of enthusiasts also offers deep insights into human nature.",
+    "Their fresh and accessible translations remind us that love is both ever-changing and eternally essential to human life."
+   ],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 3
+  },
+  {
+   "t": "code rot",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
+   ],
+   "ex": [
+    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
+    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
+    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
+    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
+   ],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 4
   },
   {
    "t": "crashing out",
@@ -101,7 +164,7 @@
     "For some, “crashing out” can be a liberating release of pent-up emotions.",
     "Well, not literally — though, plenty of people actually are crashing out."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 2
   },
   {
@@ -117,27 +180,37 @@
     "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
     "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 2
   },
   {
-   "t": "friendslop",
+   "t": "blue sweep",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-11-23",
+   "first": "2026-11-29",
+   "def": [],
+   "ex": [],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 1
+  },
+  {
+   "t": "firewave",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-22",
    "def": [
-    "Co-operative multi-player video games as a genre , typified by low-budget , low-cost indie games intended to motivate friend groups to purchase and play together"
+    "The occurrence of multiple urban wildfires as a result of prolonged hot and dry weather"
    ],
    "ex": [
-    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics.",
-    "So, sure: You could look at the crudeness of friendslop and deem it a deficiency.",
-    "Many friendslop games generate a new environment for each session.",
-    "The flaws, however, might be the precise thing that makes friendslop trustworthy and approachable as a genre."
+    "Other shortlisted words included “firewave”, “ghost jobs” and “carspreading”."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 2
   },
   {
@@ -153,7 +226,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 1
   },
   {
@@ -171,7 +244,7 @@
     "In MobLand, the insult is not thrown casually.",
     "MobLand Episode 10, the season finale, is now streaming on Paramount+."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 5
   },
   {
@@ -183,15 +256,36 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "‘Ratioed’ means that a tweet or post gets more replies than likes.",
     "Modified or multiplied by a ratio",
-    "Having significantly more replies than retweets or likes , indicating a general dislike by the public",
-    "‘Ratioed’ means that a tweet or post gets more replies than likes."
+    "Having significantly more replies than retweets or likes , indicating a general dislike by the public"
    ],
    "ex": [
     "But often something simple can end up being ratioed as it goes unexpectedly viral."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 1
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 2
+  },
+  {
+   "t": "maxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Find out what \\\"maxxing\\\" means, where it originated, and how it's used in everyday language.",
+    "In 2026, \"maxxing\" describes any area in which someone is putting in significant effort to improve."
+   ],
+   "ex": [
+    "Someone dedicated to improving their finances and growing their wealth might be money-maxxing.",
+    "Are you reading this article for fun, or are you knowledge-maxxing?",
+    "A person who spends the entire day in bed, barely moving, could be described as nothing-maxxing.",
+    "Are you mogging or maxxing?"
+   ],
+   "at": "2026-11-29T22:07:26.919836Z",
+   "cue": 10
   },
   {
    "t": "senior high",
@@ -206,7 +300,7 @@
     "I'm a senior high school student.",
     "Are you a senior high school student?"
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 1
   },
   {
@@ -225,10 +319,10 @@
    "ex": [
     "Skibidi we put the rhythm to the 'tism!",
     "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome .",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?"
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 11
   },
   {
@@ -250,7 +344,7 @@
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
     "This meme might have been the final push that the term \"huss\" needed to go mainstream."
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
+   "at": "2026-11-29T22:07:26.919836Z",
    "cue": 19
   },
   {
@@ -259,14 +353,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "What Does the 'Tante-Tante Code' Mean?"
-   ],
-   "ex": [],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "get clapped",
@@ -274,53 +361,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-11-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 2
-  },
-  {
-   "t": "code rot",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
-   ],
-   "ex": [
-    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
-    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
-    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
-    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
-   ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 3
-  },
-  {
-   "t": "preppy",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-26",
-   "def": [
-    "Getty Images Share Add TODAY to Google We all know what \"preppy\" means — don't we?"
-   ],
-   "ex": [
-    "It was a snobbish club full of preppy airheads.",
-    "She had a posh accent, a private education, and a wardrobe of preppy clothes.",
-    "Alphas have tried to explain the 'new' definition of preppy on TikTok.",
-    "Like other fashion trends, many embrace the preppy look, while others find it unappealing."
-   ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 12
+   "s": 3
   },
   {
    "t": "tweaking",
@@ -328,19 +369,39 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-11-28",
-   "def": [
-    "While the term originally had a muc...\",\"headline\":\"What Does ‘Tweaking’ Mean?",
-    "Like \"tweaking,\" the term \"LARPing\" evolved far beyond its original meaning online."
+   "s": 3
+  },
+  {
+   "t": "preppy",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
-   "ex": [
-    "Today, \"tweaking\" can describe anything from overreacting to acting weird, awkward, emotional or intense.",
-    "Today, people often say things like \"bro is tweaking\" or \"I started tweaking\" in completely everyday situations.",
-    "As \"tweaking\" became common slang across the internet, the term also inspired several memes."
+   "s": 3
+  },
+  {
+   "t": "shrek",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
-   "at": "2026-11-28T22:03:52.236565Z",
-   "cue": 15
+   "s": 3
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "rizz",
@@ -351,7 +412,7 @@
    "s": 3
   },
   {
-   "t": "shrek",
+   "t": "ijbol",
    "n": 1,
    "src": [
     "bing_news"
@@ -375,14 +436,6 @@
    "s": 3
   },
   {
-   "t": "gts",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "demure",
    "n": 1,
    "src": [
@@ -391,39 +444,7 @@
    "s": 3
   },
   {
-   "t": "meroi",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "choberigu",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "daddy cool",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "king",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
+   "t": "or",
    "n": 1,
    "src": [
     "bing_news"
@@ -447,7 +468,7 @@
    "s": 3
   },
   {
-   "t": "or",
+   "t": "daddy cool",
    "n": 1,
    "src": [
     "bing_news"
@@ -455,7 +476,7 @@
    "s": 3
   },
   {
-   "t": "huzz",
+   "t": "king",
    "n": 1,
    "src": [
     "bing_news"
@@ -463,7 +484,7 @@
    "s": 3
   },
   {
-   "t": "unc",
+   "t": "fomo",
    "n": 1,
    "src": [
     "bing_news"
@@ -477,42 +498,6 @@
     "bing_news"
    ],
    "s": 3
-  },
-  {
-   "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
-   ],
-   "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !",
-    "But this community of enthusiasts also offers deep insights into human nature.",
-    "Their fresh and accessible translations remind us that love is both ever-changing and eternally essential to human life."
-   ],
-   "at": "2026-11-27T22:14:33.060725Z",
-   "cue": 2
-  },
-  {
-   "t": "maxxing",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [],
-   "ex": [
-    "Are you mogging or maxxing?"
-   ],
-   "at": "2026-11-26T22:16:01.948698Z",
-   "cue": 3
   },
   {
    "t": "bruh",
@@ -534,23 +519,6 @@
    ],
    "at": "2026-11-26T22:16:01.948698Z",
    "cue": 11
-  },
-  {
-   "t": "firewave",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-22",
-   "def": [
-    "The occurrence of multiple urban wildfires as a result of prolonged hot and dry weather"
-   ],
-   "ex": [
-    "Other shortlisted words included “firewave”, “ghost jobs” and “carspreading”."
-   ],
-   "at": "2026-11-25T22:16:05.111463Z",
-   "cue": 2
   },
   {
    "t": "pressed",
