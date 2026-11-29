@@ -111,6 +111,7 @@ mark{background:transparent;color:var(--rust);border-bottom:2px solid var(--rust
 .feedback.ok{background:var(--good-soft)} .feedback.ok strong{color:var(--good)}
 .feedback.no{background:var(--bad-soft)} .feedback.no strong{color:var(--bad)}
 .feedback.meh{background:var(--warn-soft)} .feedback.meh strong{color:var(--warn)}
+.feedback.ok>.fbh strong::before{content:"✓ "} .feedback.no>.fbh strong::before{content:"✗ "} .feedback.meh>.fbh strong::before{content:"△ "}
 .progress{height:14px;background:repeating-linear-gradient(90deg, var(--muted) 0 1px, transparent 1px 7px);opacity:.9;border-radius:0;overflow:visible;position:relative;-webkit-mask:linear-gradient(#000,#000);}
 .progress::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--muted)}
 .progress i{display:block;height:100%;background:linear-gradient(90deg, color-mix(in srgb, var(--rust) 16%, transparent), color-mix(in srgb, var(--rust) 16%, transparent));border-right:2px solid var(--rust);transition:width .25s;min-width:2px}
@@ -1476,6 +1477,9 @@ const NM_EXT = { cat_jpop:"gif", listen_airpods:"gif", load_run:"gif", load_done
 const icCat = (n, cls) => `<img class="ic-cat${cls ? " " + cls : ""}" src="${NM_BASE}ic/${n}.svg" alt="" decoding="async">`;
 const nm = (name, px) => `<img class="nm" src="${NM_BASE}melt/cat_${CAT_OF[name] || "ask"}.svg" width="${Math.round(px*1.36)}" height="${px}" alt="" decoding="async">`;
 const say = (name, text, big) => `<div class="say${big ? " big" : ""}">${nm(name, big ? 128 : 64)}<div class="bubble">${text}</div></div>`;
+/* 빈칸: 스크린리더엔 「빈칸」으로, 채우면 그 이름을 지워 들어간 글자를 읽게 (R1-7-4) */
+const blankHTML = () => `<span class="blank" role="img" aria-label="${S.meta.settings.ui === "ja" ? "空欄" : "빈칸"}">____</span>`;
+const blankFill = (el, txt) => { el.removeAttribute("role"); el.removeAttribute("aria-label"); el.textContent = txt; };
 const fbh = (name, text) => `<div class="fbh">${nm(name, 64)}<strong>${text}</strong></div>`;
 const MODE_NM = { meaning:"st_default", scriptNew:"st_love", script:"cat_jpop", study:"cat_jpop", pick:"st_default", trap:"st_default", juku:"st_love", frame:"st_default", cloze:"st_default", recall:"st_listening", write:"st_default", speak:"listen_airpods" };
 const LEECH = 3;
@@ -1739,13 +1743,13 @@ function clozeParts(c, loose){
 function clozeLeak(low, lf, i){ if(!lf) return false; const lat = /^[\p{Script=Latin}]/u.test(lf);
   for(let j = low.indexOf(lf); j >= 0; j = low.indexOf(lf, j + 1)){ if(j === i) continue; if(!lat || !RX_LAT.test(low[j - 1] || "")) return true; }
   return false; }
-function tokHTML(text, hlFrom, hlTo){
-  const out = []; const re = /[\p{L}\p{M}][\p{L}\p{M}'’\-]*/gu; let last = 0, m;
+function tokHTML(text, hlFrom, hlTo, lang){
+  const out = []; const re = /[\p{L}\p{M}][\p{L}\p{M}'’\-]*/gu; let last = 0, m; const la = esc(lang || (S.meta && S.meta.settings && S.meta.settings.lang) || "");   // 스크린리더가 학습 언어 발음으로 읽게 (R1-7-4)
   text = String(text || "");
   while((m = re.exec(text))){
     out.push(esc(text.slice(last, m.index)));
     const hl = hlFrom != null && m.index < hlTo && m.index + m[0].length > hlFrom;
-    out.push(`<span class="tok${hl ? " hl" : ""}" role="button" tabindex="0" data-w="${esc(m[0])}">${esc(m[0])}</span>`);
+    out.push(`<span class="tok${hl ? " hl" : ""}" role="button" tabindex="0"${la ? ` lang="${la}"` : ""} data-w="${esc(m[0])}">${esc(m[0])}</span>`);
     last = m.index + m[0].length;
   }
   out.push(esc(text.slice(last)));
@@ -1756,7 +1760,7 @@ function siblings(c){
   const sib = Object.values(S.cards).filter(o => o.group === c.group && o.id !== c.id && (o.lang||"es") !== (c.lang||"es"));
   return sib.length ? `<span class="sib">${sib.map(o => `${FLAGS[o.lang||"es"] || ""} ${esc(o.word)}`).join(" · ")}</span>` : "";
 }
-function highlight(c){ const p = clozeParts(c); return p ? tokHTML(c.example, p.before.length, p.before.length + p.answer.length) : tokHTML(c.example); }
+function highlight(c){ const p = clozeParts(c); return p ? tokHTML(c.example, p.before.length, p.before.length + p.answer.length, c.lang) : tokHTML(c.example, null, null, c.lang); }
 function hlText(text, form){ if(!form) return esc(text); const i = stripAcc(text.toLowerCase()).indexOf(stripAcc(form.toLowerCase())); if(i < 0) return esc(text); return esc(text.slice(0,i)) + "<mark>" + esc(text.slice(i, i+form.length)) + "</mark>" + esc(text.slice(i+form.length)); }
 function check(input, target){
   const a = norm(input), b = norm(target);
@@ -2879,7 +2883,7 @@ function micHelp(){ track("mic_denied"); const ja = S.meta.settings.ui === "ja",
 /* 入力式の問題（推測・穴埋め・意味から書く）共通：間違えたら答えを見せて書き写させる */
 function askTyped(c, mode, promptHTML, target, isGuess){
   const box = $("#sessionBox"), x = t();
-  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb"></div></div><div class="dock">
+  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb" role="status" aria-live="polite"></div></div><div class="dock">
     <form id="ansForm" autocomplete="off" class="ansrow"><input type="text" id="ans" class="answer" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${isGuess ? x.guessType : x.answerPh}" aria-label="${x.answer}" enterkeyhint="go"><button class="btn primary" type="button" id="chk">${isGuess ? x.guessBtn : x.check}</button></form>
     ${kbdHTML()}
     <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${isGuess ? x.guessSkip : x.idk}</button></div></div>`;
@@ -2888,7 +2892,7 @@ function askTyped(c, mode, promptHTML, target, isGuess){
   const blank = box.querySelector(".stage .blank");
   // 答えは問題の空欄にそのまま入れる。フィードバックには「単語・意味」だけ（例文は上に出ているので繰り返さない）
   const answerBlock = () => `<span class="fb-answer">${esc(target)}${norm(target) !== norm(c.word) ? ` <span class="fb-base">${x.baseForm} ${esc(c.word)}</span>` : ""}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${siblings(c)}${!blank && c.example ? `<span class="fb-ex">${highlight(c)}</span><span class="fb-mean">${esc(trShow(c))}</span>` : ""}${c.from ? `<span class="fb-from">${esc(frt().from(c.from))}</span>` : ""}${explHTML(c)}`;
-  const fillBlank = ok => { if(blank){ blank.textContent = target; blank.classList.add("filled", ok ? "ok" : "no"); } };
+  const fillBlank = ok => { if(blank){ blankFill(blank, target); blank.classList.add("filled", ok ? "ok" : "no"); } };
   const showFb = () => { const fb = $("#fb"), st = box.querySelector(".stage"); if(!fb || !st) return;   // 入りきるなら問題文が見える一番上のまま。入らないときだけ必要な分だけ動かす
     requestAnimationFrame(() => { if(st.scrollHeight - st.clientHeight <= 4) st.scrollTop = 0; else fb.scrollIntoView({ block: "nearest", behavior: "smooth" }); }); };
   const finish = ok => settleItem(isGuess ? true : ok);
@@ -2945,7 +2949,15 @@ function meaningMatch(input, meaning){ const nn = v => norm(v).replace(/[~〜…
   const fn = m => MM_FN.test(m) || !stem(m);   // 기능 조각만인 것
   const tails = raw.map(r => nn(String(r).trim().split(/\s+/).pop() || "")).filter(m => m.length >= 2 && !fn(m));
   const alts = full.filter(m => !fn(m)).concat(tails); if(!alts.length || fn(a)) return false;
-  return alts.some(m => m === a || stem(m) === stem(a) || (a.length >= 2 && (m.includes(a) && a.length >= m.length * .6 || a.includes(m) && m.length >= 2)) || (m.length >= 4 && lev(m, a) <= 1)); }
+  /* 조각 정답은 입력 어간이 2글자 이상일 때만('시다'←드시다·'쌓'←쌓이다 막기), 뜻 앞부분 조각은 남는 게 접미·어미일 때만('지평'←지평선·'컴퓨'←컴퓨터 막기, 선생←선생님 그대로), 뒷부분 조각(름답다←아름답다)은 정답 아님, 오타 1글자는 바꾸기·더하기만(빼기는 조각과 구별이 안 돼 「뜻이 같아요」 자가 채점으로) — R1-9-1·R1-15-1 */
+  const sa = stem(a), sOk = sa.length >= 2 || (sa.length >= 1 && sa !== a), ks = kStem(a);
+  return alts.some(m => m === a || (sOk && stem(m) === sa) || (ks.length >= 2 && kStem(m) === ks)
+    || (sa.length >= 2 && m.startsWith(a) && MM_SUF.test(m.slice(a.length)))
+    || (a.length >= 2 && a.includes(m) && m.length >= 2) || (m.length >= 4 && sa.length >= 2 && a.length >= m.length && lev(m, a) <= 1)); }
+/* 한국어 종결어미 접기: 축하합니다·축하해요·축하하세요 → 축하, 먹습니다·먹어요 → 먹 (R1-43-2) */
+const MM_SUF = /^(님|들|씨|교|분|하다|되다|하게|히|이다|다|적|적인|적으로|스럽다|롭다|시키다|받다|당하다|하기|하는|한|된)$/;
+function kStem(v){ v = String(v || ""); if(!/[가-힣]$/.test(v)) return "";
+  return v.replace(/(하십시오|하십니까|하셨어요|하셨습니다|하세요|하셔요|합니다|합니까|합시다|했어요|했습니다|해요|한다|하다|해|이에요|이었어요|입니다|이다|예요|에요|습니다|습니까|었어요|았어요|어요|아요|여요|는다|다)$/, ""); }
 function lev(a, b){ const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for(let j = 1; j <= b.length; j++) d[0][j] = j; for(let i = 1; i <= a.length; i++) for(let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
 /* 외래어 뜻: シック ↔ 시크 처럼 같은 말을 자기 글자로 옮겨 쓴 답은 정답 (자음 뼈대 비교) */
 const KANA_CK = (() => { const m = {}, put = (cs, k) => [...cs].forEach(ch => m[ch] = k);
@@ -2964,7 +2976,7 @@ function loanMatch(ans, word, meaning){ const a = String(ans || "").trim(), w = 
   return (String(meaning || "").match(/[ァ-ヺー]+/g) || []).some(r => loanSk(r) === x); }
 function askMeaning(c, promptHTML){
   const box = $("#sessionBox"), x = t(), mode = "meaning";
-  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb"></div></div><div class="dock">
+  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb" role="status" aria-live="polite"></div></div><div class="dock">
     <form id="ansForm" autocomplete="off" class="ansrow"><input type="text" id="ans" class="answer" spellcheck="false" placeholder="${esc(x.meanPh)}" aria-label="${x.answer}" enterkeyhint="go"><button class="btn primary" type="button" id="chk">${x.check}</button></form>
     <div class="row" id="acts">${listenBtn(c.word)}<span class="grow"></span><button class="btn ghost" type="button" id="idk">${x.idk}</button></div></div>`;
   const input = $("#ans"); micAttach(input, S.meta.settings.ui === "ja" ? "ja-JP" : "ko-KR"); vkAttach(input, S.meta.settings.ui === "ja" ? "ja" : "ko"); if(!vkFor(S.meta.settings.ui === "ja" ? "ja" : "ko")) input.focus({ preventScroll: true }); bindSay(box); speak(c.word);
@@ -2985,12 +2997,12 @@ function askMeaning(c, promptHTML){
 }
 function askHandsFree(c, mode, promptHTML, target, isGuess){
   const box = $("#sessionBox"), x = t();
-  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb"></div></div><div class="dock">
+  box.innerHTML = head(c, mode) + `<div class="stage">${promptHTML}<div id="fb" role="status" aria-live="polite"></div></div><div class="dock">
     <div class="row" id="acts"><span class="grow"></span><button class="btn primary" type="button" id="rv">${x.reveal}</button></div></div>`;
   if(mode === "meaning") speak(c.word);   // 뜻 문제: 예문 번역(화면 언어)을 읽으면 정답이 소리로 샘(검수단 R1-4-1) → 단어만
   else if(mode !== "recall" && trShow(c)) speak(trShow(c), { lang: S.meta.settings.ui, audio: null });
   $("#rv").onclick = () => {
-    const bl = box.querySelector(".stage .blank"); if(bl){ bl.textContent = target; bl.classList.add("filled", "ok"); }
+    const bl = box.querySelector(".stage .blank"); if(bl){ blankFill(bl, target); bl.classList.add("filled", "ok"); }
     $("#fb").innerHTML = `<div class="feedback meh">${fbh("st_listening", x.answer)}<span class="fb-answer">${esc(target)}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${!bl && c.example ? `<span class="fb-ex">${highlight(c)}</span>` : ""}</div>`;
     const fbx = $("#fb"); if(fbx) requestAnimationFrame(() => fbx.scrollIntoView({ block: "nearest", behavior: "smooth" }));
     speak(c.example || c.word);
@@ -3014,7 +3026,7 @@ function canOrder(c){ return !!(c.example && trShow(c) && orderTiles(c.example, 
 function askOrder(c){ const box = $("#sessionBox"), x = t(), ko = S.meta.settings.ui === "ko", toks = orderTiles(c.example, c.lang); if(!toks) return renderItem(c, "recall");
   SES.state = { answered: false }; const sep = (c.lang === "ja" || c.lang === "zh") ? "" : " ";
   let pool = toks.map((w, i) => ({ w, i })); for(let k = 0; k < 6; k++){ pool.sort(() => Math.random() - .5); if(pool.some((p2, j) => p2.i !== j)) break; } const picked = [];
-  box.innerHTML = head(c, "order") + `<div class="stage"><p class="q-sub" style="font-size:1.05rem">${esc(trShow(c))}</p><div class="ord-ans" id="ordA" lang="${esc(c.lang)}"></div><div class="ord-pool" id="ordP" lang="${esc(c.lang)}"></div><div id="fb"></div></div>
+  box.innerHTML = head(c, "order") + `<div class="stage"><p class="q-sub" style="font-size:1.05rem">${esc(trShow(c))}</p><div class="ord-ans" id="ordA" lang="${esc(c.lang)}"></div><div class="ord-pool" id="ordP" lang="${esc(c.lang)}"></div><div id="fb" role="status" aria-live="polite"></div></div>
     <div class="dock"><div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk" disabled>${x.check}</button></div></div>`;
   const draw = () => { $("#ordA").innerHTML = picked.map((p2, j) => `<button type="button" class="ord-t" data-a="${j}">${esc(p2.w)}</button>`).join("") || `<span class="muted small">${ko ? "아래 조각을 순서대로 눌러 봐" : "下のピースを順番にタップ"}</span>`;
     $("#ordP").innerHTML = pool.map((p2, j) => `<button type="button" class="ord-t" data-p="${j}">${esc(p2.w)}</button>`).join(""); $("#chk").disabled = !!pool.length;
@@ -3092,7 +3104,7 @@ function diffKind(a, b){ const ja = S.meta.settings.ui === "ja", L = ja ? { l: "
   if(a.replace(/っ/g, "") === b.replace(/っ/g, "")) return L.s; if(dk(a) === dk(b)) return L.d;
   const lg = s => s.replace(/([おこそとのほもよろごぞどぼぽょゅ])う/g, "$1").replace(/([えけせてねへめれげぜでべぺ])い/g, "$1").replace(/ー/g, ""); if(lg(a) === lg(b) || a.replace(/[うい]/g, "") === b.replace(/[うい]/g, "")) return L.l; return ""; }
 function askChoice(c, kind, o){ const box = $("#sessionBox"), x = t(), ja = S.meta.settings.ui === "ja"; SES.state = { answered: false };
-  box.innerHTML = head(c, kind) + `<div class="stage"><div>${kind === "pick" ? kanaFace(c) : `<div class="word" lang="${esc(c.lang || "")}">${esc(o.q)}</div>`}${o.sub ? `<p class="q-sub">${esc(o.sub)}</p>` : ""}</div><div id="fb"></div></div>
+  box.innerHTML = head(c, kind) + `<div class="stage"><div>${kind === "pick" ? kanaFace(c) : `<div class="word" lang="${esc(c.lang || "")}">${esc(o.q)}</div>`}${o.sub ? `<p class="q-sub">${esc(o.sub)}</p>` : ""}</div><div id="fb" role="status" aria-live="polite"></div></div>
     <div class="dock"><div class="pk-grid" id="pkG">${o.opts.map((v, i) => `<button type="button" class="pk-b" data-i="${i}"${kind === "trap" ? ` lang="ja"` : ""}>${esc(v)}</button>`).join("")}</div>
     <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk" disabled>${x.next}</button></div></div>`;
   const t0 = Date.now(), btns = [...box.querySelectorAll(".pk-b")];
@@ -3105,7 +3117,7 @@ function askChoice(c, kind, o){ const box = $("#sessionBox"), x = t(), ja = S.me
     const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; };
   btns.forEach(b => b.onclick = () => done(+b.dataset.i)); $("#idk").onclick = () => done(null); }
 function askJuku(c){ const box = $("#sessionBox"), x = t(), ja = S.meta.settings.ui === "ja", rd = readingOf(c); SES.state = { answered: true };
-  box.innerHTML = head(c, "juku") + `<div class="stage"><div><span class="juku-tag">${ja ? "★ まるごと覚える単語" : "★ 통째로 외우는 단어"}</span><div class="word" lang="ja">${esc(c.word)}</div><p class="q-sub" lang="ja" style="font-size:1.25rem;font-weight:800">${esc(rd)}</p><p class="q-sub">${esc(meanOnly(c.meaning))}</p></div><div id="fb"></div></div>
+  box.innerHTML = head(c, "juku") + `<div class="stage"><div><span class="juku-tag">${ja ? "★ まるごと覚える単語" : "★ 통째로 외우는 단어"}</span><div class="word" lang="ja">${esc(c.word)}</div><p class="q-sub" lang="ja" style="font-size:1.25rem;font-weight:800">${esc(rd)}</p><p class="q-sub">${esc(meanOnly(c.meaning))}</p></div><div id="fb" role="status" aria-live="polite"></div></div>
     <div class="dock"><div class="row" id="acts">${listenBtn(rd || c.word, x.listenAgain)}<span class="grow"></span><button class="btn primary" type="button" id="chk">${x.next}</button></div></div>`;
   bindSay(box); try{ speak(c.word); }catch(_){} $("#chk").onclick = () => settleItem(true); }
 // 뜻 = 정답인 카드(tv·dvd·cd): 뜻을 보여 주면 답이 보이므로 듣고 쓰기. 그 언어 음성이 없으면 뜻 고르기, 그것도 안 되면 null(옛 화면)
@@ -3124,17 +3136,17 @@ function frameOpts(c, p){ const ans = p.answer, seen = new Set([norm(ans)]), out
   if(out.length < 3) shuffle(Object.values(S.cards).filter(o => o.id !== c.id && o.frame && (o.lang || "es") === lang)).forEach(o => { const q = frameParts(o, 0); if(q) add(q.answer); });
   return out.length ? shuffle([ans, ...out]) : null; }
 function askFrame(c, mode){ const k = (c.reps || 0) + (mode === "pick" ? 1 : mode === "frame" ? 2 : 0), p = frameParts(c, k);
-  if(!p){ const box = $("#sessionBox"); SES.state = { answered: true }; box.innerHTML = head(c, "frame") + `<div class="stage"><div><div class="word">${esc(c.word)}</div><p class="q-sub">${esc(c.meaning)}</p></div><div id="fb"></div></div><div class="dock"><div class="row" id="acts"><span class="grow"></span><button class="btn primary" type="button" id="chk">${t().next}</button></div></div>`; $("#chk").onclick = () => settleItem(true); return; }
+  if(!p){ const box = $("#sessionBox"); SES.state = { answered: true }; box.innerHTML = head(c, "frame") + `<div class="stage"><div><div class="word">${esc(c.word)}</div><p class="q-sub">${esc(c.meaning)}</p></div><div id="fb" role="status" aria-live="polite"></div></div><div class="dock"><div class="row" id="acts"><span class="grow"></span><button class="btn primary" type="button" id="chk">${t().next}</button></div></div>`; $("#chk").onclick = () => settleItem(true); return; }
   const x = t(), hf = !!S.meta.settings.handsFree, lang = esc(c.lang || "");
-  const sent = `<p class="sentence" lang="${lang}">${esc(p.before)}<span class="blank">____</span>${esc(p.after)}</p>${p.tr ? `<p class="q-sub">${esc(p.tr)}</p>` : ""}`;
+  const sent = `<p class="sentence" lang="${lang}">${esc(p.before)}${blankHTML()}${esc(p.after)}</p>${p.tr ? `<p class="q-sub">${esc(p.tr)}</p>` : ""}`;
   if(mode === "pick" && !hf){ const opts = frameOpts(c, p); if(opts){ const box = $("#sessionBox"), ja = S.meta.settings.ui === "ja"; SES.state = { answered: false };
-      box.innerHTML = head(c, "frame") + `<div class="stage"><div>${sent}<p class="q-hint">${esc(c.meaning)}</p></div><div id="fb"></div></div>
+      box.innerHTML = head(c, "frame") + `<div class="stage"><div>${sent}<p class="q-hint">${esc(c.meaning)}</p></div><div id="fb" role="status" aria-live="polite"></div></div>
         <div class="dock"><div class="pk-grid" id="pkG">${opts.map((v, i) => `<button type="button" class="pk-b" data-i="${i}" lang="${lang}">${esc(v)}</button>`).join("")}</div>
         <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk" disabled>${x.next}</button></div></div>`;
       const t0 = Date.now(), btns = [...box.querySelectorAll(".pk-b")];
       const done = i => { if(SES.state.answered) return; SES.state.answered = true; const v = i == null ? null : opts[i], ok = v === p.answer;
         btns.forEach(b => { b.disabled = true; const bv = opts[+b.dataset.i]; if(bv === p.answer) b.classList.add("ok"); else if(+b.dataset.i === i) b.classList.add("no"); });
-        const bl = box.querySelector(".stage .blank"); if(bl){ bl.textContent = p.answer; bl.classList.add("filled", ok ? "ok" : "no"); }
+        const bl = box.querySelector(".stage .blank"); if(bl){ blankFill(bl, p.answer); bl.classList.add("filled", ok ? "ok" : "no"); }
         $("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}"><strong>${esc(ok ? (ja ? "正解だニャ" : "정답이다냥") : (ja ? "正解はこれだ" : "정답은 이거다"))}</strong><span class="fb-mean">${esc(c.word)} · ${esc(c.meaning)}</span></div>`;
         try{ speak(p.before + p.answer + p.after); }catch(_){} try{ track("choice", { k: "frame", ok, ms: Date.now() - t0 }); }catch(_){}
         const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; };
@@ -3166,7 +3178,7 @@ function renderItem0(c, mode){
     const target = p ? p.answer : c.word, qm = qMean(c.meaning, c), f0 = Array.from(target)[0];
     if(!qm && c.meaning && !hf){ const d = askListenWrite(c, mode, isGuess); if(d) return d; }
     const promptHTML = p
-      ? `<p class="sentence">${tokHTML(p.before)}<span class="blank">____</span>${tokHTML(p.after)}</p>${trShow(c) ? `<p class="q-sub">${esc(trShow(c))}</p>` : ""}<p class="q-hint">${esc(hintTxt(x, c, target, (c.lang || "") === "ja" ? meanOnly(qm) : qm))}</p>`
+      ? `<p class="sentence">${tokHTML(p.before, null, null, c.lang)}${blankHTML()}${tokHTML(p.after, null, null, c.lang)}</p>${trShow(c) ? `<p class="q-sub">${esc(trShow(c))}</p>` : ""}<p class="q-hint">${esc(hintTxt(x, c, target, (c.lang || "") === "ja" ? meanOnly(qm) : qm))}</p>`
       : `<div><div class="word" style="font-size:1.6rem">${esc((c.reading ? String(qm || "").replace(/^[^·]*·\s*/, "") : qm) || c.meaning || x.noMeaning)}</div><p class="q-hint">${esc(hintTxt(x, c, target, ""))}</p></div>`;
     return (hf ? askHandsFree : askTyped)(c, mode, promptHTML, target, isGuess);
   }
@@ -3187,7 +3199,7 @@ function renderItem0(c, mode){
   if(mode === "write"){
     box.innerHTML = head(c, mode) + `<div class="stage">
       <div><div class="word">${esc(c.word)}</div><p class="q-sub">${esc(c.meaning)}</p></div>
-      <p class="q-hint">${x.writePrompt}</p><div id="fb"></div></div>
+      <p class="q-hint">${x.writePrompt}</p><div id="fb" role="status" aria-live="polite"></div></div>
       <div class="dock"><textarea id="wr" spellcheck="false" aria-label="${x.myText}" placeholder="${x.myText}"></textarea>
       ${kbdHTML()}
       <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk">${x.wrote}</button></div></div>`;
@@ -3210,7 +3222,7 @@ function renderItem0(c, mode){
     box.innerHTML = head(c, mode) + `<div class="stage">
       <p class="q-hint">${x.speakPrompt(esc(langName()), esc(c.word))}</p>
       <p class="sentence">${esc(trShow(c))}</p>
-      <p class="q-hint" id="heard" aria-live="polite"></p><div id="fb"></div></div>
+      <p class="q-hint" id="heard" aria-live="polite"></p><div id="fb" role="status" aria-live="polite"></div></div>
       <div class="dock"><div class="row" id="acts">${SR ? `<button class="btn mic" type="button" id="micBtn">${icCat("mic")} <span>${x.micStart}</span></button>` : ""}<span class="grow"></span><button class="btn primary" type="button" id="rv">${x.reveal}</button></div></div>`;
     let heard = "";
     if(SR){
@@ -4006,7 +4018,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v209";
+const APP_VER = "v210";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
