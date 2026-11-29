@@ -2474,7 +2474,7 @@ function settleItem(correct){
   { const c = S.cards[it.id], graded = it.mode !== "study" && it.mode !== "scriptNew" && it.mode !== "juku";
     if(c && graded && !c.script){ const z = ddaState(); z.h.push(correct ? 1 : 0); if(z.h.length > 30) z.h = z.h.slice(-30); if(SES.course){ SES.course.g = (SES.course.g || 0) + 1; if(correct) SES.course.ok = (SES.course.ok || 0) + 1; }
       try{ track("q", { st: it.st != null ? it.st : -1, md: it.mode, ok: !!correct, ms: SES.qT ? Date.now() - SES.qT : 0, ...(it.near ? { near: 1 } : {}) }); }catch(_){} } }
-  { const c = S.cards[it.id]; if(c){ LAST_Q.push({ w: c.word, m: String(c.meaning || "").slice(0, 60), md: it.mode, ok: !!correct }); if(LAST_Q.length > 3) LAST_Q.shift(); } }
+  { const c = S.cards[it.id]; if(c){ LAST_Q.push(c.priv ? { w: "(private)", md: it.mode, ok: !!correct } : { w: c.word, m: String(c.meaning || "").slice(0, 60), md: it.mode, ok: !!correct });   /* 대화·카드에서 만든 카드 단어는 문의 진단에 안 실음 */ if(LAST_Q.length > 3) LAST_Q.shift(); } }
   if(SES.course && it.mode !== "study" && it.mode !== "scriptNew" && it.mode !== "juku" && !correct){ SES.failed[it.id] = true; courseRetry(it); }
   else if(it.mode !== "study" && it.mode !== "scriptNew" && it.mode !== "juku" && !correct){
     SES.failed[it.id] = true;
@@ -4018,7 +4018,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v210";
+const APP_VER = "v211";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -4868,7 +4868,7 @@ function jellyStep(st, h){
    · 볼을 아직 안 당겨 봤으면 12초(간식 없으면 5초): 냥이가 스스로 한쪽 볼을 쭉 당겼다 놓음(18초마다, 3번까지) — 볼 잡아당기기를 알려 줌
    손을 대면 시계가 처음부터. 삐진 동안·던지는 중·촬영 모드(clean)는 안 함 */
 const NUDGE = { ko: ["움냠냠…", "배고프다냥", "간식… 냄새난다냥", "츄릅…"], ja: ["もぐもぐ…", "おなかすいたニャ", "おやつのにおいがするニャ…", "じゅるり…"] };
-function petNudge(st, now, dt){ if(st.act == null){ st.act = now; st.nN = 0; st.nP = 0; st.nAt = st.pAt = -1e9; }
+function petIdleNudge(st, now, dt){ if(st.act == null){ st.act = now; st.nN = 0; st.nP = 0; st.nAt = st.pAt = -1e9; }
   if(st.ap) petAutoPull(st, dt);
   const busy = st.grab || st.holding || (st.pulls && st.pulls.some(q => !q.auto)) || st.proj.length || st.flies.length || (WHEEL && WHEEL.mode) || sulkOn() || (REC && REC.clean) || document.hidden;
   if(busy){ st.act = now; return; } const idle = now - st.act, has = petCount() > 0;
@@ -4890,7 +4890,7 @@ function petMsgPlace(st){ if(st.mpT && st.mpT > performance.now() - 500) return;
   pe.style.setProperty("--pmT", Math.round(Math.max(bb + 16, Math.min(catTop - 52, bb + 60))) + "px"); }
 function petLoop(now){ const st = PET; if(!st) return; try{ petLoop0(now); }catch(e){ console.error(e); st.raf = requestAnimationFrame(petLoop); } }
 function petLoop0(now){
-  const st = PET; if(!st) return; let dt = Math.min(.05, (now - st.last) / 1000); st.last = now; st.t += dt; petNudge(st, now, dt); petMsgPlace(st);
+  const st = PET; if(!st) return; let dt = Math.min(.05, (now - st.last) / 1000); st.last = now; st.t += dt; petIdleNudge(st, now, dt); petMsgPlace(st);
   if(!st.grab && !(WHEEL && WHEEL.mode === "grab")){ const pe = $("#pet"); if(pe && pe.classList.contains("grabbing")) pe.classList.remove("grabbing"); }   // 잡기 상태가 꼬이면(캡처·끊김) 자동으로 풀기
   const p = petState(); st.bw = 1 + Math.min(p.lv, 40) * .011; st.bh = 1 + Math.min(p.lv, 40) * .005;
   if(st.holding && now - st.still0 > 480){ if(!SQZ) sfxSqueezeStart(); st.squeeze = Math.min(1, st.squeeze + dt * 1.3); if(Math.random() < .2) buzz(8); }
@@ -6389,12 +6389,18 @@ const FRT = {
     chatT: "💬 トークから単語を追加", chatHelp: "カカオトーク・LINEのトークを貼り付けるか「トーク履歴を送信」ファイル(.txt)を選ぶと、知らない単語の候補を選んでカードにできます。スクショは上の「写真から追加」を使ってください。", chatPriv: "🔒 トーク内容はこの端末の中だけで読み、保存しません",
     chatPh: "ここにトークを貼り付け", chatFile: "📄 書き出しファイルを選ぶ", chatWho: "この人のメッセージだけ", chatAll: "全員", chatLine: "元のトークの文を例文にする", chatFind: "単語をさがす", chatNone: "新しい単語の候補がありません", chatAdd: n => `${n}個カードにする`, chatCnt: (n, k) => `候補 ${n}個 · ${k}個選択` } };
 const frt = () => FRT[S.meta.settings.ui === "ja" ? "ja" : "ko"];
-function frState(){ const f = S.meta.fr || (S.meta.fr = {}); if(!f.ann) f.ann = {}; if(!Array.isArray(f.list)) f.list = []; return f; }
+/* 보안(11-29): 친구 정보는 서버(=다른 사람이 보낸 값)라 받을 때 모양을 고정 — 숫자는 숫자, 언어·생일·털·id는 정해진 꼴만(친구가 RPC로 이상한 값을 넣어도 화면 코드로 안 들어감) */
+const frInt = v => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.max(0, Math.min(99999, n)) : 0; };
+function frClean(z){ if(!z || typeof z !== "object") return null; const s = z.stats && typeof z.stats === "object" ? z.stats : null, id = String(z.id || "");
+  if(!/^[0-9a-f]{16,64}$/i.test(id)) return null;
+  return { id, nick: String(z.nick || "").slice(0, 24), fur: /^[a-z0-9_]{1,24}$/.test(String(z.fur || "")) ? String(z.fur) : "", stats: s ? { st: frInt(s.st), wk: frInt(s.wk), lang: /^[a-z]{2}$/.test(String(s.lang || "")) ? String(s.lang) : "" } : null,
+    bday: /^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$/.test(String(z.bday || "")) ? String(z.bday) : "", since: typeof z.since === "string" ? z.since.slice(0, 40) : "" }; }
+function frState(){ const f = S.meta.fr || (S.meta.fr = {}); if(!f.ann) f.ann = {}; if(!Array.isArray(f.list)) f.list = []; if(f.list.some(z => { const c = frClean(z); return !c || JSON.stringify(c) !== JSON.stringify(z); })) f.list = f.list.map(frClean).filter(Boolean); return f; }   // 동기화로 온 목록도 매번 확인
 const frFur = id => { const it = id && COS.find(c => c.id === id && c.f); return (it ? it.f : COS_FUR0)[1]; };
 function frStats(){ const from = addDays(today(), -6); return { st: streak(), wk: Object.values(S.cards).filter(c => c.last && c.last >= from && (c.lang || "es") === S.meta.settings.lang).length, lang: S.meta.settings.lang }; }
 async function frSync(){ const f = frState(), n = nickState();
   try{ const r = await sbRpc("fr_sync", { p_key: n.key, p_nick: myNick() || nickRand(), p_fur: (S.meta.cos && S.meta.cos.on) || "", p_share_stats: !!f.share, p_share_bday: !!f.bshare, p_bday: f.bday || "", p_stats: f.share ? frStats() : null });
-    if(r && Array.isArray(r.list)){ f.list = r.list.map(z => ({ id: z.id, nick: z.nick, fur: z.fur, stats: z.stats || null, bday: z.bday || "", since: z.since })); f.at = Date.now(); delete f.nosrv; save(); return "ok"; } return "err"; }
+    if(r && Array.isArray(r.list)){ f.list = r.list.map(frClean).filter(Boolean); f.at = Date.now(); delete f.nosrv; save(); return "ok"; } return "err"; }
   catch(e){ if(/ 404$/.test(e.message)){ f.nosrv = 1; return "nosrv"; } return "err"; } }
 const frNextIn = md => { if(!/^\d\d-\d\d$/.test(md || "")) return null; const td = today(), y = +td.slice(0, 4); for(const yy of [y, y + 1]){ const d = `${yy}-${md}`; if(d >= td) return Math.round((new Date(d) - new Date(td)) / 864e5); } return null; };
 function frEvents(){ if(!FR_OK()) return []; const f = frState(), out = [];
@@ -6423,7 +6429,7 @@ function frMount(root, focusId){ const x = frt(), f = frState(); let page = 0; t
     const evs = frEvents();
     L.innerHTML = f.list.slice(page * P, page * P + P).map(z => { const s = z.stats, b = z.bday ? z.bday.split("-").map(Number) : null, bd = frNextIn(z.bday), ev = evs.find(e => e.fid === z.id), anns = f.ann[z.id] || [];
       return `<div class="fr-row${focusId === z.id ? " fr-hi" : ""}" data-fid="${esc(z.id)}"><button type="button" class="fr-cat" data-cat="${esc(z.id)}" style="background:${frFur(z.fur)}" aria-label="${esc(x.catView)}">🐱</button><div class="fr-main"><b>${esc(z.nick || "?")}</b>
-        <small>${s ? `${x.streak(s.st || 0)} · ${x.week(s.wk || 0)}${s.lang ? " · " + esc(langName(s.lang)) : ""}` : x.hidden}</small>
+        <small>${s ? `${esc(x.streak(frInt(s.st)))} · ${esc(x.week(frInt(s.wk)))}${s.lang ? " · " + esc(langName(s.lang)) : ""}` : x.hidden}</small>
         <small>${b ? x.bday(b[0], b[1]) + (bd != null && bd <= 7 ? ` <em class="fr-d">${x.dday(bd)}</em>` : "") : ""}${anns.map(a => { const d = frNextIn(a.d); return ` · ${esc(a.n)} ${+a.d.slice(0, 2)}/${+a.d.slice(3)}${d != null && d <= 7 ? ` <em class="fr-d">${x.dday(d)}</em>` : ""}`; }).join("")}</small></div>
         <button type="button" class="btn sm${ev ? " primary" : ""}" data-card="${esc(z.id)}">${x.card}</button><button type="button" class="btn sm" data-more="${esc(z.id)}" aria-label="${x.more}">${x.more}</button></div>`; }).join("")
       + (pages > 1 ? `<div class="row fr-pg"><button type="button" class="btn sm" id="frPrev"${page ? "" : " disabled"}>${x.prev}</button><span class="small muted">${page + 1} / ${pages}</span><button type="button" class="btn sm" id="frNext"${page < pages - 1 ? "" : " disabled"}>${x.next}</button></div>` : "");
@@ -6615,10 +6621,10 @@ function cardMake(friend, kind){ if(REC) return; const x = frt(), L = S.meta.set
   redraw();
   sh.querySelector("#cdSend").onclick = async () => { if(!o.m.trim() && !o.p.trim()){ sh.querySelector("#cdM").focus(); return; }
     const cv = await cardCanvas(o), blob = await new Promise(r => cv.toBlob(r, "image/png")), file = blob ? new File([blob], "meowca-card.png", { type: "image/png" }) : null;
-    const url = `${location.origin}${location.pathname.replace(/[^/]*$/, "")}?g=${b64uEnc(o)}&src=gift`;
+    const url = `${location.origin}${location.pathname.replace(/[^/]*$/, "")}?src=gift#g=${b64uEnc(o)}`;   // 보안(11-29): 카드 내용은 # 뒤(브라우저 밖으로 안 나감 — 서버·CDN 기록에 메시지가 안 남음). 옛 ?g= 링크도 그대로 열림
     const how = await shareOut(x.cardTxt(o.n), url, file); if(how !== "cancel") giftPut("sent", o, url); track("card_send", { k: o.k, how, fr: friend ? 1 : 0, p: o.p.trim() ? 1 : 0, tpl: o.c, wrap: o.w }); if(how !== "cancel") closePop(); }; }
-function cardBoot(){ const q = new URLSearchParams(location.search), raw = q.get("g"); if(!raw || cardBoot._done) return; cardBoot._done = 1; let o;
-  try{ o = b64uDec(raw); }catch(_){ o = null; } try{ q.delete("g"); history.replaceState(history.state, "", location.pathname + (q.toString() ? "?" + q : "") + location.hash); }catch(_){}
+function cardBoot(){ const q = new URLSearchParams(location.search), hm = location.hash.match(/(?:^#|&)g=([\w-]+)/), raw = q.get("g") || (hm && hm[1]); if(!raw || cardBoot._done) return; cardBoot._done = 1; let o;
+  try{ o = b64uDec(raw); }catch(_){ o = null; } try{ q.delete("g"); const hs = location.hash.replace(/(^#|&)g=[\w-]+/, "$1").replace(/^#&?$/, ""); history.replaceState(history.state, "", location.pathname + (q.toString() ? "?" + q : "") + hs); }catch(_){}
   if(!o || typeof o !== "object") return; const cut = v => String(v || "").slice(0, 80); o = { n: cut(o.n).slice(0, 24), c: CARD_TPL.includes(o.c) ? o.c : "love", w: CARD_WRAP[o.w] ? o.w : "pink", m: cut(o.m), p: cut(o.p), ml: /^(ko|ja)$/.test(o.ml) ? o.ml : scriptLang(o.m), pl: /^[a-z]{2}$/.test(o.pl || "") ? o.pl : scriptLang(o.p), to: cut(o.to).slice(0, 24), k: /^(bday|ann|free)$/.test(o.k) ? o.k : "free" };
   const fresh = needSetup(); track("card_open", { fresh: fresh ? 1 : 0, k: o.k, p: o.p ? 1 : 0 }); giftPut("recv", o, raw); save();
   setTimeout(() => cardShow(o, fresh), fresh ? 600 : 300); }

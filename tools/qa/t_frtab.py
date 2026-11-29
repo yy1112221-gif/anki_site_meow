@@ -46,7 +46,7 @@ async def main():
       await pg.evaluate("()=>{ window.prompt=()=>null; }")
       await pg.evaluate("()=>window.__t.cardMake({nick:'ミカ'},'free')"); await pg.wait_for_timeout(300)
       await pg.fill("#cdM", "고마워!"); await pg.click("#cdSend"); await pg.wait_for_timeout(1200)
-      g=await pg.evaluate("()=>window.__t.giftState()"); ok(f"{vw} 보낸 카드 저장", len(g["sent"])==1 and g["sent"][0]["o"]["m"]=="고마워!" and "?g=" in g["sent"][0]["k"], g["sent"][:1])
+      g=await pg.evaluate("()=>window.__t.giftState()"); ok(f"{vw} 보낸 카드 저장", len(g["sent"])==1 and g["sent"][0]["o"]["m"]=="고마워!" and "#g=" in g["sent"][0]["k"], g["sent"][:1])   # 11-29 보안: 카드 내용은 주소 # 뒤
       await pg.evaluate("()=>{ const p=document.querySelector('.sheet-bg'); p && p.remove(); window.__t.FRV.g='sent'; window.__t.showView('fr'); }"); await pg.wait_for_timeout(300)
       await pg.click(".gf-row"); await pg.wait_for_timeout(1500)
       ok(f"{vw} 보낸 카드 바로 열림 + 다시 보내기", await pg.evaluate("()=>!!document.querySelector('.cd-img') && [...document.querySelectorAll('#cdIn .btn')].some(b=>b.textContent.includes('다시'))"))
