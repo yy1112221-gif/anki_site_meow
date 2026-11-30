@@ -79,7 +79,7 @@ async def main():
     r=await pg2.evaluate("""()=>{ const t=window.__t, S=t.S(); t.setSES({queue:[{id:'j1',mode:'pick',st:1}],done:0,failed:{},remaining:{j1:1},finished:[],state:null});
       document.querySelector('#sessionStart').classList.add('hidden'); document.querySelector('#sessionBox').classList.remove('hidden'); t.nextItem();
       const bs=[...document.querySelectorAll('#sessionBox .pk-b')]; const wrong=bs.find(b=>b.textContent!=='さいふ'); wrong.click();
-      return {n:bs.length, no:wrong.classList.contains('no'), okb:bs.some(b=>b.classList.contains('ok')&&b.textContent==='さいふ'), fb:document.querySelector('#fb').textContent, nx:!document.querySelector('#chk').disabled, sh:document.documentElement.scrollHeight<=innerHeight+1}; }""")
+      return {n:bs.length, no:wrong.classList.contains('no'), okb:bs.some(b=>b.classList.contains('ok')&&b.textContent.replace(/^[✓✗]/,'')==='さいふ'), fb:document.querySelector('#fb').textContent, nx:!document.querySelector('#chk').disabled, sh:document.documentElement.scrollHeight<=innerHeight+1}; }""")
     ok("trap 화면: 2×2 버튼 · 오답 빨강 · 정답 초록 · 다음 버튼", r["n"]>=2 and r["no"] and r["okb"] and r["nx"] and "さいふ" in r["fb"], r)
     ok("trap 화면 스크롤 없음(390×844)", r["sh"], r)
     await pg2.evaluate("()=>document.querySelector('#chk').click()"); await pg2.wait_for_timeout(300)

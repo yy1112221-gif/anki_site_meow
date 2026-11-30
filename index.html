@@ -681,7 +681,7 @@ header.top{padding-top:6px;padding-bottom:4px} header.top #todayLabel{display:no
 .s7c{display:flex;align-items:center;gap:10px;border-radius:18px;padding:10px 12px;margin:0 0 10px;background:rgba(217,74,126,.1);border:1.5px solid rgba(217,74,126,.35)} .s7c-ch{font-size:1.5rem;font-weight:800;letter-spacing:.05em;white-space:nowrap}
 .s7c-tx{flex:1;min-width:0;display:flex;flex-direction:column} .s7c-tx small{font-size:.74rem;color:var(--muted)} .s7c-tx b small{font-weight:600;margin-left:2px} .s7c-x{border:0;background:transparent;color:var(--muted);font-size:1rem;cursor:pointer;padding:4px}
 .ord-ans{min-height:64px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start;padding:10px;border-radius:14px;border:2px dashed rgba(127,127,127,.3);margin:10px 0} .ord-ans.ok{border-color:var(--good);border-style:solid} .ord-ans.no{border-color:#f2708f;border-style:solid}
-.pk-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%} .pk-b{min-height:58px;border:2px solid rgba(127,127,127,.3);background:var(--card-bg,rgba(255,255,255,.7));color:inherit;border-radius:14px;padding:8px 10px;font:inherit;font-size:1.05rem;font-weight:700;cursor:pointer;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical} .pk-b.ok{border-color:#2fa86b;background:rgba(47,168,107,.16)} .pk-b.no{border-color:#d9534f;background:rgba(217,83,79,.14)} .pk-b:disabled{cursor:default;opacity:1} .kj-sib{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85} .juku-tag{display:inline-block;background:#ffd84d;color:#5a4400;border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:800}
+.pk-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%} .pk-b{min-height:58px;border:2px solid rgba(127,127,127,.3);background:var(--card-bg,rgba(255,255,255,.7));color:inherit;border-radius:14px;padding:8px 10px;font:inherit;font-size:1.05rem;font-weight:700;cursor:pointer;line-height:1.25;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical} .pk-b.ok{border-color:#2fa86b;background:rgba(47,168,107,.16)} .pk-b.no{border-color:#d9534f;background:rgba(217,83,79,.14)} .pk-m{font-weight:900;margin-right:.25em} .pk-b:disabled{cursor:default;opacity:1} .kj-sib{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.85} .juku-tag{display:inline-block;background:#ffd84d;color:#5a4400;border-radius:999px;padding:2px 10px;font-size:.85rem;font-weight:800}
 .ord-pool{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:50px} .ord-t{border:2px solid rgba(127,127,127,.3);background:var(--card-bg,rgba(255,255,255,.7));color:inherit;border-radius:12px;padding:8px 12px;font:inherit;font-size:1.1rem;font-weight:700;cursor:pointer}
 @media (prefers-color-scheme:dark){.ord-t{background:rgba(255,255,255,.06)}}
 .sup-ov{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
@@ -922,7 +922,11 @@ body.focus .dock:has(.vk-host .vk) .aud{margin-top:6px} body.focus .dock:has(.vk
 .hv2-calg{gap:4px} .hv2-calg i{width:12px;height:12px;border-radius:4px;background:rgba(127,127,127,.18)} .hv2-calg i.on{background:var(--accent)} .hv2-calg i.td{box-shadow:0 0 0 2px var(--accent) inset} .hv2-calg i.on.td{box-shadow:0 0 0 2px #fff inset} .hv2-calg i.fut{background:transparent;box-shadow:inset 0 0 0 1px rgba(127,127,127,.18)}
 .hv2-re{align-self:center;font-size:.82rem;color:var(--muted)} .hv2-more:empty{display:none}
 .vk-host.vk-min{display:none} #fb .aud-fb{margin-top:10px}
-#hfToggle{border:2px solid var(--accent);color:var(--accent);font-weight:800} #hfToggle.primary{color:#fff}
+#hfToggle{border:2px solid var(--accent);color:var(--accent);font-weight:800} #hfToggle.primary{color:var(--on-accent,#fff)}
+/* 대비 4.5:1 이상(R1-40-4): 문제 화면 「다음/확인」(#chk, 흰 글자)은 늘 #C23B6E(5.07:1) · 손 안 대고 버튼·화면 자판 ↵는 밝은 화면 #C23B6E, 어두운 화면은 원래 분홍 #F28AB2(짙은 글자·짙은 바탕 7:1 이상) */
+:root{--accent-aa:#C23B6E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--accent-aa:#F28AB2}} :root[data-theme="dark"]{--accent-aa:#F28AB2}
+#hfToggle,.vk-ok{--accent:var(--accent-aa)} #chk{--accent:#C23B6E}
 body.focus .dock:has(.vk-host){gap:8px;padding-top:10px} body.focus .dock:has(.vk-host) .ans-btns .btn{min-height:46px}
 @media (max-height:760px){.vk-k{min-height:40px} .vk{gap:4px} .vk-qw{gap:4px}}
 @media (max-height:680px){.vk-k{min-height:36px;font-size:1.02rem} .vk-k small{display:none}}
@@ -3109,13 +3113,20 @@ function askChoice(c, kind, o){ const box = $("#sessionBox"), x = t(), ja = S.me
     <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk" disabled>${x.next}</button></div></div>`;
   const t0 = Date.now(), btns = [...box.querySelectorAll(".pk-b")];
   const done = i => { if(SES.state.answered) return; SES.state.answered = true; const v = i == null ? null : o.opts[i], ok = v === o.ans;
-    btns.forEach(b => { b.disabled = true; const bv = o.opts[+b.dataset.i]; if(bv === o.ans) b.classList.add("ok"); else if(+b.dataset.i === i) b.classList.add("no"); });
+    pkMark(btns, o.opts, o.ans, i);
     let why = ""; if(!ok && kind === "trap" && v){ const k = o.juku ? (ja ? "特別な読み" : "특수 읽기") : diffKind(o.ans, v); if(k) why = ja ? `ちがいは「${k}」` : `차이: ${k}`; }
     const line = kind === "trap" ? `${esc(c.word)} · ${esc(o.ans)} · ${esc(o.sub)}` : `${esc(c.word)}${readingOf(c) ? " · " + esc(readingOf(c)) : ""} · ${esc(o.ans)}`;
     $("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}"><strong>${esc(ok ? (ja ? "正解だニャ" : "정답이다냥") : (ja ? "正解はこれだ" : "정답은 이거다"))}</strong><span class="fb-mean">${line}</span>${why ? `<span class="small">${esc(why)}</span>` : ""}${ok ? "" : kanjiSib(c)}${explHTML(c)}</div>`;
     try{ speak(c.word); }catch(_){} try{ track("choice", { k: kind, ok, ms: Date.now() - t0 }); }catch(_){}
-    const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; };
+    const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; pkFocus(nb); };
   btns.forEach(b => b.onclick = () => done(+b.dataset.i)); $("#idk").onclick = () => done(null); }
+// 뜻 고르기 보기: 답한 뒤 정답·고른 오답에 기호(CSS ::before ✓✗)와 이름(aria-label), 포커스는 다음 버튼으로(body로 빠지지 않게)
+function pkMark(btns, opts, ans, i){ const ja = S.meta.settings.ui === "ja";
+  btns.forEach(b => { b.disabled = true; const bi = +b.dataset.i, bv = opts[bi];
+    const mk = ch => b.insertAdjacentHTML("afterbegin", `<span class="pk-m" aria-hidden="true">${ch}</span>`);
+    if(bv === ans){ b.classList.add("ok"); mk("✓"); b.setAttribute("aria-label", `${bv} — ${ja ? "正解" : "정답"}${bi === i ? (ja ? "（選んだ答え）" : " (고른 답)") : ""}`); }
+    else if(bi === i){ b.classList.add("no"); mk("✗"); b.setAttribute("aria-label", `${bv} — ${ja ? "不正解（選んだ答え）" : "오답 (고른 답)"}`); } }); }
+function pkFocus(nb){ try{ nb.focus({ preventScroll: true }); }catch(_){ try{ nb.focus(); }catch(__){} } }
 function askJuku(c){ const box = $("#sessionBox"), x = t(), ja = S.meta.settings.ui === "ja", rd = readingOf(c); SES.state = { answered: true };
   box.innerHTML = head(c, "juku") + `<div class="stage"><div><span class="juku-tag">${ja ? "★ まるごと覚える単語" : "★ 통째로 외우는 단어"}</span><div class="word" lang="ja">${esc(c.word)}</div><p class="q-sub" lang="ja" style="font-size:1.25rem;font-weight:800">${esc(rd)}</p><p class="q-sub">${esc(meanOnly(c.meaning))}</p></div><div id="fb" role="status" aria-live="polite"></div></div>
     <div class="dock"><div class="row" id="acts">${listenBtn(rd || c.word, x.listenAgain)}<span class="grow"></span><button class="btn primary" type="button" id="chk">${x.next}</button></div></div>`;
@@ -3145,11 +3156,11 @@ function askFrame(c, mode){ const k = (c.reps || 0) + (mode === "pick" ? 1 : mod
         <div class="row" id="acts"><button class="btn ghost" type="button" id="idk">${x.idk}</button><span class="grow"></span><button class="btn primary" type="button" id="chk" disabled>${x.next}</button></div></div>`;
       const t0 = Date.now(), btns = [...box.querySelectorAll(".pk-b")];
       const done = i => { if(SES.state.answered) return; SES.state.answered = true; const v = i == null ? null : opts[i], ok = v === p.answer;
-        btns.forEach(b => { b.disabled = true; const bv = opts[+b.dataset.i]; if(bv === p.answer) b.classList.add("ok"); else if(+b.dataset.i === i) b.classList.add("no"); });
+        pkMark(btns, opts, p.answer, i);
         const bl = box.querySelector(".stage .blank"); if(bl){ blankFill(bl, p.answer); bl.classList.add("filled", ok ? "ok" : "no"); }
         $("#fb").innerHTML = `<div class="feedback ${ok ? "ok" : "no"}"><strong>${esc(ok ? (ja ? "正解だニャ" : "정답이다냥") : (ja ? "正解はこれだ" : "정답은 이거다"))}</strong><span class="fb-mean">${esc(c.word)} · ${esc(c.meaning)}</span></div>`;
         try{ speak(p.before + p.answer + p.after); }catch(_){} try{ track("choice", { k: "frame", ok, ms: Date.now() - t0 }); }catch(_){}
-        const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; };
+        const nb = $("#chk"); nb.disabled = false; nb.onclick = () => settleItem(ok); const ik = $("#idk"); if(ik) ik.style.visibility = "hidden"; pkFocus(nb); };
       btns.forEach(b => b.onclick = () => done(+b.dataset.i)); $("#idk").onclick = () => done(null); return; } }
   const isGuess = mode === "study", f0 = Array.from(p.answer)[0];
   const promptHTML = `${sent}<p class="q-hint">${esc(hintTxt(x, c, p.answer, c.meaning))}</p>`;
@@ -4018,7 +4029,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v211";
+const APP_VER = "v213";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
