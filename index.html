@@ -894,7 +894,7 @@ body.focus .dock:has(.vk-host .vk) .aud{margin-top:6px} body.focus .dock:has(.vk
 .pr-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 6px}.pr-it{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:12px;border:1px solid rgba(127,127,127,.2);background:transparent;color:inherit;font:inherit;cursor:pointer}.pr-it small{font-size:.62rem;line-height:1.15;word-break:keep-all}.pr-card p{font-size:.86rem;line-height:1.5;margin:6px 0 10px}.pr-card .btn.primary{width:100%;margin-top:6px}.pr-card .linkbtn{margin-top:6px}.pr-chk{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;margin:4px 0}.pr-opt{display:flex;gap:6px;justify-content:center;margin:0 0 6px}.pr-b{display:inline;font-size:.95rem;color:var(--accent,#d4567a)}.pr-set:empty{display:none}.pr-h{font-size:.82rem;font-weight:700}.pr-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.pg-late{color:#d4567a;font-weight:700}.hv2-say.pr-ev{cursor:pointer}
 .santa-pop{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.45);animation:spIn .25s ease-out}.santa-pop.out{opacity:0;transition:opacity .25s}
 .santa-card{width:min(88vw,340px);padding:18px 18px 16px;border-radius:24px;background:var(--card,#fff);color:var(--ink,#222);text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.3)}
-.santa-card b{display:block;font-size:1.2rem;margin:6px 0 4px}.wl-card{text-align:left}.wl-card .wl-tag{font-size:.75rem;opacity:.65}.wl-card b.wl-w{font-size:1.9rem;margin:6px 0 0;line-height:1.2;word-break:break-all}.wl-card .wl-r{display:block;opacity:.7;margin-bottom:4px}.wl-card p.wl-m{font-size:1rem;opacity:1;margin:6px 0 8px;font-weight:600}.wl-card p.wl-ex{font-size:.85rem;margin:0 0 12px;max-height:5.6em;overflow:hidden}.wl-btns{display:flex;gap:8px}.wl-btns .btn{flex:1;white-space:nowrap;padding-left:10px;padding-right:10px}.wl-btns .btn.primary{flex:2}.wl-card p.wl-note{margin:8px 0 0;font-size:.8rem;text-align:center}.santa-card p{margin:0 0 12px;font-size:.9rem;opacity:.75}
+.santa-card b{display:block;font-size:1.2rem;margin:6px 0 4px}.wl-card{text-align:left}.wl-card .wl-tag{font-size:.75rem;opacity:.65}.wl-card b.wl-w{font-size:1.9rem;margin:6px 0 0;line-height:1.2;word-break:break-all}.wl-card .wl-r{display:block;opacity:.7;margin-bottom:4px}.wl-card .wl-via{display:block;font-size:.75rem;opacity:.6;margin:-2px 0 4px}.wl-card .wl-lv{font-style:normal;font-weight:700}.wl-card p.wl-m{font-size:1rem;opacity:1;margin:6px 0 8px;font-weight:600}.wl-card p.wl-ex{font-size:.85rem;margin:0 0 12px;max-height:5.6em;overflow:hidden}.wl-btns{display:flex;gap:8px}.wl-btns .btn{flex:1;white-space:nowrap;padding-left:10px;padding-right:10px}.wl-btns .btn.primary{flex:2}.wl-card p.wl-note{margin:8px 0 0;font-size:.8rem;text-align:center}.santa-card p{margin:0 0 12px;font-size:.9rem;opacity:.75}
 .santa-cat{position:relative;width:180px;height:150px;margin:0 auto}.santa-cat .sc{position:absolute;left:0;bottom:0;width:180px}
 .santa-cat .sh{position:absolute;left:58px;top:-6px;width:74px;transform-origin:50% 90%;animation:spHat .9s cubic-bezier(.3,1.6,.5,1) .35s both}
 @keyframes spIn{from{opacity:0}to{opacity:1}}@keyframes spHat{0%{transform:translateY(-140px) rotate(-30deg);opacity:0}60%{opacity:1}100%{transform:translateY(0) rotate(-8deg)}}
@@ -1892,7 +1892,7 @@ function stepMode(c, s){
   if(s === 2) return "meaning";
   if(s === 3) return hasCloze ? "cloze" : "recall";
   if(s === 4) return "recall";
-  const pool = []; if(canOrder(c)) pool.push("order"); if(st.speaking && c.example && trShow(c)) pool.push("speak"); if(st.writing) pool.push("write");
+  const pool = []; if(canOrder(c)) pool.push("order"); if(st.speaking && SR && c.example && trShow(c)) pool.push("speak");   /* 음성 인식이 없는 브라우저엔 말하기 문제를 안 냄(R1-53-5) */ if(st.writing) pool.push("write");
   if(!pool.length) return r % 2 ? (hasCloze ? "cloze" : "recall") : "recall";
   return pool[r % pool.length];
 }
@@ -3186,6 +3186,7 @@ function renderItem0(c, mode){
   const box = $("#sessionBox"), x = t();
   const hf = !!S.meta.settings.handsFree;
   if(hf && mode === "write") mode = (c.example && trShow(c)) ? "speak" : "recall";
+  if(mode === "speak" && !SR && !hf) return renderItem(c, S.meta.settings.writing ? "write" : "recall");   // 저장된 판에 남은 말하기 문제도 음성 인식이 없으면 쓰기로
   if(mode === "study" || mode === "cloze"){
     const p = clozeParts(c);
     if(mode === "cloze" && !p) return renderItem(c, "recall");
@@ -4033,7 +4034,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v215";
+const APP_VER = "v216";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -6157,13 +6158,42 @@ function diagBoot(){ const q = new URLSearchParams(location.search); if(q.get("d
 
 /* ④ 인스타 단어 바로가기: meowca.app/?w=<단어>&src=ig_<이름> — 단어장 데이터(유행어·레벨 세트)에서 찾아 처음 온 사람은 설정 없이 그 단어가 든 첫 판, 이미 쓰는 사람은 카드 한 장 + 「단어장에 넣기」. 없으면 그냥 첫 화면 */
 const WL_W = (() => { try{ return (new URLSearchParams(location.search).get("w") || "").trim().slice(0, 40); }catch(_){ return ""; } })();
+const WL_R = (() => { try{ return (new URLSearchParams(location.search).get("r") || "").trim().slice(0, 20); }catch(_){ return ""; } })();   // &r=읽기: 같은 표제어가 여러 레벨에 있을 때
 let WL_PENDING = !!WL_W;   // 찾는 동안 첫 설정 창을 띄우지 않음
 const wlLangOf = w => /[가-힯ㄱ-ㆎ]/.test(w) ? "ko" : /[぀-ヿ㐀-鿿ｦ-ﾟ]/.test(w) ? "ja" : /[a-zA-ZñÑáéíóúü]/.test(w) ? "es" : "";
-async function wlFind(w){ const lang = wlLangOf(w); if(!lang) return null; const nw = norm(w), langs = lang === "es" ? ["es", "en"] : [lang];
+/* 링크 단어 찾기(검수단 R1-46-1·4): ① 표제어 그대로 ② (ja) 활용형을 사전형으로 되돌린 후보(晴れた→晴れる·狭かった→狭い·静かな→静か) ③ 오쿠리가나 변이(気づく→気付く) ④ 가나로 쓴 단어는 읽기 일치(きれい→綺麗). &r=읽기 가 있으면 같은 표제어가 여러 레벨에 있을 때 그 읽기 항목(一 ひと → N2) */
+function wlDeconj(w){ const out = [], add = s => { if(s && s !== w && !out.includes(s)) out.push(s); }; let m;
+  const I2U = { い:"う", き:"く", ぎ:"ぐ", し:"す", ち:"つ", に:"ぬ", び:"ぶ", み:"む", り:"る" }, A2U = { わ:"う", か:"く", が:"ぐ", さ:"す", た:"つ", な:"ぬ", ば:"ぶ", ま:"む", ら:"る" };
+  if((m = w.match(/^(.+?)(かった|くなかった|くない|くて|ければ)$/))) add(m[1] + "い");
+  if((m = w.match(/^(.+?)(ませんでした|ました|ません|ましょう|ます)$/))){ add(m[1] + "る"); const l = m[1].slice(-1); if(I2U[l]) add(m[1].slice(0, -1) + I2U[l]); }
+  if((m = w.match(/^(.+?)(なかった|なくて|ない)$/))){ add(m[1] + "る"); const l = m[1].slice(-1); if(A2U[l]) add(m[1].slice(0, -1) + A2U[l]); }
+  if((m = w.match(/^(.+)(った|って)$/))) ["う", "つ", "る"].forEach(e => add(m[1] + e));
+  if((m = w.match(/^(.+)(いた|いて)$/))) add(m[1] + "く");
+  if((m = w.match(/^(.+)(いだ|いで)$/))) add(m[1] + "ぐ");
+  if((m = w.match(/^(.+)(んだ|んで)$/))) ["む", "ぶ", "ぬ"].forEach(e => add(m[1] + e));
+  if((m = w.match(/^(.+)(した|して)$/))){ add(m[1] + "す"); add(m[1] + "する"); }
+  if((m = w.match(/^(.+)(た|て)$/))) add(m[1] + "る");
+  if((m = w.match(/^(.+)(だった|でした|です|な|に|だ)$/)) && RX_KJ.test(m[1])) add(m[1]);
+  return out; }
+const wlReads = it => String(it[1] || "").split(/\s*[;；,、]\s*/).map(z => toHira(norm(z)).replace(/\s+/g, "")).filter(Boolean);
+async function wlFind(w, rd){ const lang = wlLangOf(w); if(!lang) return null; const nw = norm(w), langs = lang === "es" ? ["es", "en"] : [lang];
+  const want = rd ? toHira(norm(rd)).replace(/\s+/g, "") : "";
   for(const lg of langs){
     if(CORE_SL.includes(lg)){ try{ const r = await fetch(SLANG_BASE + lg + "_core.json", { cache: "no-cache" }); if(r.ok){ const x = ((await r.json()).terms || []).find(z => norm(z.t) === nw && z.ex && z.ex.length); if(x) return { lang: lg, kind: "slang", x }; } }catch(_){} }
     let idx = null; try{ idx = await presetIndex(); }catch(_){} const set = idx && idx.sets[lg]; if(!set) continue;
-    for(const lv of set.levels){ let data; try{ data = await presetData(lg + "-" + lv.id); }catch(_){ continue; } const it = (data.items || []).find(z => z && z[0] && norm(z[0]) === nw); if(it) return { lang: lg, kind: "preset", lv: lv.id, it }; } }
+    const all = [];   // [lv, item]
+    for(const lv of set.levels){ let data; try{ data = await presetData(lg + "-" + lv.id); }catch(_){ continue; }
+      const ex = (data.items || []).filter(z => z && z[0] && norm(z[0]) === nw);
+      if(ex.length && !want){ return { lang: lg, kind: "preset", lv: lv.id, lvo: lv, it: ex[0] }; }
+      (data.items || []).forEach(z => { if(z && z[0]) all.push([lv, z]); }); }
+    const hitOf = (pr, via) => { const f = all.filter(([, z]) => pr(z)); if(!f.length) return null; const g = (want && f.find(([, z]) => wlReads(z).includes(want))) || f[0];
+      return { lang: lg, kind: "preset", lv: g[0].id, lvo: g[0], it: g[1], via }; };
+    let h = hitOf(z => norm(z[0]) === nw, ""); if(h) return h;
+    if(lg !== "ja") continue;
+    const cands = wlDeconj(nw), kana = v => /^[぀-ヿー]+$/.test(v), hv = v => toHira(v);
+    for(const cw of cands){ h = hitOf(z => norm(z[0]) === cw, "form"); if(h) return h; }
+    for(const cw of [nw, ...cands]) if(RX_KJ.test(cw)){ h = hitOf(z => RX_KJ.test(z[0]) && okuriMatch(cw, z[0], wlReads(z)[0] || ""), cw === nw ? "okuri" : "form"); if(h) return h; }
+    for(const cw of [nw, ...cands]) if(kana(cw)){ h = hitOf(z => RX_KJ.test(z[0]) && wlReads(z).includes(hv(cw)), cw === nw ? "read" : "form"); if(h) return h; } }
   return null; }
 function wlDeck(lang){ let d = decks().find(z => z.wlink === lang); if(!d){ d = addDeck(S.meta.settings.ui === "ja" ? "🔗 リンクの単語" : "🔗 링크 단어"); d.wlink = lang; } return d; }
 /* 카드 하나 만들기(S.cards에 넣지 않음): 유행어는 topUpCore와, 레벨 세트는 materialize와 같은 규칙 */
@@ -6175,24 +6205,31 @@ const wlHave = (lang, w) => Object.values(S.cards).find(c => (c.lang || "es") ==
 function wlPut(c){ c.wlPri = Date.now(); c.created = Date.now(); S.cards[c.id] = c; save(); return c; }   // wlPri: 새 단어 중 맨 먼저 나옴(아직 안 푼 동안만)
 function wlClean(){ try{ const q = new URLSearchParams(location.search); if(!q.has("w")) return; q.delete("w"); history.replaceState(history.state, "", location.pathname + (q.toString() ? "?" + q : "") + location.hash); }catch(_){} }
 async function wlBoot(){ if(!WL_W || wlBoot._done) return; wlBoot._done = 1; const fresh = needSetup(); let hit = null;
-  try{ hit = await Promise.race([wlFind(WL_W), new Promise(r => setTimeout(() => r(null), 9000))]); }catch(_){}
+  try{ hit = await Promise.race([wlFind(WL_W, WL_R), new Promise(r => setTimeout(() => r(null), 9000))]); }catch(_){}
   wlClean(); WL_PENDING = false; const src = (new URLSearchParams(location.search).get("src") || (S.meta.attr || {}).src || "").slice(0, 80);
-  if(!hit){ track("wlink", { w: WL_W, found: 0, fresh: fresh ? 1 : 0, src }); if(fresh) maybeSetup(); return; }
-  const lang = hit.lang;
-  if(fresh){ const st = S.meta.settings; if(lang === "ja") setUiLang("ko"); else if(lang === "ko") setUiLang("ja"); st.lang = lang; st.handsFree = false; S.meta.setup = 1; S.meta.tutAsked = 1; S.meta.tutWant = 0;
+  if(!hit){ track("wlink", { w: WL_W, found: 0, fresh: fresh ? 1 : 0, src }); if(fresh) maybeSetup();
+    setTimeout(() => toast(S.meta.settings.ui === "ja" ? `「${WL_W}」は単語帳のデータになかったニャ` : `「${WL_W}」은(는) 단어장 데이터에 없었다냥`), fresh ? 600 : 0); return; }
+  const lang = hit.lang, hw = hit.kind === "slang" ? hit.x.t : hit.it[0];
+  if(fresh){ const st = S.meta.settings, qu = new URLSearchParams(location.search).get("ui");
+    if(["ko", "ja"].includes(qu) && qu !== lang) setUiLang(qu); else if(lang === "ja") setUiLang("ko"); else if(lang === "ko") setUiLang("ja");   /* 링크의 ?ui= 를 따름(학습 언어와 같으면 못 따름, R1-46-3) */ st.lang = lang; st.handsFree = false; S.meta.setup = 1; S.meta.tutAsked = 1; S.meta.tutWant = 0;
     $("#setupBox") && $("#setupBox").remove();
     try{ const idx = await presetIndex(), set = idx.sets[lang]; if(set){ const lv = set.levels[0], data = await presetData(lang + "-" + lv.id), d = addDeck(presetDeckName(lang, lv)); d.preset = lang + "-" + lv.id; d.cursor = 0; materialize(d, data, PRESET_CHUNK); } }catch(_){}
-    const c = wlHave(lang, WL_W) || wlMake(hit, wlDeck(lang).id); if(c && !S.cards[c.id]) wlPut(c); else if(c){ c.wlPri = Date.now(); save(); }
+    const c = wlHave(lang, hw) || wlMake(hit, wlDeck(lang).id); if(c && !S.cards[c.id]) wlPut(c); else if(c){ c.wlPri = Date.now(); save(); }
     track("wlink", { w: WL_W, found: 1, fresh: 1, how: "start", lang, kind: hit.kind, src });
-    try{ fillLangs(); fillVoices(); }catch(_){} renderAll(); drawRain(); setTimeout(() => { if(!SES){ showView("today"); startSession(); } }, 200); return; }
-  const have = wlHave(lang, WL_W), c = have || wlMake(hit, null); if(!c) return; wlShow(c, !!have, hit);
+    try{ fillLangs(); fillVoices(); }catch(_){} renderAll(); drawRain(); setTimeout(() => { if(!SES){ showView("today"); startSession(); } }, 200);
+    try{ const idx = await presetIndex(), set = idx.sets[lang]; if(hit.lvo && set && set.levels[0] && hit.lv !== set.levels[0].id){ const ja = S.meta.settings.ui === "ja";   // R1-46-6: 링크 단어 레벨 알림
+      setTimeout(() => toast(ja ? `「${hw}」は${lvLabel(hit.lvo)}の単語ニャ。ほかは${lvLabel(set.levels[0])}から` : `「${hw}」은(는) ${lvLabel(hit.lvo)} 단어다냥. 나머지는 ${lvLabel(set.levels[0])}부터`), 900); } }catch(_){}
+    return; }
+  const have = wlHave(lang, hw), c = have || wlMake(hit, null); if(!c) return; wlShow(c, !!have, hit);
   track("wlink", { w: WL_W, found: 1, fresh: 0, how: have ? "have" : "show", lang, kind: hit.kind, src }); }
 function wlShow(c, have, hit){ if($("#wlPop")) return; const ja = S.meta.settings.ui === "ja", d = document.createElement("div"); d.id = "wlPop"; d.className = "santa-pop wl-pop";
   const rd = c.reading && c.reading !== c.word ? `<small class="wl-r">${esc(c.reading)}</small>` : "", other = (c.lang || "es") !== S.meta.settings.lang;
   const same = (c.lang || "es") === S.meta.settings.ui;   // 링크 단어 언어 = 화면 언어: 뜻(영어로 채워짐)을 안 보이고, 넣기·학습 언어 바꾸기 안 함
   const sameNote = ja ? "日本語の画面では日本語の単語は学べないニャ" : "한국어 화면에선 한국어 단어를 배울 수 없다냥";
-  d.innerHTML = `<div class="santa-card wl-card"><span class="wl-tag">${ja ? "リンクの単語" : "링크로 온 단어"} · ${esc(t().langNames[c.lang] || c.lang)}</span><b class="wl-w">${esc(c.word)}</b>${rd}
-    ${same && !have ? "" : `<p class="wl-m">${esc(c.meaning || "")}</p>`}${c.example ? `<p class="wl-ex">${esc(c.example)}</p>` : ""}
+  let mm = String(c.meaning || ""); if(c.reading && mm.startsWith(c.reading)) mm = mm.slice(c.reading.length).replace(/^\s*[·・]\s*/, "") || mm;   // R1-46-5: 읽기 두 번 안 보임
+  const lvb = hit && hit.lvo ? ` · <em class="wl-lv">${esc(lvLabel(hit.lvo))}</em>` : "", via = hit && hit.via && norm(WL_W) !== norm(c.word) ? `<small class="wl-via">${ja ? "リンクの形" : "링크 속 모양"}: ${esc(WL_W)}</small>` : "";
+  d.innerHTML = `<div class="santa-card wl-card"><span class="wl-tag">${ja ? "リンクの単語" : "링크로 온 단어"} · ${esc(t().langNames[c.lang] || c.lang)}${lvb}</span><b class="wl-w">${esc(c.word)}</b>${rd}${via}
+    ${same && !have ? "" : `<p class="wl-m">${esc(mm)}</p>`}${c.example ? `<p class="wl-ex">${esc(c.example)}</p>` : ""}
     <div class="wl-btns">${have ? `<button type="button" class="btn primary" id="wlGo">${ja ? "単語帳で見る" : "단어장에서 보기"}</button>` : same ? "" : `<button type="button" class="btn primary" id="wlAdd">${ja ? "単語帳に入れる" : "단어장에 넣기"}</button>`}<button type="button" class="btn ghost" id="wlX">${ja ? "閉じる" : "닫기"}</button></div>
     ${same && !have ? `<p class="wl-note" id="wlSame">${sameNote}</p>` : have ? `<p class="wl-note">${ja ? "もう単語帳にあるニャ" : "이미 단어장에 있다냥"}</p>` : ""}</div>`;
   document.body.appendChild(d); try{ sfxPoyon(.4); }catch(_){}
@@ -6788,7 +6825,7 @@ function frCat(z){ if(!z) return; const x = frt(), it = z.fur && COS.find(c => c
   const im = bg.querySelector("#frCatImg"); let n = 0; im.onclick = () => { im.classList.remove("boing"); void im.offsetWidth; im.classList.add("boing"); if(++n === 1) track("fr_cat_pet", {}); try{ navigator.vibrate && navigator.vibrate(15); }catch(_){} };
   bg.querySelector("#frCatCard").onclick = () => { closePop(); const e = frEvents().find(q => q.fid === z.id); cardMake(z, e ? e.k : "free"); }; }
 
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
