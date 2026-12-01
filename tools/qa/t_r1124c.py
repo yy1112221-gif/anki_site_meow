@@ -22,7 +22,7 @@ async def main():
       await seed(pg, meta("ja"), "?buy=snk_s"); await pg.wait_for_timeout(600)
       sh=await pg.evaluate("()=>[...document.querySelectorAll('.sup-ov')].map(e=>e.textContent).join('|')")
       ok(f"{vw} ja ?buy=snk_s 결제 시트 안 열림", await pg.evaluate("()=>!document.querySelector('#payGo')") and "원" not in sh, sh[:80])
-      await pg.evaluate("()=>window.__t.payOpen('snk_s')"); tt=await pg.evaluate("()=>document.querySelector('#toast').textContent")
+      await pg.evaluate("()=>window.__t.payOpen('snk_s')"); tt=await pg.evaluate("()=>{ const g=document.querySelector('#prRegGo'); return document.querySelector('#toast').textContent+(g?g.parentElement.textContent:''); }")   # 12-01~ 일본 출시 기념 기간엔 토스트 대신 「準備中」 사전 의향 팝업(prPrereg)
       ok(f"{vw} ja payOpen → 準備中 토스트(한글 0)", "準備中" in tt and not HG.search(tt), tt)
       ok(f"{vw} ja payOpen 시트 없음", await pg.evaluate("()=>!document.querySelector('#payGo')"))
       # ② ja 푸터·설정 상점 링크 없음

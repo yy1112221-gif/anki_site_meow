@@ -1,8 +1,9 @@
+# + R1-30-2 tchi(っち)·thi(てぃ)·dhi(でぃ)
 # 화면 로마자 자판 변환(rjStep): nn 뒤 자음에서 ん이 두 번 들어가던 버그(검수단 #29~#32) + 회귀
 import asyncio, sys
 from playwright.async_api import async_playwright
 CASES=[("kannji","かんじ"),("kanji","かんじ"),("kanna","かんな"),("konnnichiha","こんにちは"),("konnichiha","こんにちは"),
-       ("sennpai","せんぱい"),("hon'ya","ほんや"),("honnya","ほんや"),("kitte","きって"),("shinbun","しんぶん"),("nninngen","んにんげん"),("tennki","てんき")]
+       ("sennpai","せんぱい"),("hon'ya","ほんや"),("honnya","ほんや"),("kitte","きって"),("shinbun","しんぶん"),("nninngen","んにんげん"),("tennki","てんき"),("dotchi","どっち"),("docchi","どっち"),("matchi","まっち"),("pa-thi-","ぱーてぃー"),("dhisuko","でぃすこ"),("thu-","てゅー"),("dhu","でゅ"),("kitte","きって"),("tchi","っち"),("chi","ち"),("tsu","つ"),("di","ぢ"),("shi","し"),("yes","いぇs")]
 async def main():
   async with async_playwright() as pw:
     b=await pw.chromium.launch(); pg=await b.new_page(); errs=[]; pg.on("pageerror",lambda e:errs.append(str(e)))

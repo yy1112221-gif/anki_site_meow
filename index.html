@@ -2742,14 +2742,18 @@ const RJ = (() => { const m = { "-":"ー", ",":"、", ".":"。", "n'":"ん", "xt
   const R = { "":"あいうえお", k:"かきくけこ", s:"さしすせそ", t:"たちつてと", n:"なにぬねの", h:"はひふへほ", m:"まみむめも", r:"らりるれろ", g:"がぎぐげご", z:"ざじずぜぞ", d:"だぢづでど", b:"ばびぶべぼ", p:"ぱぴぷぺぽ", x:"ぁぃぅぇぉ", l:"ぁぃぅぇぉ" };
   Object.entries(R).forEach(([c, ks]) => Array.from("aiueo").forEach((v, i) => { if(!m[c + v]) m[c + v] = ks[i]; }));
   [["ky","き"],["gy","ぎ"],["sh","し"],["sy","し"],["j","じ"],["jy","じ"],["zy","じ"],["ch","ち"],["cy","ち"],["ty","ち"],["ny","に"],["hy","ひ"],["by","び"],["py","ぴ"],["my","み"],["ry","り"],["dy","ぢ"]].forEach(([c, k]) => { m[c + "a"] = k + "ゃ"; m[c + "u"] = k + "ゅ"; m[c + "o"] = k + "ょ"; if(/^(sh|j|ch)$/.test(c)) m[c + "e"] = k + "ぇ"; });
-  m.ja = "じゃ"; m.ju = "じゅ"; m.jo = "じょ"; return m; })();
+  m.ja = "じゃ"; m.ju = "じゅ"; m.jo = "じょ";
+  [["th","て"],["dh","で"]].forEach(([c, k]) => { m[c + "a"] = k + "ゃ"; m[c + "i"] = k + "ぃ"; m[c + "u"] = k + "ゅ"; m[c + "e"] = k + "ぇ"; m[c + "o"] = k + "ょ"; });   // thi→てぃ·dhi→でぃ(R1-30-2)
+  m.twu = "とぅ"; m.dwu = "どぅ"; m.ye = "いぇ"; return m; })();
 const RJ_KEYS = Object.keys(RJ);
 function rjStep(st){ let out = "", p = st.p; for(let g = 0; g < 8 && p; g++){
     if(p.startsWith("nn") && p.length >= 3){ out += "ん"; p = "aiueo".includes(p[2]) ? p.slice(1) : p.slice(2); continue; }   // nn+모음은 ん+な행(kanna→かんな), nn+자음은 ん 하나(kannji→かんじ)
     if(p === "nn") break;
     if(RJ[p]){ out += RJ[p]; p = ""; break; }
+    if(p.startsWith("tch")){ out += "っ"; p = p.slice(1); continue; }   // tchi→っち(どっち·マッチ, R1-30-2)
     if(p.length >= 2 && p[0] === p[1] && !"aiueon".includes(p[0]) && /[a-z]/.test(p[0])){ out += "っ"; p = p.slice(1); continue; }
     if(p[0] === "n" && p.length >= 2 && !"aiueoy'n".includes(p[1])){ out += "ん"; p = p.slice(1); continue; }
+    if(p === "tc") break;   // tch 기다림
     if(!RJ_KEYS.some(k => k.startsWith(p))){ out += p[0]; p = p.slice(1); continue; }
     break; }
   st.c += out; st.p = p; }
@@ -3099,7 +3103,7 @@ function trapOpts(c){ const jx = jaxOf(c), rd = readingOf(c); if(!jx || !rd || !
   const tr = [...new Set(jx.trap.map(String).filter(x => x && x !== rd))].slice(0, 3); if(!tr.length) return null;
   return { q: c.word, sub: meanOnly(c.meaning), ans: rd, opts: shuffle([rd, ...tr]), juku: !!jx.juku }; }
 function pickOpts(c){ const ans = meanOnly(qMean(c.meaning, c)) || meanOnly(c.meaning); if(!ans) return null; const mine = new Set(meanToks(ans)), lang = c.lang || "es", end = Array.from(c.word || "").pop() || "";
-  const seen = new Set([norm(ans)]), pool = cardsHere().filter(o => o.id !== c.id && (o.lang || "es") === lang && o.meaning && !o.script).map(o => ({ o, m: meanOnly(qMean(o.meaning, o)) })).filter(z => z.m && !meanToks(z.m).some(x => mine.has(x)));
+  const seen = new Set([norm(ans)]), pool = cardsHere().filter(o => o.id !== c.id && (o.lang || "es") === lang && o.meaning && !o.script && norm(o.word) !== norm(c.word)).map(o => ({ o, m: meanOnly(qMean(o.meaning, o)) })).filter(z => z.m && !meanToks(z.m).some(x => mine.has(x)));
   const score = z => (z.o.deck === c.deck ? 4 : 0) + (Math.abs((z.o.level || 0) - (c.level || 0)) <= 1 ? 2 : 0) + ((Array.from(z.o.word || "").pop() || "") === end ? 3 : 0) + Math.random() * 1.5;
   const out = []; pool.map(z => [score(z), z]).sort((a, b) => b[0] - a[0]).forEach(([, z]) => { if(out.length >= 3) return; const k = norm(z.m); if(seen.has(k)) return; seen.add(k); out.push(z.m); });
   if(out.length < 3) return null; return { q: c.word, sub: "", ans, opts: shuffle([ans, ...out]) }; }
@@ -3949,7 +3953,7 @@ $("#btnCopy").onclick = async () => { const d = exportData(); try{ await navigat
 function importJSON(text){
   try{
     const d = JSON.parse(text); const arr = Array.isArray(d) ? d : (d.cards || []); let n = 0;
-    arr.forEach(c => { if(!c || !c.word) return; const lang = c.lang || "es"; const ex = Object.values(S.cards).find(o => (o.lang||"es") === lang && norm(o.word) === norm(c.word)); const card = Object.assign(newCard(c), c, { id: ex ? ex.id : (c.id || uid()), lang, u: Date.now() }); if(!Array.isArray(card.log)) card.log = []; S.cards[card.id] = card; n++; });
+    arr.forEach(c => { if(!c || !c.word) return; const lang = c.lang || "es"; const ex = Object.values(S.cards).find(o => (o.lang||"es") === lang && norm(o.word) === norm(c.word) && !o.slang === !c.slang); const card = Object.assign(newCard(c), c, { id: ex ? ex.id : (c.id || uid()), lang, u: Date.now() }); if(!Array.isArray(card.log)) card.log = []; S.cards[card.id] = card; n++; });
     if(d.settings) S.meta.settings = Object.assign({}, DEFAULT_SETTINGS, S.meta.settings, d.settings);
     if(d.days) Object.keys(d.days).forEach(k => { if(S.meta.days[k] !== true) S.meta.days[k] = d.days[k]; });
     save(); applyUi(); toast(t().imported(n)); return true;
@@ -4029,7 +4033,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v214";
+const APP_VER = "v215";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -5814,16 +5818,19 @@ function askSlangMix(lang, d){   // 얼마나 섞을지 무조건 물어봄 (추
     d.slangMix = mix; d.on = true; const n = await topUpSlang(d); save(); renderAll(); toast(x.slDone(n, mix)); renderPresets(); renderSlangBox(lang); }); }
 async function topUpSlang(d){ const lang = d.preset.split("-")[0]; let j; try{ const r = await fetch(SLANG_BASE + lang + (CORE_SL.includes(lang) ? "_core" : "") + ".json", { cache: "no-cache" }); if(!r.ok) return 0; j = await r.json(); }catch(e){ return 0; }
   if(CORE_SL.includes(lang)) return topUpCore(d, j, lang);
-  const have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang).map(c => norm(c.word))); let n = 0; const now = Date.now();
+  const have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && c.slang).map(c => norm(c.word))); let n = 0; const now = Date.now();   // 중복은 유행어 카드끼리만(표준 단어와 겹쳐도 유행어 카드는 따로 — R1-27-1)
   (j.terms || []).filter(x => x.ex && x.ex.length && x.def && x.def.length && (x.cue == null || x.cue >= 1)).slice(0, 40).forEach((x, i) => { if(have.has(norm(x.t))) return;
     const c = newCard({ word: x.t, deck: d.id, lang }); c.slang = 1; c.lazy = 1; c.meaning = ""; c.gloss = (x.def || []).find(d => !/[?？]\s*$|^¿/.test(d)) || ""; const exs = x.ex.filter(e => e.toLowerCase().includes(x.t.toLowerCase())); if(!exs.length) return; c.example = exs[0]; x.ex = exs; c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; c.created = now + i;
     S.cards[c.id] = c; have.add(norm(x.t)); n++; });
   d.slangAt = Date.now(); return n; }
 /* 스페인어 유행어: 자동 수집 목록은 영어·포르투갈어가 섞여서, 사람이 고른 slang/es_core.json(뜻·예문 포함)만 쓴다 */
 const CORE_SL = ["es", "ko", "ja"];   // 사람이 고른 유행어 목록을 쓰는 언어
-function topUpCore(d, j, lang){ lang = lang || "es"; const ui = S.meta.settings.ui === "ja" ? "ja" : "ko", have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang).map(c => norm(c.word))); let n = 0; const now = Date.now();
+/* 중복 키 = (단어, 유행어 여부): 草·神·尊い·優勝처럼 표준 단어와 겹치는 유행어도 유행어 카드로 따로 넣고, 뜻에 「(유행어)」 표시(R1-27-1). 이미 있는 카드는 안 건드림 */
+const slMark = ui => ui === "ja" ? "（スラング）" : " (유행어)";
+function slStdHas(lang){ return new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && !c.slang).map(c => norm(c.word))); }
+function topUpCore(d, j, lang){ lang = lang || "es"; const ui = S.meta.settings.ui === "ja" ? "ja" : "ko", have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && c.slang).map(c => norm(c.word))), std = slStdHas(lang); let n = 0; const now = Date.now();
   (j.terms || []).forEach((x, i) => { if(have.has(norm(x.t)) || !x.ex || !x.ex.length) return;
-    const c = newCard({ word: x.t, deck: d.id, lang }); c.slang = 1; c.meaning = x[ui] || x.ko || ""; c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; c.created = now + i;
+    const c = newCard({ word: x.t, deck: d.id, lang }); c.slang = 1; c.meaning = x[ui] || x.ko || ""; if(c.meaning && std.has(norm(x.t)) && !/유행어|スラング/.test(c.meaning)) c.meaning += slMark(ui); c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; c.created = now + i;
     S.cards[c.id] = c; have.add(norm(x.t)); n++; });
   d.slangAt = Date.now(); return n; }
 async function esSlangClean(){ for(const lang of CORE_SL){ try{ await slangCleanLang(lang); }catch(_){} } }
@@ -5858,7 +5865,7 @@ const PRESET_CHUNK = 60, PRESET_LOW = 25, PRESET_DATA = {};
 async function presetData(id){ if(PRESET_DATA[id]) return PRESET_DATA[id]; const r = await fetch(`presets/${id}.json`); if(!r.ok) throw new Error("preset"); return (PRESET_DATA[id] = await r.json()); }
 function materialize(d, data, want){
   if(data && data.kind === "frame") return materializeFrame(d, data, want);
-  const lang = d.preset.split("-")[0], ui = S.meta.settings.ui, have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang).map(c => norm(c.word)));
+  const lang = d.preset.split("-")[0], ui = S.meta.settings.ui, have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && !c.slang).map(c => norm(c.word)));   // 유행어 카드는 표준 단어를 막지 않음(R1-27-1)
   if(data.ord && d.ord !== data.ord){ d.cursor = 0; d.ord = data.ord; }   // 단어장 순서가 바뀌면 처음부터 (이미 있는 단어는 건너뜀)
   const skip = new Set((d.skip || []).map(w => w.toLowerCase())); const now = Date.now(); let n = 0, i = d.cursor || 0;
   for(; i < data.items.length && n < want; i++){
@@ -6781,7 +6788,7 @@ function frCat(z){ if(!z) return; const x = frt(), it = z.fur && COS.find(c => c
   const im = bg.querySelector("#frCatImg"); let n = 0; im.onclick = () => { im.classList.remove("boing"); void im.offsetWidth; im.classList.add("boing"); if(++n === 1) track("fr_cat_pet", {}); try{ navigator.vibrate && navigator.vibrate(15); }catch(_){} };
   bg.querySelector("#frCatCard").onclick = () => { closePop(); const e = frEvents().find(q => q.fid === z.id); cardMake(z, e ? e.k : "free"); }; }
 
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
