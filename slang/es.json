@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:24:35.981952Z",
+ "updated": "2026-12-01T22:58:20.356975Z",
  "lang": "es",
  "terms": [
   {
@@ -12,8 +12,43 @@
    "first": "2026-11-18",
    "def": [],
    "ex": [],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 9
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 8
+  },
+  {
+   "t": "farmear aura",
+   "n": 3,
+   "src": [
+    "bing_news"
+   ],
+   "s": 5,
+   "first": "2026-11-18",
+   "def": [
+    "\"Farmear aura\" combina un término propio de los videojuegos con una tendencia que se volvió viral en TikTok.",
+    "Farmear aura: la expresión nació de la combinación entre un término gamer y el concepto de \"aura\", utilizado para describir la presencia de una persona.",
+    "Mas o que significa exatamente “farmear aura” e porque é que há adolescentes a competir para a conseguir?"
+   ],
+   "ex": [
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
+    "Al unir ambos conceptos aparece “farmear aura”, es decir, hacer algo que aumenta la percepción de carisma o actitud de una persona .",
+    "\"Farmear aura\": la nueva tendencia de redes transforma las situaciones cotidianas en un juego imaginario donde cada gesto puede sumar o restar puntos de popularidad.",
+    "Hablemos sobre una de las tendencias más populares del momento: farmear aura ."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 3
+  },
+  {
+   "t": "slopaganda",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 3
   },
   {
    "t": "demure",
@@ -30,12 +65,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 14
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 9
   },
   {
    "t": "a la",
@@ -52,8 +87,21 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 7
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 9
+  },
+  {
+   "t": "anotop at",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 1
   },
   {
    "t": "bibi",
@@ -73,8 +121,282 @@
     "La palabra “Bibi” se utiliza en Afganistán como una forma de dirigirse respetuosamente a una mujer .",
     "‘Bibi’ es una expresión tradicional utilizada en Afganistán para dirigirse respetuosamente a las mujeres."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 3
+  },
+  {
+   "t": "alv",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "initialism of a la verga",
+    "Qué significa ALV para los jóvenes",
+    "Te explicamos el verdadero significado de las siglas virales ‘ALV’ Que los jóvenes tienen su propio idioma parece una realidad universal."
+   ],
+   "ex": [
+    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
+    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
+    "Las siglas 'ALV' son un ejemplo."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 5
+  },
+  {
+   "t": "cringe",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Entre los nuevos modismos, está el término “cringe” .",
+    "Cringe: cuál es su significado Ahora dicen “me da cringe” .",
+    "Un ejemplo de ello es el caso del término ‘cringe’."
+   ],
+   "ex": [
+    "La RAE recomienda sustituir cringe por vergüenza ajena, grima o dentera según el contexto.",
+    "El anterior “me da vergüenza ajena” es el actual “me da cringe” .",
+    "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
+    "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 5
+  },
+  {
+   "t": "npc",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Con el lanzamiento de GTA 6 , hay un término que se repite constantemente entre los jugadores: NPC.",
+    "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador .",
+    "Ahora ya entiendes que significa NPC y sabrás de que hablan cuando veas un vídeo en redes sociales."
+   ],
+   "ex": [
+    "- NPC (persona que actúa sin personalidad o de modo automático).",
+    "Comenzando por NPC, las siglas de Non Playable Character que en el argot de los videojuegos es como se llama a un personaje no jugable.",
+    "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
+    "¿ Por qué se dice que NPC es un insulto ?"
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 4
+  },
+  {
+   "t": "shippear",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Responder a @livhg0 significado de #shippear en la chamacada ????????",
+    "De acuerdo con la RAE \"Shippear\" proviene de la palabra en inglés \"relationship\", que significa \"relación\".",
+    "to ship ; to support or approve of a fictional romantic relationship between two characters"
+   ],
+   "ex": [
+    "Shippear es desear que dos personas estén en una relación de pareja.",
+    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
+    "- Shippear (querer que dos personas sean pareja).",
+    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 3
+  },
+  {
+   "t": "delulu",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Delulu vem de “delusional”, que, em português, significa “delirante”.",
+    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?"
+   ],
+   "ex": [
+    "Você sabe o que é ser “delulu” ?",
+    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
+    "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
+    "- Delulu (persona que vive demasiado en su propia fantasía)."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 5
+  },
+  {
+   "t": "prime",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "prime ( the most active, thriving, or successful stage or period )",
+    "second-person singular imperative"
+   ],
+   "ex": [
+    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
+    "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
+    "No es la primera vez que sucede algo así.",
+    "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 4
+  },
+  {
+   "t": "ghostear",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse.",
+    "Para sustituir \"ghosting\" o \"ghostear\" en español , podrías emplear el término \"fantasmear\" .",
+    "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear ."
+   ],
+   "ex": [
+    "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
+    "Por supuesto que estamos hablando de ghostear sin motivo aparente.",
+    "\"Ghosting\" y \"ghostear\" son anglicismos que hemos adoptado en el idioma español .",
+    "Esta acción tiene un nombre y se llama ghostear."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 4
+  },
+  {
+   "t": "chats",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Que WhatsApp guarde una copia de tus chats no significa que lo haga gratis para tu cuenta de Google.",
+    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?",
+    "Entonces, una vez aclarado qué significa en WhatsApp el error algo falló con tu historial de chats, ¿cómo solucionarlo?"
+   ],
+   "ex": [
+    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
+    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
+    "El punto verde ayuda a localizar los mensajes o chats pendientes por leer.",
+    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 6
+  },
+  {
+   "t": "aura",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-30",
+   "def": [
+    "La palabra \" aura \" existe desde mucho antes de TikTok o los videojuegos y posee diferentes significados.",
+    "Así, “farmear aura” significa, en términos simples, realizar acciones que aumenten la percepción de carisma o prestigio frente a los demás ."
+   ],
+   "ex": [
+    "A Laura se le ve el aura.",
+    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
+    "Pero para muchos adolescentes es una competencia perfectamente entendible: están “farmeando aura” ."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 6
+  },
+  {
+   "t": "padrear",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "El término \" padrear \" aparece en el diccionario de la Real Academia Española con dos acepciones.",
+    "to look like or behave like one's father",
+    "to be the very best, to be awesome , to be the boss"
+   ],
+   "ex": [
+    "\" Padrear \" podría considerarse la palabra sucesora de \" molar \"."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 1
+  },
+  {
+   "t": "padre",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "father , parent",
+    "father",
+    "Padrear: el significado de la palabra de moda que cuesta descifrar a los adultos."
+   ],
+   "ex": [
+    "Cuando los padres entienden el lenguaje que utilizan sus hijos en el ámbito digital desaparecen los malentendidos, resulta mucho más fácil mantener conversaciones de calidad.",
+    "Se armó un escándalo padre .",
+    "La figura del padre come principale supporto tecnico ha generato commenti da quando Jódar ha iniziato a irrompere nell'élite."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 5
+  },
+  {
+   "t": "no puedo más",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "side quest",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "boomers",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "farmeando aura",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "divorciada",
@@ -116,269 +438,6 @@
    ],
    "at": "2026-11-30T22:24:35.981952Z",
    "cue": 2
-  },
-  {
-   "t": "alv",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "initialism of a la verga",
-    "Qué significa ALV para los jóvenes",
-    "Te explicamos el verdadero significado de las siglas virales ‘ALV’ Que los jóvenes tienen su propio idioma parece una realidad universal."
-   ],
-   "ex": [
-    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
-    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
-    "Las siglas 'ALV' son un ejemplo."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
-  },
-  {
-   "t": "cringe",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Entre los nuevos modismos, está el término “cringe” .",
-    "Cringe: cuál es su significado Ahora dicen “me da cringe” .",
-    "Un ejemplo de ello es el caso del término ‘cringe’."
-   ],
-   "ex": [
-    "La RAE recomienda sustituir cringe por vergüenza ajena, grima o dentera según el contexto.",
-    "El anterior “me da vergüenza ajena” es el actual “me da cringe” .",
-    "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
-    "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
-  },
-  {
-   "t": "farmear aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "\"Farmear aura\" combina un término propio de los videojuegos con una tendencia que se volvió viral en TikTok.",
-    "Farmear aura: la expresión nació de la combinación entre un término gamer y el concepto de \"aura\", utilizado para describir la presencia de una persona.",
-    "Mas o que significa exatamente “farmear aura” e porque é que há adolescentes a competir para a conseguir?"
-   ],
-   "ex": [
-    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
-    "Al unir ambos conceptos aparece “farmear aura”, es decir, hacer algo que aumenta la percepción de carisma o actitud de una persona .",
-    "\"Farmear aura\": la nueva tendencia de redes transforma las situaciones cotidianas en un juego imaginario donde cada gesto puede sumar o restar puntos de popularidad.",
-    "Hablemos sobre una de las tendencias más populares del momento: farmear aura ."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 3
-  },
-  {
-   "t": "npc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Con el lanzamiento de GTA 6 , hay un término que se repite constantemente entre los jugadores: NPC.",
-    "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador .",
-    "Ahora ya entiendes que significa NPC y sabrás de que hablan cuando veas un vídeo en redes sociales."
-   ],
-   "ex": [
-    "- NPC (persona que actúa sin personalidad o de modo automático).",
-    "Comenzando por NPC, las siglas de Non Playable Character que en el argot de los videojuegos es como se llama a un personaje no jugable.",
-    "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
-    "¿ Por qué se dice que NPC es un insulto ?"
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
-  },
-  {
-   "t": "shippear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Responder a @livhg0 significado de #shippear en la chamacada ????????",
-    "De acuerdo con la RAE \"Shippear\" proviene de la palabra en inglés \"relationship\", que significa \"relación\".",
-    "to ship ; to support or approve of a fictional romantic relationship between two characters"
-   ],
-   "ex": [
-    "Shippear es desear que dos personas estén en una relación de pareja.",
-    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
-    "Entonces no se llamaba shippear, pero ella ya estaba shippeando."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
-  },
-  {
-   "t": "delulu",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Delulu vem de “delusional”, que, em português, significa “delirante”.",
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?"
-   ],
-   "ex": [
-    "Você sabe o que é ser “delulu” ?",
-    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
-    "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
-    "- Delulu (persona que vive demasiado en su propia fantasía)."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
-  },
-  {
-   "t": "prime",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "prime ( the most active, thriving, or successful stage or period )",
-    "second-person singular imperative"
-   ],
-   "ex": [
-    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
-    "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así.",
-    "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
-  },
-  {
-   "t": "ghostear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse.",
-    "Para sustituir \"ghosting\" o \"ghostear\" en español , podrías emplear el término \"fantasmear\" .",
-    "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear ."
-   ],
-   "ex": [
-    "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
-    "\"Ghosting\" y \"ghostear\" son anglicismos que hemos adoptado en el idioma español .",
-    "Esta acción tiene un nombre y se llama ghostear.",
-    "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
-  },
-  {
-   "t": "chats",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Que WhatsApp guarde una copia de tus chats no significa que lo haga gratis para tu cuenta de Google.",
-    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?",
-    "Entonces, una vez aclarado qué significa en WhatsApp el error algo falló con tu historial de chats, ¿cómo solucionarlo?"
-   ],
-   "ex": [
-    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
-    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
-    "El punto verde ayuda a localizar los mensajes o chats pendientes por leer.",
-    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 6
-  },
-  {
-   "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [
-    "La palabra \" aura \" existe desde mucho antes de TikTok o los videojuegos y posee diferentes significados.",
-    "Así, “farmear aura” significa, en términos simples, realizar acciones que aumenten la percepción de carisma o prestigio frente a los demás ."
-   ],
-   "ex": [
-    "A Laura se le ve el aura.",
-    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
-    "Pero para muchos adolescentes es una competencia perfectamente entendible: están “farmeando aura” .",
-    "“Está farmeando aura” → está realizando acciones para ganar reconocimiento."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 11
-  },
-  {
-   "t": "no puedo más",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [
-    "No puedo más con ello.",
-    "Y llega un punto en el que cuando tú tapas eso, con el tiempo tu cuerpo dice: 'Mira, no puedo más'."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 1
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [
-    "El FOMO (siglas en inglés de Fear Of Missing Out ) significa \"miedo a perderse algo\" ."
-   ],
-   "ex": [],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
-  },
-  {
-   "t": "side quest",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "boomers",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "skere",
@@ -470,46 +529,6 @@
    ],
    "at": "2026-11-23T22:10:39.470615Z",
    "cue": 2
-  },
-  {
-   "t": "padrear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "El término \" padrear \" aparece en el diccionario de la Real Academia Española con dos acepciones.",
-    "to look like or behave like one's father",
-    "to be the very best, to be awesome , to be the boss"
-   ],
-   "ex": [
-    "\" Padrear \" podría considerarse la palabra sucesora de \" molar \"."
-   ],
-   "at": "2026-11-18T22:08:31.592052Z",
-   "cue": 1
-  },
-  {
-   "t": "padre",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "father , parent",
-    "father",
-    "Padrear: el significado de la palabra de moda que cuesta descifrar a los adultos."
-   ],
-   "ex": [
-    "Cuando los padres entienden el lenguaje que utilizan sus hijos en el ámbito digital desaparecen los malentendidos, resulta mucho más fácil mantener conversaciones de calidad.",
-    "Se armó un escándalo padre .",
-    "La figura del padre come principale supporto tecnico ha generato commenti da quando Jódar ha iniziato a irrompere nell'élite."
-   ],
-   "at": "2026-11-18T22:08:31.592052Z",
-   "cue": 6
   }
  ]
 }

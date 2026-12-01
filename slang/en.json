@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:24:35.981952Z",
+ "updated": "2026-12-01T22:58:20.356975Z",
  "lang": "en",
  "terms": [
   {
@@ -19,17 +19,48 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 46
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 47
   },
   {
-   "t": "aura farming",
-   "n": 3,
+   "t": "grinding",
+   "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 8,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 4
+  },
+  {
+   "t": "breadcrumber",
+   "n": 4,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 8,
+   "first": "2026-11-30",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 4
+  },
+  {
+   "t": "aura farming",
+   "n": 4,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 8,
    "first": "2026-11-24",
    "def": [
     "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
@@ -40,35 +71,43 @@
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
     "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 9
   },
   {
-   "t": "breadcrumber",
-   "n": 2,
+   "t": "clock it",
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 6,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
+   "s": 7,
+   "first": "2026-11-18",
+   "def": [
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success",
+    "A congratulation of success ."
+   ],
+   "ex": [
+    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
+    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
+    "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 5
   },
   {
-   "t": "future-faker",
-   "n": 2,
+   "t": "future faker",
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 6,
-   "first": "2026-11-30",
+   "s": 7,
+   "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 3
   },
   {
@@ -87,12 +126,12 @@
    ],
    "ex": [
     "Skibidi we put the rhythm to the 'tism!",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome .",
-    "In other words, using skibidi in a sentence often signals the start of a deliberately absurd or ridiculous conversation.",
-    "The task of defining \"skibidi,\" a term derived from viral memes, was also taken on by the publishers."
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 13
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 12
   },
   {
    "t": "delulu",
@@ -114,84 +153,43 @@
     "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
     "Meanwhile, words like Delulu are shortened versions of existing words."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 4
   },
   {
-   "t": "clock it",
+   "t": "gooner",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success",
-    "A congratulation of success ."
-   ],
-   "ex": [
-    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
-    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
-    "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 8
-  },
-  {
-   "t": "code rot",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
-   ],
-   "ex": [
-    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
-    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
-    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
-    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 4
-  },
-  {
-   "t": "rizz",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-30",
-   "def": [
-    "To “rizz” someone means to charm or seduce them.",
-    "In contrast, unspoken rizz refers to the ability to exude charm without saying a word."
-   ],
-   "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun.",
-    "Rizz is an ability to attract or flirt successfully with potential romantic interests."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 21
-  },
-  {
-   "t": "sus",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-30",
+   "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 2
+  },
+  {
+   "t": "huss",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-20",
+   "def": [
+    "But what exactly does \"huss\" mean, and where did it come from?",
+    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
+    "A dogfish"
+   ],
+   "ex": [
+    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
+    "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\"",
+    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
+    "This meme might have been the final push that the term \"huss\" needed to go mainstream."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 18
   },
   {
    "t": "crashing out",
@@ -207,29 +205,28 @@
     "For some, “crashing out” can be a liberating release of pent-up emotions.",
     "Well, not literally — though, plenty of people actually are crashing out."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 2
   },
   {
-   "t": "bruh",
-   "n": 2,
+   "t": "looksmaxxing",
+   "n": 1,
    "src": [
-    "bing_news"
+    "google_news"
    ],
-   "s": 4,
-   "first": "2026-11-26",
+   "s": 3,
+   "first": "2026-11-24",
    "def": [
-    "The Meaning of 'Bruh': How Gen Z Uses This Popular Slang Term Key takeaways Powered by Yahoo Scout.",
-    "If you've ever heard your child use it and thought to yourself, \"What does 'bruh' mean?\" you're not alone."
+    "Take \"looksmaxxing,\" a term used to describe the often extreme measures young men pursue to optimize their appearance.",
+    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
    ],
    "ex": [
-    "It was such a bruh moment.",
-    "Cohen says young watchers of TikTok are taking \"bruh\" and running with it.",
-    "As far as we know, that is the origin of \"bruh\" on the Internet, Cohen said.",
-    "A creator on Vine used this clip and put the sound effect of someone saying \"bruh\" as Farmer collapsed."
+    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says.",
+    "What Cyrus calls \"looksmaxxing\" is a sprawling online movement devoted to maximising physical attractiveness.",
+    "One of looksmaxxing's best-known creators, Clavicular, has turned that extremity into spectacle."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 9
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 7
   },
   {
    "t": "because they can",
@@ -244,7 +241,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 1
   },
   {
@@ -263,8 +260,40 @@
    "ex": [
     "But often something simple can end up being ratioed as it goes unexpectedly viral."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
+   "at": "2026-12-01T22:58:20.356975Z",
    "cue": 1
+  },
+  {
+   "t": "future-faker",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-30",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 2
+  },
+  {
+   "t": "slopaganda",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-01",
+   "def": [
+    "With the rise of AI slop, slopaganda has taken on a new meaning."
+   ],
+   "ex": [
+    "Unlike traditional deepfakes and fake news meant to deceive with lies, slopaganda often depicts absurd images that elicit deep-rooted reactions meant to influence our underlying views.",
+    "Slopaganda has been named Oxford word of the year – beating doomerism, microdrama and post-literate to the top spot.",
+    "Usage of slopaganda had increased by 1,300 per cent over the last 12 months, the OUP said."
+   ],
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 7
   },
   {
    "t": "human",
@@ -284,30 +313,29 @@
     "But this community of enthusiasts also offers deep insights into human nature.",
     "Their fresh and accessible translations remind us that love is both ever-changing and eternally essential to human life."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 2
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 1
   },
   {
-   "t": "huss",
+   "t": "code rot",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-11-20",
+   "first": "2026-11-18",
    "def": [
-    "But what exactly does \"huss\" mean, and where did it come from?",
-    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
-    "A dogfish"
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
    ],
    "ex": [
-    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
-    "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\"",
-    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
-    "This meme might have been the final push that the term \"huss\" needed to go mainstream."
+    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
+    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
+    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
+    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
    ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 17
+   "at": "2026-12-01T22:58:20.356975Z",
+   "cue": 3
   },
   {
    "t": "w chews",
@@ -315,18 +343,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [
-    "The term \"W chews\" essentially means \"good food,\" while \"L nibbles\" means bad food.",
-    "Here's what you need to know...\",\"headline\":\"What Does 'W Chews' And 'L Nibbles' Mean?"
-   ],
-   "ex": [
-    "So, what exactly do \"W chews\" and \"L nibbles\" mean, and where did these memes come from?",
-    "For the full history of W Chews, be sure to check out Know Your Meme's encyclopedia entry for more information."
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "l nibbles",
@@ -334,18 +351,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [
-    "The term \"W chews\" essentially means \"good food,\" while \"L nibbles\" means bad food.",
-    "Here's what you need to know...\",\"headline\":\"What Does 'W Chews' And 'L Nibbles' Mean?"
-   ],
-   "ex": [
-    "As the term spread, the opposite term \"L nibbles\" also emerged online, although it's unconfirmed who first used it.",
-    "So, what exactly do \"W chews\" and \"L nibbles\" mean, and where did these memes come from?"
-   ],
-   "at": "2026-11-30T22:24:35.981952Z",
-   "cue": 5
+   "s": 3
   },
   {
    "t": "mini producer",
@@ -380,7 +386,23 @@
    "s": 3
   },
   {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "rizz",
    "n": 1,
    "src": [
     "bing_news"
@@ -420,6 +442,38 @@
    "s": 3
   },
   {
+   "t": "bruh",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "main character",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "sidequest",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "or",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "benching",
    "n": 1,
    "src": [
@@ -429,6 +483,30 @@
   },
   {
    "t": "situationship",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "breadcrumbing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "future faking",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "wesh",
    "n": 1,
    "src": [
     "bing_news"
@@ -560,26 +638,6 @@
    ],
    "at": "2026-11-25T22:16:05.111463Z",
    "cue": 1
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-24",
-   "def": [
-    "Take \"looksmaxxing,\" a term used to describe the often extreme measures young men pursue to optimize their appearance.",
-    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
-   ],
-   "ex": [
-    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says.",
-    "What Cyrus calls \"looksmaxxing\" is a sprawling online movement devoted to maximising physical attractiveness.",
-    "One of looksmaxxing's best-known creators, Clavicular, has turned that extremity into spectacle."
-   ],
-   "at": "2026-11-24T22:15:26.468142Z",
-   "cue": 7
   },
   {
    "t": "menty b",
