@@ -1616,7 +1616,44 @@ async function wiktionary(word){
   }catch(e){ return []; }
 }
 function searchTerm(word){ let w = String(word||"").trim(); const a = L().articles; if(a) w = w.replace(a, ""); return w.trim(); }
-async function tatoeba(word){
+/* 예문 번역이 카드 뜻과 겹치는지(검수단 R1-19-7·R1-28-8): 뜻 칸을 낱말로 나눠 어간(한국어 -다·하다, 일본어 끝 가나·する, 라틴 앞 4글자)이 번역에 있으면 겹침.
+   뜻을 알 때만 씀 — 겹치면 앞으로, 번역이 있는데 안 겹치면 뒤로, 라틴 글자 단어에서 낱말이 그대로 아닌 활용형(porte←portó)이 안 겹치면 뺌. 번역이 없으면 판단 안 함. */
+function exTerms(mean){
+  const m = meanOnly(String(mean || "")).replace(/[(（\[［][^)）\]］]*[)）\]］]/g, " ").replace(/[~～〜]/g, "");
+  const out = new Set();
+  m.split(/[,，、;；\/・·.。!！?？\s]+/).forEach(w0 => {
+    const w = w0.trim().toLowerCase(); if(!w || MM_FN.test(w)) return;
+    if(/[가-힣]/.test(w)){
+      let st = w.replace(/(하다|되다|시키다|스럽다|롭다|이다|하게|하는|한|적인|적)$/, ""); if(st === w) st = w.replace(/다$/, "");
+      if(st.length >= 1 && !MM_FN.test(st)) out.add(st);
+    }else if(/[ぁ-ゖァ-ヺ一-龯]/.test(w)){
+      let st = w.replace(/(する|させる|される|な|だ|的)$/, ""); if(st === w && st.length >= 2 && /[ぁ-ゖ]$/.test(st)) st = st.slice(0, -1);
+      if(st) out.add(st); const kj = w.match(/[一-龯々]+/g); if(kj) kj.forEach(k => out.add(k));
+    }else if(/^[a-zà-ÿ'-]{3,}$/.test(w) && !/^(the|and|for|with|from|that|this|one|some|thing|something|someone|sb|sth|etc|its)$/.test(w)){ out.add(stripAcc(w).slice(0, 4)); }
+  });
+  return [...out];
+}
+function exOverlap(tr, terms){
+  const t0 = stripAcc(String(tr || "").toLowerCase()); if(!t0 || !terms.length) return null;
+  return terms.some(k => t0.includes(k));
+}
+function exFit(rows, mean, word){
+  const terms = exTerms(mean); if(!terms.length) return rows;
+  const term = stripAcc(searchTerm(word).toLowerCase()), latin = !/[぀-ヿ一-龯가-힣]/.test(word);
+  const out = [];
+  rows.forEach(r => {
+    const ov = exOverlap(r.tr, terms); const f = stripAcc(String(r.form || "").toLowerCase());
+    const same = !!f && (f === term || f === term + "s" || f === term + "es" || term.split(" ").length > 1);
+    if(ov === false && latin && !same) return;   // 뜻이 어긋난 활용형 예문(명사 카드에 동사 활용 등)
+    out.push(Object.assign({}, r, { fit: ov, score: r.score + (ov === true ? -8 : ov === false ? 8 : 3) }));
+  });
+  return out.sort((a,b) => a.score - b.score);
+}
+async function tatoeba(word, mean){
+  const rows = await tatoebaRaw(word);
+  return (mean ? exFit(rows, mean, word) : rows).slice(0, 6);
+}
+async function tatoebaRaw(word){
   const lang = L(), mine = U().tatoeba;
   const term = searchTerm(word);
   const trLangs = mine === "eng" ? "eng" : mine + ",eng";
@@ -1636,14 +1673,15 @@ async function tatoeba(word){
     const exact = form && stripAcc(form.toLowerCase()) === stripAcc(term.toLowerCase());
     const score = (own ? 0 : 10) + Math.abs(words - 8) + (form ? 0 : 20) - (exact ? 8 : 0) + (r.text.length > 110 ? 10 : 0) - (audio ? 3 : 0);
     return { id: r.id, text: r.text, tr: own ? own.text : "", en: en ? en.text : "", form, score, audio };
-  }).filter(x => x.form || !/[぀-ヿ一-龯가-힣]/.test(word)).sort((a,b) => a.score - b.score).slice(0, 6);
+  }).filter(x => x.form || !/[぀-ヿ一-龯가-힣]/.test(word)).sort((a,b) => a.score - b.score);
 }
-async function lookup(word){
-  const [m, c, w] = await Promise.allSettled([ translate(searchTerm(word), L().mm), tatoeba(word), wiktionary(searchTerm(word)) ]);
+async function lookup(word, mean){
+  const [m, c, w] = await Promise.allSettled([ translate(searchTerm(word), L().mm), tatoebaRaw(word), wiktionary(searchTerm(word)) ]);
+  const meaning = m.status === "fulfilled" ? m.value : "";
   return {
-    meaning: m.status === "fulfilled" ? m.value : "",
+    meaning,
     meaningErr: m.status === "rejected" ? String(m.reason && m.reason.message || "") : "",
-    cands: c.status === "fulfilled" ? c.value : [], candsErr: c.status === "rejected",
+    cands: c.status === "fulfilled" ? exFit(c.value, mean || meaning, word).slice(0, 6) : [], candsErr: c.status === "rejected",
     wikt: w.status === "fulfilled" ? w.value : []
   };
 }
@@ -3275,7 +3313,7 @@ async function runFind(){
   const x = t(), word = $("#fWord").value.trim(); if(!word){ $("#fWord").focus(); return; }
   const b = $("#btnFind"); b.disabled = true; b.textContent = x.finding; $("#findNote").textContent = "";
   const box = $("#dictBox"); box.classList.remove("hidden"); box.innerHTML = say("load_run", esc(x.searching));
-  const r = await lookup(word);
+  const r = await lookup(word, $("#fMeaning").value.trim());
   b.disabled = false; b.textContent = x.btnFindAgain;
   if(r.meaning && !$("#fMeaning").value.trim()) $("#fMeaning").value = r.meaning;
   const alts = altsFor(searchTerm(word), L().mm);
@@ -3325,7 +3363,7 @@ async function addMany(rows, note, b, fill){
     note.textContent = x.bulkFilling(added.length, i+1, need.length);
     const c = S.cards[need[i].id]; if(!c) continue;
     try{
-      const r = await lookup(c.word);
+      const r = await lookup(c.word, c.meaning);
       if(!c.meaning && r.meaning) c.meaning = r.meaning;
       if(r.meaningErr === "quota") quota = true;
       if(!c.example && r.cands.length){ const cd = r.cands[0]; c.example = cd.text; c.form = cd.form; c.src = cd.id; c.audio = cd.audio || null; try{ c.exampleKo = await trOf(cd); }catch(e){} }
@@ -3892,7 +3930,7 @@ function openEdit(id){
   $("#eReset").onclick = () => { const cur = S.cards[id]; Object.assign(cur, { level:0, isNew:true, mastered:false, due:null, introduced:null, relearn:false }); saveCard(cur); toast(x.resetDone); openEdit(id); renderAll(); };
   $("#eFind").onclick = async () => {
     const b = $("#eFind"); b.disabled = true; b.textContent = x.finding;
-    let cands = []; try{ cands = await tatoeba($("#eWord").value.trim()); }catch(e){}
+    let cands = []; try{ cands = await tatoeba($("#eWord").value.trim(), $("#eMeaning").value.trim()); }catch(e){}
     b.disabled = false; b.textContent = x.findOther;
     const wrap = $("#eCands");
     if(!cands.length){ wrap.innerHTML = `<p class="muted small">${x.noneFound}</p>`; return; }
@@ -4034,7 +4072,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v216";
+const APP_VER = "v218";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -6054,7 +6092,7 @@ function fillLazy(c){
       if(!cur.meaning){ const g = cur.gloss ? await translate(cur.gloss, L) : await translate(cur.word, L); if(g) cur.meaning = g; }
       if(cur.example && !cur.exampleKo){ try{ cur.exampleKo = await translate(cur.example, L); }catch(e){} }
       if(cur.meaning) delete cur.lazy; saveCard(cur); return; }
-    const cur0 = S.cards[c.id]; const r = cur0 && cur0.mOk ? { meaning: "", cands: await tatoeba(c.word).catch(() => []) } : await lookup(c.word); const cur = S.cards[c.id]; if(!cur) return;
+    const cur0 = S.cards[c.id]; const r = cur0 && cur0.mOk ? { meaning: "", cands: await tatoeba(c.word, cur0.meaning).catch(() => []) } : await lookup(c.word, cur0 && cur0.meaning); const cur = S.cards[c.id]; if(!cur) return;
     if(r.meaning && !cur.mOk) cur.meaning = (cur.reading ? cur.reading + " · " : "") + r.meaning;
     if(!cur.example && r.cands && r.cands.length){ const cd = r.cands[0]; cur.example = cd.text; cur.form = cd.form; cur.src = cd.id; cur.audio = cd.audio || null; try{ cur.exampleKo = await trOf(cd); }catch(e){} }
     if(r.meaning || cur.meaning) delete cur.lazy; saveCard(cur);
@@ -6825,7 +6863,7 @@ function frCat(z){ if(!z) return; const x = frt(), it = z.fur && COS.find(c => c
   const im = bg.querySelector("#frCatImg"); let n = 0; im.onclick = () => { im.classList.remove("boing"); void im.offsetWidth; im.classList.add("boing"); if(++n === 1) track("fr_cat_pet", {}); try{ navigator.vibrate && navigator.vibrate(15); }catch(_){} };
   bg.querySelector("#frCatCard").onclick = () => { closePop(); const e = frEvents().find(q => q.fid === z.id); cardMake(z, e ? e.k : "free"); }; }
 
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);

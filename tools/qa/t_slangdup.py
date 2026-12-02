@@ -7,7 +7,9 @@ def std(i,w,m): return dict(id=i,lang="ja",word=w,reading="",meaning=m,example="
 async def seed(pg, cards, ui="ko"):
   meta={"setup":1,"tutAsked":1,"loginAsked":1,"days":{},"settings":{"ui":ui,"lang":"ja"},"stepv":1,
         "decks":[{"id":"dn5","name":"N5","on":True,"preset":"ja-n5","cursor":99999},{"id":"dsl","name":"유행어","on":True,"preset":"ja-slang","slangMix":1,"slangAt":9e15}]}
-  await pg.evaluate("s=>localStorage.setItem('focus-vocab-v1', s)", json.dumps({"cards":cards,"meta":meta})); await pg.reload(); await pg.wait_for_function("()=>window.__t && document.readyState==='complete'"); await pg.wait_for_timeout(1200)
+  for _ in range(4):   # 떠나는 페이지의 저장(pagehide)이 방금 심은 시드를 덮을 수 있어 확인 후 다시 심음
+    await pg.evaluate("s=>localStorage.setItem('focus-vocab-v1', s)", json.dumps({"cards":cards,"meta":meta})); await pg.reload(); await pg.wait_for_function("()=>window.__t && document.readyState==='complete'"); await pg.wait_for_timeout(1200)
+    if await pg.evaluate("ids=>{const c=window.__t.S().cards; return ids.every(i=>c[i]) && Object.keys(c).length===ids.length}", list(cards.keys())): break
 TERMS={"terms":[{"t":"草","ko":"ㅋㅋㅋ (웃김)","ja":"笑える","def":["笑えること"],"ex":["それは草。"]},{"t":"神","ko":"최고, 대박","ja":"最高","def":["すごい"],"ex":["この動画、神。"]},{"t":"エモい","ko":"감성적이다","ja":"エモーショナル","def":["感動的"],"ex":["この曲エモい。"]}]}
 async def main():
   async with async_playwright() as pw:
