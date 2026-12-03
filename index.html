@@ -1286,7 +1286,7 @@ ja: {
   appName:"ミャオカ", logoTag:"暗記して、ミャオ！", learnLang:"学習する言語", summary:"今日のまとめ",
   statDue:"今日の復習", statNew:"今日の新出", statLearning:"学習中", statMastered:"卒業",
   tabToday:"今日", tabAdd:"単語を追加", tabList:"単語帳", tabHow:"設定",
-  addOne:"ひとつずつ追加", amSlang:"いまどきスラング", amSlangSub:"毎日あたらしく収集", amSlangLong:"ニュースやブログで実際に使われている新語を毎日集めます。学習の合間に1日1〜2語ずつ混ぜます。", amSlangNone:"この言語のスラングはまだ集めていません。", amRec:"おすすめ", amPresetSub:"レベル別に数百語をまとめて", amPhotoSub:"教材を撮ると単語を取り出します", fWord:"単語", btnFind:"意味・例文を探す", btnFindAgain:"もう一度探す", finding:"探しています…",
+  addOne:"ひとつずつ追加", amSlang:"いまどきスラング", amSlangSub:"いま使われる新語", amSlangLong:"ニュースやブログで実際に使われている新語を毎日集めます。学習の合間に1日1〜2語ずつ混ぜます。", amSlangLongC:"実際に使われている新語を人の目で選んで集めました。学習の合間に1日1〜2語ずつ混ぜます。", amSlangNone:"この言語のスラングはまだ集めていません。", amRec:"おすすめ", amPresetSub:"レベル別に数百語をまとめて", amPhotoSub:"教材を撮ると単語を取り出します", fWord:"単語", btnFind:"意味・例文を探す", btnFindAgain:"もう一度探す", finding:"探しています…",
   fMeaning:"意味", phMeaning:"例：(機会を)活かす", fExample:"例文（候補から選ぶか、辞書の例文を貼り付け）", fExampleTr:"例文の訳", phExampleTr:"例：いい天気を活かして出かけよう。",
   save:"保存", addBulk:"まとめて追加",
   bulkHelp:"1行に1語。<code>単語 = 意味 | 例文 | 訳</code> の形で、意味と例文は省略できます。",
@@ -1318,7 +1318,7 @@ ja: {
   nextReview:(d,n)=>`次の復習：${d}（${n}日後）`, nextNone:"新しい単語を追加するとすぐ学習に入ります。",
   streak:n=>`連続学習 ${n}日`, todayTitle:"今日の学習", todayCounts:(a,b)=>`復習 <b>${a}</b>枚 · 新しい単語 <b>${b}</b>語`,
   todayHint:n=>`最初に間違えたカードは正解するまで繰り返し出ます。連続学習 ${n}日。`, start:"はじめる",
-  slTitle:"🔥 いまどきスラング", slDesc:"毎日ニュースから自動で集めた流行語を、実際に使われた文で覚えます。スラングばかりでは使えないので、ふだんの単語に少しだけ混ぜるのがおすすめ。", slAsk:"スラングはどれくらい混ぜますか？", slRec:"おすすめ", slMixN:n=>`1日${n}語だけ混ぜる`, slMixAll:"スラング中心", slChange:"変更", slWhy:"普段の単語と一緒に少しずつ覚えると、実際の会話で自然に使えます。", slDone:(n,m)=>`スラング${n}語を準備しました（${m ? `1日${m}語` : "中心"}）`, slTag:"スラング",
+  slTitle:"🔥 いまどきスラング", slDesc:"毎日ニュースから自動で集めた流行語を、実際に使われた文で覚えます。スラングばかりでは使えないので、ふだんの単語に少しだけ混ぜるのがおすすめ。", slDescC:"人の目で選んで集めた流行語を、実際に使われた文で覚えます。スラングばかりでは使えないので、ふだんの単語に少しだけ混ぜるのがおすすめ。", slAsk:"スラングはどれくらい混ぜますか？", slRec:"おすすめ", slMixN:n=>`1日${n}語だけ混ぜる`, slMixAll:"スラング中心", slChange:"変更", slWhy:"普段の単語と一緒に少しずつ覚えると、実際の会話で自然に使えます。", slDone:(n,m)=>`スラング${n}語を準備しました（${m ? `1日${m}語` : "中心"}）`, slTag:"スラング",
   obHi:"…来たか。まず三つだけ決めろ", obLang:"何語を覚える？", obLevel:"今の実力は？（わからなければテスト）", obDiag:"1分でレベル診断", obGo:"準備ができたら「学習を始める」を押せ", obOwn:"自分の単語を入れたいなら", srsOne:"忘れそうになる直前に、もう一度出します（間隔反復）。",
   meanPh:"意味を日本語で", meanSame:"合ってた（意味は同じ）", meanDiff:"違った", meanMeh:"答えはこれだ。…貴様の答え、意味は同じか？",
   modes:{ meaning:"意味を答える", scriptNew:"文字を覚える", script:"文字を読む", study:"まず当ててみる", pick:"意味をえらぶ", trap:"読みをえらぶ", juku:"★まるごと覚える", frame:"文型の穴埋め", cloze:"穴埋め", order:"語順ならべ", recall:"意味から書く", write:"作文", speak:"スピーキング" },
@@ -1375,7 +1375,7 @@ ko: {
   appName:"암기냥이 묘카", logoTag:"딱 필요한 만큼만 외우자냥", learnLang:"학습 언어", summary:"오늘 요약",
   statDue:"오늘 복습", statNew:"오늘 새 단어", statLearning:"외우는 중", statMastered:"졸업",
   tabToday:"오늘", tabAdd:"단어 추가", tabList:"단어장", tabHow:"원리·설정",
-  addOne:"하나씩 추가", amSlang:"요즘 슬랭", amSlangSub:"매일 새로 수집", amSlangLong:"뉴스·블로그에서 실제로 쓰이는 신조어를 매일 모아요. 공부할 단어 사이에 하루 1~2개씩 섞어 드려요.", amSlangNone:"이 언어는 아직 슬랭을 모으지 않아요.", amRec:"추천", amPresetSub:"JLPT·레벨별로 한 번에 수백 개", amPhotoSub:"교재·단어장을 찍으면 단어를 뽑아 줘요", fWord:"단어", btnFind:"뜻·예문 찾기", btnFindAgain:"다시 찾기", finding:"찾는 중…",
+  addOne:"하나씩 추가", amSlang:"요즘 슬랭", amSlangSub:"요즘 쓰는 신조어", amSlangLong:"뉴스·블로그에서 실제로 쓰이는 신조어를 매일 모아요. 공부할 단어 사이에 하루 1~2개씩 섞어 드려요.", amSlangLongC:"실제로 쓰이는 신조어를 사람이 직접 골라 모았어요. 공부할 단어 사이에 하루 1~2개씩 섞어 드려요.", amSlangNone:"이 언어는 아직 슬랭을 모으지 않아요.", amRec:"추천", amPresetSub:"JLPT·레벨별로 한 번에 수백 개", amPhotoSub:"교재·단어장을 찍으면 단어를 뽑아 줘요", fWord:"단어", btnFind:"뜻·예문 찾기", btnFindAgain:"다시 찾기", finding:"찾는 중…",
   fMeaning:"뜻", phMeaning:"예: (기회를) 활용하다", fExample:"예문 (후보에서 고르거나, 사전 예문을 직접 붙여넣기)", fExampleTr:"예문 해석", phExampleTr:"예: 좋은 날씨를 활용해야 해.",
   save:"저장", addBulk:"여러 개 한꺼번에",
   bulkHelp:"한 줄에 하나씩. <code>단어 = 뜻 | 예문 | 해석</code> 형식이고, 뜻·예문은 빼도 됩니다.",
@@ -1407,7 +1407,7 @@ ko: {
   nextReview:(d,n)=>`다음 복습: ${d} (${n}일 뒤)`, nextNone:"새 단어를 추가하면 바로 학습에 들어갑니다.",
   streak:n=>`연속 학습 ${n}일`, todayTitle:"오늘의 학습", todayCounts:(a,b)=>`복습 <b>${a}</b>장 · 새 단어 <b>${b}</b>개`,
   todayHint:n=>`처음 틀린 카드는 맞힐 때까지 다시 나옵니다. 연속 학습 ${n}일.`, start:"시작하기",
-  slTitle:"🔥 요즘 슬랭", slDesc:"뉴스에서 매일 자동으로 모은 유행어를, 실제로 쓰인 문장으로 배워요. 슬랭만 배우면 쓸 데가 없으니, 평소 단어에 조금씩 섞는 걸 추천해요.", slAsk:"슬랭은 얼마나 섞을까요?", slRec:"추천", slMixN:n=>`하루 ${n}개만 섞기`, slMixAll:"슬랭 위주", slChange:"바꾸기", slWhy:"평소 단어랑 같이 한두 개씩 배워야 실제 대화에서 자연스럽게 써먹어요.", slDone:(n,m)=>`슬랭 ${n}개 준비 완료 (${m ? `하루 ${m}개씩` : "슬랭 위주"})`, slTag:"슬랭",
+  slTitle:"🔥 요즘 슬랭", slDesc:"뉴스에서 매일 자동으로 모은 유행어를, 실제로 쓰인 문장으로 배워요. 슬랭만 배우면 쓸 데가 없으니, 평소 단어에 조금씩 섞는 걸 추천해요.", slDescC:"사람이 직접 골라 모은 유행어를, 실제로 쓰인 문장으로 배워요. 슬랭만 배우면 쓸 데가 없으니, 평소 단어에 조금씩 섞는 걸 추천해요.", slAsk:"슬랭은 얼마나 섞을까요?", slRec:"추천", slMixN:n=>`하루 ${n}개만 섞기`, slMixAll:"슬랭 위주", slChange:"바꾸기", slWhy:"평소 단어랑 같이 한두 개씩 배워야 실제 대화에서 자연스럽게 써먹어요.", slDone:(n,m)=>`슬랭 ${n}개 준비 완료 (${m ? `하루 ${m}개씩` : "슬랭 위주"})`, slTag:"슬랭",
   obHi:"…왔군. 딱 세 가지만 정해라", obLang:"무슨 언어를 외울 건가?", obLevel:"지금 실력은? (모르겠으면 테스트)", obDiag:"1분 레벨 테스트", obGo:"준비되면 ‘학습 시작’을 눌러라", obOwn:"내 단어를 직접 넣고 싶으면", srsOne:"잊어버리기 직전에 다시 물어보는 방식(간격 반복)으로 복습해요.",
   meanPh:"뜻을 한국어로", meanSame:"맞았어 (뜻이 같아)", meanDiff:"틀렸어", meanMeh:"정답은 이것. …네 답, 뜻이 같나?",
   modes:{ meaning:"뜻 쓰기", scriptNew:"글자 외우기", script:"글자 읽기", study:"먼저 맞혀보기", pick:"뜻 고르기", trap:"읽기 고르기", juku:"★ 통째로 외우기", frame:"문형 빈칸", cloze:"빈칸 채우기", order:"어순 맞추기", recall:"뜻 보고 쓰기", write:"문장 쓰기", speak:"말하기" },
@@ -4082,7 +4082,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v219";
+const APP_VER = "v220";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -5855,9 +5855,9 @@ const SLANG_LANGS = ["ko", "ja", "en", "es"];
 function slangSectionHTML(lang){ if(!SLANG_LANGS.includes(lang)) return ""; const x = t(), d = decks().find(dd => dd.preset === lang + "-slang");
   const mixTxt = d ? (d.slangMix ? x.slMixN(d.slangMix) : x.slMixAll) : "";
   return `<div class="slang-sec"><div class="row" style="align-items:center;gap:8px"><b>${esc(x.slTitle)}</b><span class="grow"></span>${d ? `<span class="small muted">${esc(mixTxt)}</span><button class="btn sm" type="button" id="slMix">${esc(x.slChange)}</button>` : `<button class="btn sm primary" type="button" id="slAdd">${esc(x.presetAdd)}</button>`}</div>
-    <p class="small muted" style="margin:.3em 0 0">${esc(x.slDesc)}</p><div id="slAsk"></div></div>`; }
+    <p class="small muted" style="margin:.3em 0 0">${esc(CORE_SL.includes(lang) ? x.slDescC : x.slDesc)}</p><div id="slAsk"></div></div>`; }
 function renderSlangBox(lang){ const b = $("#slangBox"); if(!b) return; const x = t();
-  b.innerHTML = SLANG_LANGS.includes(lang) ? `<div class="sl-hero"><span class="sl-badge">SLANG</span><p class="small muted" style="margin:.5em 0 0">${esc(x.amSlangLong)}</p></div>` + slangSectionHTML(lang) : `<p class="muted small">${esc(x.amSlangNone)}</p>`; bindSlangSection(lang); }
+  b.innerHTML = SLANG_LANGS.includes(lang) ? `<div class="sl-hero"><span class="sl-badge">SLANG</span><p class="small muted" style="margin:.5em 0 0">${esc(CORE_SL.includes(lang) ? x.amSlangLongC : x.amSlangLong)}</p></div>` + slangSectionHTML(lang) : `<p class="muted small">${esc(x.amSlangNone)}</p>`; bindSlangSection(lang); }
 function bindSlangSection(lang){ const a = $("#slAdd"), m = $("#slMix"); if(a) a.onclick = () => askSlangMix(lang, null); if(m) m.onclick = () => askSlangMix(lang, decks().find(d => d.preset === lang + "-slang")); }
 function askSlangMix(lang, d){   // 얼마나 섞을지 무조건 물어봄 (추천: 하루 1~2개)
   const x = t(), box = $("#slAsk"); if(!box) return;
