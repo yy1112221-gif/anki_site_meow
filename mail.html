@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>알림 메일 · MEOWCA!</title>
+<style>
+body{max-width:520px;margin:0 auto;padding:48px 20px;font:16px/1.7 "Noto Sans KR","Noto Sans JP","Apple SD Gothic Neo","Hiragino Sans",system-ui,sans-serif;color:#1E1A16;background:#F2ECE1;text-align:center}
+.c{background:#FBF8F2;border-radius:20px;padding:28px 22px} img{border-radius:18px} h1{font-size:1.25rem;margin:14px 0 6px} p{margin:0 0 14px;color:#3d362e}
+a.b{display:inline-block;background:#D94A7E;color:#fff;text-decoration:none;font-weight:800;padding:13px 26px;border-radius:14px}
+@media (prefers-color-scheme: dark){ body{background:#14172B;color:#EFE7D8} .c{background:#1C2038} p{color:#c9c2b4} }
+</style>
+</head>
+<body>
+<div class="c"><img src="icon-192.png" width="72" height="72" alt=""><h1 id="h">…</h1><p id="p"></p><a class="b" href="./?src=mail&amp;utm_content=page" id="b">MEOWCA! 열기</a></div>
+<script>
+(async () => {
+  const q = new URLSearchParams(location.search), ja = /^ja/i.test(navigator.language || ""), c = q.get("c"), u = q.get("u");
+  const T = ja ? { ok: "受信を開始したニャ！", okp: "勉強を休んだ日の夜だけ、ネコがメールで起こすニャ。", un: "配信を停止したニャ", unp: "アドレスも削除したニャ。また会えるのを待ってるニャ。", bad: "リンクが古いか、もう処理済みだニャ", badp: "アプリの設定からいつでも変更できるニャ。", open: "MEOWCA! を開く" }
+    : { ok: "알림 메일 시작!", okp: "공부를 쉰 날 저녁에만 냥이가 메일로 깨워 줄게.", un: "수신 거부 완료", unp: "주소도 지웠어요. 또 만나길 기다릴게냥.", bad: "링크가 오래됐거나 이미 처리됐어요", badp: "앱 설정에서 언제든 바꿀 수 있어요.", open: "MEOWCA! 열기" };
+  document.getElementById("b").textContent = T.open; if(ja) document.documentElement.lang = "ja";
+  const id = c || u, uuid = /^[0-9a-f-]{36}$/i.test(id || "");
+  let ok = false;
+  if(uuid){ try{ const r = await fetch("https://cgupivfptuzqyadhqhiz.supabase.co/rest/v1/rpc/" + (c ? "mail_confirm" : "mail_unsub"), { method: "POST", headers: { apikey: "sb_publishable_N-aZnP5Sdvuk5bjsNKE3mw_2dmnqgd2", "Content-Type": "application/json" }, body: JSON.stringify(c ? { p_utok: c } : { p_tok: u }) }); ok = r.ok && (await r.json()) === true; }catch(_){} }
+  document.getElementById("h").textContent = ok ? (c ? T.ok : T.un) : T.bad; document.getElementById("p").textContent = ok ? (c ? T.okp : T.unp) : T.badp;
+})();
+</script>
+</body>
+</html>
