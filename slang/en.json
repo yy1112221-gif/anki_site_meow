@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02T23:07:39.801938Z",
+ "updated": "2026-12-03T22:58:34.786029Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 48,
+   "n": 26,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 52,
+   "s": 30,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -19,8 +19,8 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 68
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 35
   },
   {
    "t": "grinding",
@@ -32,6 +32,7 @@
    "s": 8,
    "first": "2026-12-01",
    "def": [
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
     "“Grinding” refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
@@ -40,8 +41,8 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 5
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 4
   },
   {
    "t": "breadcrumber",
@@ -54,7 +55,7 @@
    "first": "2026-11-30",
    "def": [],
    "ex": [],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 4
   },
   {
@@ -75,8 +76,30 @@
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
     "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 13
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 9
+  },
+  {
+   "t": "clock it",
+   "n": 3,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 7,
+   "first": "2026-11-18",
+   "def": [
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success",
+    "A congratulation of success ."
+   ],
+   "ex": [
+    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
+    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
+    "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
+   ],
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 4
   },
   {
    "t": "skibidi",
@@ -95,54 +118,20 @@
    "ex": [
     "Skibidi we put the rhythm to the 'tism!",
     "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome .",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?"
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 13
   },
   {
-   "t": "future faker",
+   "t": "delulu",
    "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 7,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 3
-  },
-  {
-   "t": "clock it",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success",
-    "A congratulation of success ."
-   ],
-   "ex": [
-    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
-    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
-    "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 8
-  },
-  {
-   "t": "delulu",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
    "first": "2026-11-18",
    "def": [
     "If someone calls you \"delulu,\" what does that mean?",
@@ -155,44 +144,34 @@
     "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
     "Meanwhile, words like Delulu are shortened versions of existing words."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 11
   },
   {
-   "t": "firewave",
-   "n": 2,
+   "t": "future faker",
+   "n": 3,
    "src": [
+    "bing_news",
     "google_news"
    ],
-   "s": 4,
-   "first": "2026-11-22",
-   "def": [
-    "The occurrence of multiple urban wildfires as a result of prolonged hot and dry weather"
-   ],
-   "ex": [
-    "Other shortlisted words included “firewave”, “ghost jobs” and “carspreading”."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "s": 7,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 3
   },
   {
-   "t": "friendslop",
-   "n": 2,
+   "t": "slopaganda",
+   "n": 3,
    "src": [
     "google_news"
    ],
-   "s": 4,
-   "first": "2026-11-23",
-   "def": [
-    "Co-operative multi-player video games as a genre , typified by low-budget , low-cost indie games intended to motivate friend groups to purchase and play together"
-   ],
-   "ex": [
-    "Friendslop is chopped, and mogging is sigma.",
-    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics.",
-    "So, sure: You could look at the crudeness of friendslop and deem it a deficiency.",
-    "Many friendslop games generate a new environment for each session."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "s": 5,
+   "first": "2026-12-03",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 3
   },
   {
@@ -214,8 +193,8 @@
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
     "This meme might have been the final push that the term \"huss\" needed to go mainstream."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 18
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 19
   },
   {
    "t": "code rot",
@@ -235,7 +214,7 @@
     "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
     "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 4
   },
   {
@@ -252,7 +231,7 @@
     "Well, not literally — though, plenty of people actually are crashing out.",
     "For some, “crashing out” can be a liberating release of pent-up emotions."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 2
   },
   {
@@ -268,7 +247,7 @@
     "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
     "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 2
   },
   {
@@ -281,8 +260,41 @@
    "first": "2026-12-02",
    "def": [],
    "ex": [],
-   "at": "2026-12-02T23:07:39.801938Z",
+   "at": "2026-12-03T22:58:34.786029Z",
    "cue": 1
+  },
+  {
+   "t": "no cap",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-03",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 3
+  },
+  {
+   "t": "gobsmacked",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-03",
+   "def": [
+    "\"Gobsmacked\" means extremely surprised, astonished or so shocked that you don't know what to say.",
+    "\"Gobsmacked\" is an adjective, so it typically describes how someone feels after an unexpected event."
+   ],
+   "ex": [
+    "\"Gobsmacked\" is an informal expression, but it's not considered rude or offensive.",
+    "Its construction, though, is straightforward: Being gobsmacked is like being hit in the mouth by a surprising event.",
+    "\"I was gobsmacked when my sister announced she was moving to Australia.\""
+   ],
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 8
   },
   {
    "t": "looksmaxxing",
@@ -297,29 +309,41 @@
     "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
    ],
    "ex": [
-    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing.",
-    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
-    "Meanwhile, away from his usual looksmaxxing drama, Clavicular's online notoriety continues to land him in legal trouble.",
-    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says."
+    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says.",
+    "What Cyrus calls \"looksmaxxing\" is a sprawling online movement devoted to maximising physical attractiveness.",
+    "One of looksmaxxing's best-known creators, Clavicular, has turned that extremity into spectacle.",
+    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing."
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 8
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 7
   },
   {
-   "t": "because they can",
+   "t": "chicken",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-11-22",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
+   "first": "2026-12-03",
+   "def": [
+    "What it means, how it started\",\"headline\":\"What is 'chicken banana'?",
+    "He didn't fully explain what \"chicken stars\" means, but said it's \"some kind of AI thing going on.\""
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 1
+   "ex": [
+    "Lindsay revealed this week that he has heard kids singing \"chicken stars\" in a TikTok .",
+    "\"I thought my son was talking about chicken stars the Campbells soup. 😂\" another parent quipped.",
+    "Lindsay revealed this week that he has heard kids singing “chicken stars” in a TikTok ."
+   ],
+   "at": "2026-12-03T22:58:34.786029Z",
+   "cue": 14
+  },
+  {
+   "t": "gooner",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
   },
   {
    "t": "ratioed",
@@ -327,18 +351,23 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "‘Ratioed’ means that a tweet or post gets more replies than likes.",
-    "Modified or multiplied by a ratio",
-    "Having significantly more replies than retweets or likes , indicating a general dislike by the public"
+   "s": 3
+  },
+  {
+   "t": "groovy",
+   "n": 1,
+   "src": [
+    "google_news"
    ],
-   "ex": [
-    "But often something simple can end up being ratioed as it goes unexpectedly viral."
+   "s": 3
+  },
+  {
+   "t": "far-out",
+   "n": 1,
+   "src": [
+    "google_news"
    ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 2
+   "s": 3
   },
   {
    "t": "future-faker",
@@ -349,31 +378,7 @@
    "s": 3
   },
   {
-   "t": "slopaganda",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "dollar princess",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "to",
+   "t": "outshines",
    "n": 1,
    "src": [
     "google_news"
@@ -389,15 +394,7 @@
    "s": 3
   },
   {
-   "t": "frutiger aero yams",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tweaking",
+   "t": "aura",
    "n": 1,
    "src": [
     "bing_news"
@@ -437,23 +434,15 @@
    "s": 3
   },
   {
-   "t": "atp",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "charismatic",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "demure",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "wyd",
    "n": 1,
    "src": [
     "bing_news"
@@ -477,22 +466,6 @@
    "s": 3
   },
   {
-   "t": "benching",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "situationship",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "breadcrumbing",
    "n": 1,
    "src": [
@@ -509,12 +482,81 @@
    "s": 3
   },
   {
-   "t": "wesh",
+   "t": "benching",
    "n": 1,
    "src": [
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "situationship",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "firewave",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-22",
+   "def": [
+    "The occurrence of multiple urban wildfires as a result of prolonged hot and dry weather"
+   ],
+   "ex": [
+    "Other shortlisted words included “firewave”, “ghost jobs” and “carspreading”."
+   ],
+   "at": "2026-12-02T23:07:39.801938Z",
+   "cue": 3
+  },
+  {
+   "t": "friendslop",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-23",
+   "def": [
+    "Co-operative multi-player video games as a genre , typified by low-budget , low-cost indie games intended to motivate friend groups to purchase and play together"
+   ],
+   "ex": [
+    "Friendslop is chopped, and mogging is sigma.",
+    "Nevertheless, friendslop has come to describe multiplayer games that share several characteristics.",
+    "So, sure: You could look at the crudeness of friendslop and deem it a deficiency.",
+    "Many friendslop games generate a new environment for each session."
+   ],
+   "at": "2026-12-02T23:07:39.801938Z",
+   "cue": 3
+  },
+  {
+   "t": "because they can",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-22",
+   "def": [],
+   "ex": [
+    "They want to adopt a child because they can't have a baby.",
+    "People are sickeningly jealous of all Capricorns because they can't be them."
+   ],
+   "at": "2026-12-02T23:07:39.801938Z",
+   "cue": 1
   },
   {
    "t": "mobland",
