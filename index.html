@@ -1036,6 +1036,35 @@ button.fr-cat{cursor:pointer;padding:0} .gf-list{display:flex;flex-direction:col
 .fr-catbig{border:0;background:none;cursor:pointer;display:block;margin:0 auto;padding:0} .fr-catbig img{width:min(240px,70vw);height:auto;border-radius:20px;display:block} .fr-catbig.boing{animation:frBoing .45s ease}
 @keyframes frBoing{0%{transform:scale(1)}30%{transform:scale(1.08,.9)}60%{transform:scale(.95,1.06)}100%{transform:scale(1)}} nav.subnav button.dot{position:relative} nav.subnav button.dot::after{content:"";position:absolute;top:5px;right:9px;width:8px;height:8px;border-radius:50%;background:#D94A7E}
 @media (max-width:420px){nav.subnav{gap:4px} nav.subnav button{min-width:0;padding:6px 6px 5px} nav.subnav button small{white-space:nowrap;font-size:.66rem} nav.subnav .sn-home [data-i18n]{display:none} nav.subnav .sn-home{min-width:40px}}
+/* 재방문 3종(12-03): 누적 출석 바 · 홈 화면 추가 배너 · 알림 메일 카드 */
+.att-bar{position:relative;overflow:hidden;display:flex;align-items:center;gap:10px;width:100%;padding:8px 12px;border-radius:16px;border:1.5px solid rgba(232,116,60,.35);background:linear-gradient(90deg,rgba(255,216,77,.22),rgba(242,138,178,.16));color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.att-bar.hot{border-color:#e8743c;box-shadow:0 0 0 3px rgba(232,116,60,.15);animation:attHot 1.6s ease-in-out infinite}
+@keyframes attHot{50%{box-shadow:0 0 0 6px rgba(232,116,60,.08)}}
+@media (prefers-reduced-motion:reduce){.att-bar.hot{animation:none}}
+.att-n{display:flex;flex-direction:column;align-items:center;line-height:1.05;min-width:42px} .att-n b{font-size:1.35rem;font-weight:900;color:#e8743c} .att-n small{font-size:.66rem;color:var(--muted);white-space:nowrap}
+.att-mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;line-height:1.25} .att-t,.att-r{white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .att-t{font-size:.84rem} .att-t b{color:#e8743c} .att-r{font-size:.74rem;color:var(--muted)}
+.att-pg{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(127,127,127,.15)} .att-pg i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#ffd84d,#e8743c)}
+.att-go{font-size:1.3rem;color:var(--muted)}
+.att-chip{padding:6px 10px;gap:6px;border-radius:16px} .att-chip .att-n{min-width:30px} .att-chip .att-n b{font-size:1.15rem} .att-chip .att-n small{font-size:.6rem} .att-chip .att-t{font-size:.8rem} .att-chip .att-r{font-size:.68rem}
+
+.att-sheet h2{margin:0 0 4px} .att-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.att-cell{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 6px;border-radius:14px;background:rgba(127,127,127,.08);text-align:center;opacity:.72}
+.att-cell b{font-size:.95rem} .att-cell small{font-size:.68rem;line-height:1.25;color:var(--muted)} .att-cell .att-ic{font-style:normal;font-size:1.6rem;line-height:1} .att-sw{width:30px;height:30px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+.att-cell.got{opacity:1;background:rgba(61,195,143,.14)} .att-cell.got em{position:absolute;top:4px;right:6px;font-style:normal}
+.att-cell.next,.att-cell.ready{opacity:1;box-shadow:inset 0 0 0 2px #e8743c;background:rgba(255,216,77,.16)} .att-cell .att-rd{font-style:normal;font-size:.62rem;color:#e8743c;font-weight:700}
+.att-cele{align-items:center;text-align:center;display:flex;flex-direction:column;gap:8px} .att-won{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:4px} .att-fin{cursor:pointer}
+.a2hs-bar{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 12px;margin:0 0 8px;border-radius:14px;background:var(--surface);border:1.5px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.a2hs-ic{font-size:1.4rem} .a2hs-tx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25} .a2hs-tx b{font-size:.88rem} .a2hs-tx small{font-size:.72rem;color:var(--muted)}
+.a2hs-x{border:0;background:none;color:var(--muted);font-size:1rem;width:32px;height:32px;cursor:pointer}
+.a2hs-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px} .a2hs-steps small{display:block;color:var(--muted);font-size:.76rem}
+.a2hs-keep{padding:12px;border-radius:14px;background:rgba(127,127,127,.08);display:flex;flex-direction:column;gap:8px} .a2hs-keep p{margin:0;font-size:.86rem}
+.a2hs-code{font:800 1.6rem/1.2 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-align:center;padding:8px;border-radius:10px;background:var(--surface);border:1.5px dashed var(--line);user-select:all}
+.a2hs-in{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.a2hs-in-c{background:var(--surface);color:var(--ink);border-radius:18px;padding:20px;max-width:380px;width:100%;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center} .a2hs-in-c h2{margin:0;font-size:1.15rem} .a2hs-in-c p{margin:0} .a2hs-in-c input{text-align:center;font:700 1.3rem ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}
+.mail-card{display:flex;flex-direction:column;gap:8px;padding:12px;margin-top:10px;border-radius:14px;background:rgba(127,127,127,.08);text-align:left} .mail-card small{color:var(--muted);font-size:.78rem}
+.mail-ag{display:flex;gap:8px;align-items:flex-start;font-size:.72rem;line-height:1.4;color:var(--muted)} .mail-ag input{margin-top:2px;flex:none;width:18px;height:18px}
+.mail-set{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.86rem;padding:6px 0;flex-wrap:wrap}
+@media (max-height:720px){ #sessionStart .att-bar{padding:4px 10px} #sessionStart .att-n b{font-size:1.1rem} #sessionStart .a2hs-bar{padding:4px 6px 4px 10px;margin-bottom:4px} }
 </style>
 </head>
 <body>
@@ -1185,6 +1214,7 @@ button.fr-cat{cursor:pointer;padding:0} .gf-list{display:flex;flex-direction:col
       <div class="ms-row"><span id="nickLbl"></span><div class="ms-nick"><input id="nickIn" maxlength="12" autocomplete="off"><button type="button" class="btn sm" id="nickDice" title="🎲">🎲</button><button type="button" class="btn sm primary" id="nickSave"></button></div><small id="nickMsg" class="muted"></small></div>
       <div class="sg-blk"><h3 class="sg-h3" data-i18n="syncTitle"></h3>
       <div id="authBox"></div>
+      <div id="mailBox"></div>
       <div id="syncBody"></div>
       </div>
       <div class="ms-row hidden" id="frRow"><button type="button" class="linkbtn" id="frOpenBtn"></button></div>
@@ -2150,7 +2180,7 @@ function spreadQueue(items, recent){
 function streak(){ let n = 0, d = today(); if(!S.meta.days[d]) d = addDays(d, -1); while(S.meta.days[d]){ n++; d = addDays(d, -1); } return n; }
 
 function renderStart(){
-  renderStartInner(); renderSide(); bizFill(); setTimeout(maybeTutAsk, 900); meltCheck(); fbInit(); maybeSetup(); if(!renderStart._ev){ renderStart._ev = 1; setTimeout(evBoot, 1200); moveIn(); setTimeout(moveBanner, 600); authBoot(); setTimeout(payBoot, 300); setTimeout(payRetry, 1500); setTimeout(buyBoot, 700); setTimeout(diagBoot, 800); wlBoot(); setTimeout(homePetBoot, 450); setTimeout(giftCheck, 600); setTimeout(nickBoot, 2500); }
+  renderStartInner(); { const ss = $("#sessionStart"); attBind(ss); a2hsBind(ss); if(!SES) setTimeout(() => { if(!attCele()) mailAsk(); }, 800); } renderSide(); bizFill(); setTimeout(maybeTutAsk, 900); meltCheck(); fbInit(); maybeSetup(); if(!renderStart._ev){ renderStart._ev = 1; setTimeout(evBoot, 1200); moveIn(); setTimeout(moveBanner, 600); authBoot(); setTimeout(payBoot, 300); setTimeout(payRetry, 1500); setTimeout(buyBoot, 700); setTimeout(diagBoot, 800); wlBoot(); setTimeout(homePetBoot, 450); setTimeout(giftCheck, 600); setTimeout(nickBoot, 2500); setTimeout(a2hsBoot, 900); }
   if(maybeLoginAsk._pending && !SES){ maybeLoginAsk._pending = 0; setTimeout(maybeLoginAsk, 1500); }
   const box = $("#sessionStart"), pos = box.querySelector(".poster");
   box.querySelectorAll(".say .bubble").forEach(b => { b.classList.add("tapme"); b.onclick = () => { if(NERD_ON) return; if(Math.random() < .08 && nerdPop(b)) return; if(Math.random() < .3){ b.textContent = sciLine(); b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); try{ sfxPoyon(.15); }catch(e){} return; } const st = meltStage(), L = st ? meltL().home[st] : (t().homeTalk || []); if(!L.length) return; let i; do{ i = Math.floor(Math.random() * L.length); }while(L.length > 1 && i === renderStart.last); renderStart.last = i;
@@ -2544,7 +2574,7 @@ function renderStartInner(){
   if(due + nq === 0 || endToday){
     const next = endToday ? null : dueAll().length ? addDays(today(), 1) : cardsHere().filter(c => !c.mastered && c.due).map(c => c.due).sort()[0];   // 상한에 걸려 남은 복습은 내일
     const wantPreset = PRESET_LANGS.includes(S.meta.settings.lang) && !decks().some(d => d.preset && !d.preset.startsWith("script-"));
-    box.innerHTML = `${heroHTML(S.meta.days[today()] ? x.doneTitle : x.noneTitle, endToday ? (S.meta.settings.ui === "ja" ? "残りは明日にまわしたニャ" : "남은 건 내일로 넘겼다냥") : next ? x.nextReview(next, diffDays(today(), next)).replace(/<[^>]+>/g, "") : "", S.meta.days[today()] ? 100 : 0)}${actRow(canMore() && !wantPreset ? `<button class="btn primary big" id="moreBtn" type="button">＋ ${esc(x.moreBtn)}</button>` : `<button class="btn big${wantPreset ? " primary" : ""}" id="goAdd2" type="button">＋ ${wantPreset ? esc(x.presetTitle) : x.addMore}</button>`)}${canMore() && !wantPreset ? `<div class="row tight"><button class="linkbtn small" type="button" id="goAdd2">${x.addMore}</button></div>` : ""}${say(S.meta.days[today()] ? "st_love" : "st_sleepy", esc(S.meta.days[today()] ? (meltLine("done") || x.nmDone) : (meltLine("none") || x.nmNone)))}${deckChips()}`;
+    box.innerHTML = `${a2hsBarHTML()}${heroHTML(S.meta.days[today()] ? x.doneTitle : x.noneTitle, endToday ? (S.meta.settings.ui === "ja" ? "残りは明日にまわしたニャ" : "남은 건 내일로 넘겼다냥") : next ? x.nextReview(next, diffDays(today(), next)).replace(/<[^>]+>/g, "") : "", S.meta.days[today()] ? 100 : 0)}${actRow(canMore() && !wantPreset ? `<button class="btn primary big" id="moreBtn" type="button">＋ ${esc(x.moreBtn)}</button>` : `<button class="btn big${wantPreset ? " primary" : ""}" id="goAdd2" type="button">＋ ${wantPreset ? esc(x.presetTitle) : x.addMore}</button>`)}${canMore() && !wantPreset ? `<div class="row tight"><button class="linkbtn small" type="button" id="goAdd2">${x.addMore}</button></div>` : ""}${say(S.meta.days[today()] ? "st_love" : "st_sleepy", esc(S.meta.days[today()] ? (attLine() || meltLine("done") || x.nmDone) : (meltLine("none") || x.nmNone)))}${deckChips()}`;
     { const mb = $("#moreBtn"); if(mb) mb.onclick = studyMore; }
     $("#goAdd2").onclick = async () => { showView("add"); if(PRESET_LANGS.includes(S.meta.settings.lang)){ setAddPanel("preset"); await renderPresets(); $("#presetCard").scrollIntoView({ behavior: "smooth", block: "start" }); } };
     return;
@@ -2644,7 +2674,7 @@ function stepSettle(c, ok, asked){ const d = today(); asked = Math.max(0, Math.m
 const DAY_GOAL = 10;
 function secureDay(){ setTimeout(() => { if(!SES || !SES.queue || !SES.queue.length) maybeLoginAsk(); else maybeLoginAsk._pending = 1; }, 2600);   // 今日のノルマ達成: 連続日数・肉球スタンプ・おやつ。まだ問題が残っていれば続けられる
   const first = !S.meta.days[today()] || S.meta.days[today()] === "freeze"; if(!first){ saveSession(); updateStats(); nextItem(); return; }
-  S.meta.days[today()] = true; save(); saveSession(); updateStats();
+  S.meta.days[today()] = true; save(); attCheck(); mailPing(); saveSession(); updateStats();
   const ok = SES.finished.filter(f => f.ok).length, ng = SES.finished.length - ok, PG = petGrant(ok, ng);
   const go = () => { toast(t().goalHit(streak(), PG ? PG.n : 0)); if(PG) sfxFanfare(); nextItem(); if(petCount()) petNudge(); };
   pawStamp().then(go);
@@ -2675,7 +2705,7 @@ function finishSession(){
   const x = t(), firstToday = !S.meta.days[today()] || S.meta.days[today()] === "freeze";
   S.meta.days[today()] = true; delete S.meta.session;
   const keys = Object.keys(S.meta.days).sort(); if(keys.length > 400) keys.slice(0, keys.length-400).forEach(k => delete S.meta.days[k]);
-  save();
+  save(); if(firstToday){ attCheck(); mailPing(); } MAIL_ASK = 1;
   const ok = SES.finished.filter(f => f.ok).length, ng = SES.finished.length - ok;
   const CE = SES.course ? courseEnd(SES.course) : null; if(CE) sulkCalm("course");
   const PG = petGrant(ok, ng); topUpPresets(); if(CE && CE.ret){ try{ const p = petState(), cheap = PET_ITEMS.filter(i => i.t === 0); for(let k = 0; k < 2 && cheap.length; k++){ const it = cheap[Math.floor(Math.random() * cheap.length)]; p.inv[it.id] = (p.inv[it.id] || 0) + 1; } p.u = Date.now(); save(); }catch(_){} }
@@ -3536,9 +3566,9 @@ function homeV2(o){ { const sl = sulkHomeLine(); if(sl) o = Object.assign({}, o,
   const dots = maxed ? "" : Array.from({ length: z - a }, (_, i) => `<i class="${a + i < sk ? "on" : a + i === sk && !doneToday ? "now" : ""}"></i>`).join("");
   const rw = maxed ? `<div class="hv2-chip hv2-rw"><b>🎉 ${(EN() ? "All treats unlocked!" : ja ? "おやつ全部解禁！" : "간식 전부 해금!")}</b></div>`
     : `<div class="hv2-chip hv2-rw"><span class="hv2-rwi">${its.slice(0, 2).map(i => petIconHTML(i, 26)).join("")}</span><span class="hv2-rwt"><b>${(EN() ? `${z - sk} more days` : ja ? `あと${z - sk}日` : `${z - sk}일만 더`)}</b><small>${esc(its.map(itName).join("·"))}</small><span class="hs-dots">${dots}</span></span></div>`;
-  return `<div class="hv2">
+  return `${a2hsBarHTML()}<div class="hv2">
     <div class="hv2-bar">${catBarHTML(pct, "home")}<div class="hv2-ruler" style="--pf:${Math.max(4, pct) / 100}"><i></i><span>${o.done}<small>cm</small></span></div><div class="hv2-goal"><b>${o.remain}</b><small>${(EN() ? "left" : ja ? "残り" : "남음")}</small></div></div>
-    <div class="hv2-chips"><div class="hv2-chip hv2-sk">${nm(sk ? "st_happy" : "st_sleepy", 26)}<b>${sk}</b><small>${ja ? "日連続" : "일 연속"} 🔥</small></div>${rw}</div>
+    <div class="hv2-chips"><div class="hv2-chip hv2-sk">${nm(sk ? "st_happy" : "st_sleepy", 26)}<b>${sk}</b><small>${ja ? "日連続" : "일 연속"} 🔥</small></div>${attBarHTML(1) || rw}</div>
     <div class="hv2-grid"><button type="button" class="hv2-shelf" id="${o.id}"><img class="hv2-books" src="${NM_BASE}ic/shelf.svg" alt=""><span class="hv2-go">▶ ${esc(o.label)}</span></button>
       <button type="button" class="hv2-feed" data-petopen><img class="hv2-side" src="${NM_BASE}ic/peekside.svg" alt=""><span class="hv2-fgo">🍖 ${esc(pt().give)}${n ? ` <em>${n}</em>` : ""}</span></button></div>
     <div class="hv2-say${o.frEv ? " fr-ev" : ""}${o.prEv ? " pr-ev" : ""}"${o.prEv ? ` data-pr="${o.prEv}"` : ""}>${say("cat_jpop", esc(o.line || ""))}</div>
@@ -4175,7 +4205,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v222";
+const APP_VER = "v223";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -4539,6 +4569,7 @@ function mergeData(remote, opt){
   if(rm.paid) S.meta.paid = Object.assign({}, rm.paid, S.meta.paid || {});
   if(rm.cos && rm.cos.own){ const cm = S.meta.cos || (S.meta.cos = {}); cm.own = Object.assign({}, rm.cos.own, cm.own || {}); if(!cm.on && rm.cos.on) cm.on = rm.cos.on; }
   if(rm.sup) S.meta.sup = Math.max(S.meta.sup || 0, rm.sup);
+  if(rm.att && rm.att.got){ const a = attState(); a.got = Object.assign({}, rm.att.got, a.got); }   // 출석 보상: 받은 칸은 두 기기 합침(또 받지 않게)
   if(rm.promo && typeof rm.promo === "object"){ const a = S.meta.promo || {}, o = Object.assign({}, rm.promo, a); Object.keys(rm.promo).forEach(k => { if(a[k] == null || (typeof a[k] === "string" && typeof rm.promo[k] === "string" && rm.promo[k] > a[k])) o[k] = rm.promo[k]; }); S.meta.promo = o; }   // 프로모션: 두 기기 중 늦은 날짜(오늘의 간식을 기기마다 또 받지 않게)
   if(rm.nick && rm.nick.name && !rm.nick.auto && (!S.meta.nick || S.meta.nick.auto)) S.meta.nick = rm.nick;   // 자동 닉네임보다 직접 정한 닉네임 우선
   // 이 기기에 아직 없는 기록(닉네임·계정·보너스 등)은 다른 기기 것을 받아 둠 — 있는 건 그대로
@@ -5281,6 +5312,10 @@ const COS = [
   { id: "hachi", c: "acc", e: "💮", ko: "합격 머리띠 · 수험생 한정", ja: "合格ハチマキ・受験生限定", w: 0, y: 0, lim: 1, hat: 1 },
   { id: "snd_jelly",c: "snd", e: "🔔", ko: "말랑 효과음 팩", ja: "ぷにぷに効果音", w: 1500, y: 160 },
   { id: "sup_gold", c: "skin", e: "🎖", ko: "후원냥 골드 (후원 보상)", ja: "応援ネコ・ゴールド（応援特典）", w: 0, y: 0, f: ["#fff6d6", "#f4cf6a", "#c8962e"], sup: 2 },
+  { id: "att_milk",   c: "skin", f: ["#ffffff", "#eef2f8", "#d3dceb"], e: "🥛", ko: "우유 냥 · 출석 7일 보상", ja: "ミルクねこ・出席7日ごほうび", w: 0, y: 0, lim: 1, att: 7 },
+  { id: "att_hoji",   c: "skin", f: ["#fbf1e6", "#ebcfae", "#c99d70"], e: "🍂", ko: "호지차 냥 · 출석 14일 보상", ja: "ほうじ茶ねこ・出席14日ごほうび", w: 0, y: 0, lim: 1, att: 14 },
+  { id: "att_sakura", c: "skin", f: ["#fff5f8", "#ffd9e5", "#f3aec4"], e: "🌸", ko: "벚꽃 냥 · 출석 30일 보상", ja: "さくらねこ・出席30日ごほうび", w: 0, y: 0, lim: 1, att: 30 },
+  { id: "att_night",  c: "skin", f: ["#f1f2ff", "#cdd2fb", "#9ea6ea"], e: "🌌", ko: "별밤 냥 · 출석 100일 보상", ja: "星空ねこ・出席100日ごほうび", w: 0, y: 0, lim: 1, att: 100 },
   { id: "set1",     c: "set", e: "🎁", ko: "젤리 냥이 세트 (스킨 3 + 리본)", ja: "ゼリーねこセット（スキン3＋リボン）", w: 4900, y: 500 } ];
 const COS_T = {
   ko: { title: "냥이 상점", notePay: "스킨은 눌러서 입어 보고, 마음에 들면 바로 살 수 있다냥 (로그인 없이 카드 결제)", note: "곧 판매 예정 · 스킨은 눌러서 입어 볼 수 있다냥. 찜하면 나올 때 제일 먼저 알려 준다냥", cats: { snack: "간식 🛒", skin: "말랑 스킨", acc: "소품", snd: "소리", set: "세트" }, snackNote: "남들 공부할 때, 나는 냥이 간식비를 낸다 💸 (공부로 받은 간식은 평생 보관 · 산 간식은 기간 안에, 많이 살수록 오래)", want: "사고 싶다냥 ♥", wanted: "찜했다냥 ♥", soon: "준비 중",
@@ -5317,7 +5352,7 @@ function cosOpen(){ const pet = $("#pet"); if(!pet || $("#cosDr")) return; const
   $("#cosPick").innerHTML = `<div class="cos-pick"><p class="muted">${(EN() ? "👆 Tap an item" : ja ? "👆 アイテムをタップ" : "👆 아이템을 눌러 봐")}</p></div>`; petLift(dr);
   $("#cosX").onclick = () => { clearTimeout(dr._ft); if(PET) PET.tryOn = null; dr.remove(); petLift(null); }; }
 /* 털 고르기 줄(상점 첫 줄): 기본 + 말랑 스킨 6가지(후원 골드는 가진 사람만). 가진 털은 누르면 바로 입힘(저장), 안 가진 털은 3초 입어 보기 + 「상점에서 보기」. 가격·결제·상품 목록은 그대로 */
-function furList(){ const own = (S.meta.cos && S.meta.cos.own) || {}; return [{ id: "", e: "🤍", ko: "기본", ja: "デフォルト", f: COS_FUR0 }].concat(COS.filter(c => c.c === "skin" && c.f && (!c.sup || own[c.id]))); }
+function furList(){ const own = (S.meta.cos && S.meta.cos.own) || {}; return [{ id: "", e: "🤍", ko: "기본", ja: "デフォルト", f: COS_FUR0 }].concat(COS.filter(c => c.c === "skin" && c.f && (!(c.sup || c.att) || own[c.id]))); }
 function furOwn(id){ return !id || !!(S.meta.cos && S.meta.cos.own && S.meta.cos.own[id]); }
 function furCur(){ return (PET && PET.tryOn) || (S.meta.cos && S.meta.cos.on) || ""; }
 function furRowHTML(ja){ const cur = furCur();
@@ -6984,7 +7019,150 @@ function frCat(z){ if(!z) return; const x = frt(), it = z.fur && COS.find(c => c
   const im = bg.querySelector("#frCatImg"); let n = 0; im.onclick = () => { im.classList.remove("boing"); void im.offsetWidth; im.classList.add("boing"); if(++n === 1) track("fr_cat_pet", {}); try{ navigator.vibrate && navigator.vibrate(15); }catch(_){} };
   bg.querySelector("#frCatCard").onclick = () => { closePop(); const e = frEvents().find(q => q.fid === z.id); cardMake(z, e ? e.k : "free"); }; }
 
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
+/* ════════ 재방문 3종 (12-03): ① 누적 출석 보상 ② 홈 화면 추가 유도 ③ 학습 알림 메일(동의) ════════
+   측정(events.n): att_reward{n,ms} att_open att_cele{ms} · a2hs_avail a2hs_show{pl} a2hs_tap{pl} a2hs_prompt{o} a2hs_no{pl,k} a2hs_installed a2hs_pwa1{pl} a2hs_gift a2hs_code a2hs_in{ok}
+   · mail_show{w} mail_try{w} mail_ok{w} mail_err{w,e} mail_no mail_off · 메일로 들어온 방문은 open 이벤트 src=mail, cnt=<메일 종류> */
+// ① 누적 출석: 공부한 날(S.meta.days[d] === true) 수. 연속과 달리 쉬어도 줄지 않음 → 연속이 끊긴 사람도 다시 올 이유
+const ATT = [
+  { d: 2, sn: { sasa: 2, stick: 2 } },
+  { d: 3, fz: 1, sn: { can: 1 } },
+  { d: 5, sn: { can: 2, ebi: 2 } },
+  { d: 7, cos: "att_milk" },
+  { d: 10, sn: { sushi: 2, tai: 2 } },
+  { d: 14, cos: "att_hoji" },
+  { d: 21, sn: { whale: 1 } },
+  { d: 30, cos: "att_sakura" },
+  { d: 50, sn: { cake: 2, gold: 2 } },
+  { d: 75, sn: { star: 2 } },
+  { d: 100, cos: "att_night" } ];
+const attDays = () => Object.values(S.meta.days || {}).filter(v => v === true).length;
+function attState(){ const a = S.meta.att || (S.meta.att = {}); a.got = a.got || {}; return a; }
+const attNext = n => ATT.find(m => m.d > (n == null ? attDays() : n)) || null;
+function attName(m, ja){ if(m.cos){ const c = COS.find(z => z.id === m.cos); return c ? `${c.e} ${(ja ? c.ja : c.ko).split(/ · |・/)[0]} ${ja ? "スキン" : "스킨"}` : ""; }
+  const P = Object.keys(m.sn || {}).map(id => `${(PET_IT[id] && PET_IT[id].e) || "🍖"} ${itName(PET_IT[id])} ×${m.sn[id]}`); if(m.fz) P.unshift(`🧊 ${ja ? "ひとやすみ券" : "쉬는 날 쿠폰"}`); return P.join(" · "); }
+// 오늘 공부를 마친 순간(secureDay·finishSession) 부름. 이미 받은 칸은 다시 안 줌(기기끼리 got 합침)
+function attCheck(){ try{ const n = attDays(), a = attState(), p = petState(), cm = S.meta.cos || (S.meta.cos = {}); cm.own = cm.own || {}; const won = [];
+  ATT.forEach(m => { if(m.d > n || a.got[m.d]) return; a.got[m.d] = Date.now(); won.push(m.d);
+    if(m.sn) Object.keys(m.sn).forEach(id => { p.inv[id] = (p.inv[id] || 0) + m.sn[id]; });
+    if(m.fz){ if(p.freezes < 2) p.freezes++; else p.inv.can = (p.inv.can || 0) + 2; }
+    if(m.cos) cm.own[m.cos] = 1; });
+  if(!won.length) return null; p.u = Date.now(); a.pend = (a.pend || []).concat(won); save(); track("att_reward", { n, ms: won.join(",") }); return won; }catch(_){ return null; } }
+function attBarHTML(chip){ if(EN()) return ""; const ja = S.meta.settings.ui === "ja", n = attDays(), nx = attNext(n), td = S.meta.days[today()] === true;
+  if(!nx) return chip ? "" : `<button type="button" class="att-bar" data-att><span class="att-n"><b>${n}</b><small>${ja ? "日出席" : "일 출석"}</small></span><span class="att-mid"><span class="att-t"><b>🏅 ${ja ? "出席ごほうび 全部ゲット！" : "출석 보상 전부 받았다냥!"}</b></span></span><span class="att-go">›</span></button>`;
+  const prev = ATT.filter(m => m.d <= n).pop(), lo = prev ? prev.d : 0, left = nx.d - n, pct = Math.max(6, Math.round((n - lo) / (nx.d - lo) * 100)), hot = left === 1;
+  const lead = hot ? (td ? (ja ? "明日来たらもらえる！" : "내일 오면 받는다냥!") : (ja ? "今日勉強したらもらえる！" : "오늘 공부하면 받는다냥!")) : (ja ? `あと${left}日で` : `${left}일만 더 오면`);
+  if(chip) return `<button type="button" class="hv2-chip att-bar att-chip${hot ? " hot" : ""}" data-att aria-label="${ja ? "出席ごほうび" : "출석 보상"}"><span class="att-n"><b>${n}</b><small>${ja ? "日出席" : "일 출석"}</small></span><span class="att-mid"><span class="att-t"><b>${esc(hot ? (td ? (ja ? "明日もらえる" : "내일 받는다냥") : (ja ? "今日もらえる！" : "오늘 받는다냥!")) : (ja ? `あと${left}日` : `${left}일 더`))}</b></span><span class="att-r">🎁 ${esc(attName(nx, ja))}</span></span><span class="att-pg"><i style="width:${pct}%"></i></span></button>`;
+  return `<button type="button" class="att-bar${hot ? " hot" : ""}" data-att aria-label="${ja ? "出席ごほうび" : "출석 보상"}"><span class="att-n"><b>${n}</b><small>${ja ? "日出席" : "일 출석"}</small></span><span class="att-mid"><span class="att-t"><b>${esc(lead)}</b></span><span class="att-r">🎁 ${esc(attName(nx, ja))}</span></span><span class="att-pg"><i style="width:${pct}%"></i></span><span class="att-go">›</span></button>`; }
+// 「오늘 끝」 홈(높이 여유 없음): 출석 소식을 냥이 말풍선으로 — 다음 보상까지 3일 이하일 때만
+function attLine(){ if(EN()) return ""; const n = attDays(), nx = attNext(n); if(!nx || nx.d - n > 3) return ""; const ja = S.meta.settings.ui === "ja", left = nx.d - n, nm0 = attName(nx, ja);
+  return left === 1 ? (ja ? `出席${n}日！ 明日来たら 🎁 ${nm0}` : `출석 ${n}일! 내일 오면 🎁 ${nm0}`) : (ja ? `出席${n}日。あと${left}日で 🎁 ${nm0}` : `출석 ${n}일. ${left}일만 더 오면 🎁 ${nm0}`); }
+function attBind(root){ (root || document).querySelectorAll("[data-att]").forEach(b => b.onclick = attOpen); }
+function attOpen(){ const ja = S.meta.settings.ui === "ja", n = attDays(), a = attState(), nx = attNext(n); track("att_open", { n });
+  const cell = m => { const got = !!a.got[m.d], ready = !got && m.d <= n, c = m.cos && COS.find(z => z.id === m.cos), sw = c ? `<i class="att-sw" style="background:radial-gradient(circle at 35% 30%,${c.f[0]},${c.f[1]} 55%,${c.f[2]})"></i>` : `<i class="att-ic">${m.fz ? "🧊" : (PET_IT[Object.keys(m.sn)[0]] || {}).e || "🍖"}</i>`;
+    return `<div class="att-cell${got ? " got" : ""}${ready ? " ready" : ""}${nx && nx.d === m.d ? " next" : ""}${m.cos ? " big" : ""}">${sw}<b>${m.d}${ja ? "日" : "일"}</b><small>${esc(attName(m, ja))}</small>${got ? `<em>🐾</em>` : ready ? `<em class="att-rd">${ja ? "今日の勉強で" : "오늘 공부하면"}</em>` : ""}</div>`; };
+  openSheet(`<div class="att-sheet"><h2>🏅 ${ja ? "出席ごほうび" : "출석 보상"}</h2><p class="muted">${ja ? `勉強した日の合計 <b>${n}日</b>。連続じゃなくてOK、休んでも減らないニャ。` : `공부한 날 합계 <b>${n}일</b>. 연속 아니어도 되고, 쉬어도 안 줄어든다냥.`}${nx ? `<br>${ja ? `次は <b>${nx.d}日</b>: ${esc(attName(nx, ja))}` : `다음은 <b>${nx.d}일</b>: ${esc(attName(nx, ja))}`}` : ""}</p><div class="att-grid">${ATT.map(cell).join("")}</div></div>`); }
+// 받은 보상 알림(홈으로 돌아왔을 때 한 번). 스킨이면 바로 입혀 보기
+function attCele(){ const a = attState(); if(EN() || !a.pend || !a.pend.length || SES || POP) return false; const ja = S.meta.settings.ui === "ja", ms = a.pend.slice(); a.pend = []; save(); track("att_cele", { ms: ms.join(",") });
+  const L = ms.map(d => ATT.find(m => m.d === d)).filter(Boolean), skin = L.map(m => m.cos).filter(Boolean).pop(), top = ms[ms.length - 1];
+  const bg = openSheet(`<div class="att-sheet att-cele">${nm("st_love", 72)}<h2>${ja ? `出席 ${top}日 おめでとうニャ！` : `출석 ${top}일 축하한다냥!`}</h2><ul class="att-won">${L.map(m => `<li><b>${m.d}${ja ? "日" : "일"}</b> ${esc(attName(m, ja))}</li>`).join("")}</ul>
+    ${attNext() ? `<p class="muted">${ja ? `次は ${attNext().d}日: ${esc(attName(attNext(), ja))}` : `다음은 ${attNext().d}일: ${esc(attName(attNext(), ja))}`}</p>` : ""}<div class="row">${skin ? `<button type="button" class="btn primary" id="attWear">👗 ${ja ? "着てみる" : "입혀 보기"}</button>` : `<button type="button" class="btn primary" id="attPet">🍖 ${ja ? "ネコにあげる" : "냥이한테 주기"}</button>`}</div></div>`);
+  try{ sfxFanfare(); }catch(_){}
+  const w = bg.querySelector("#attWear"); if(w) w.onclick = () => { const cm = S.meta.cos || (S.meta.cos = {}); cm.on = skin; save(); track("cos_equip", { id: skin, on: true, by: "att" }); closePop(); openPet(); };
+  const pb = bg.querySelector("#attPet"); if(pb) pb.onclick = () => { closePop(); openPet(); };
+  return true; }
+function attFinHTML(){ const a = attState(); if(!a.pend || !a.pend.length) return ""; const ja = S.meta.settings.ui === "ja", top = a.pend[a.pend.length - 1];
+  return `<div class="petgrant att-fin" data-att><div class="pg-top"><b>🏅 ${ja ? `出席 ${top}日 ごほうび！` : `출석 ${top}일 보상!`}</b></div><div class="pg-main">${a.pend.map(d => esc(attName(ATT.find(m => m.d === d), ja))).join(" · ")}</div></div>`; }
+
+// ② 홈 화면에 추가(웹앱 설치) 유도 — 안드로이드 크롬: 설치 창 / iPhone Safari: 공유→홈 화면에 추가 안내 / 인스타·카톡 안 브라우저: 바깥 브라우저로
+//   iPhone은 홈 화면 앱과 Safari의 저장 공간이 따로라, 추가하기 전에 동기화 코드로 기록을 챙겨 두고 홈 화면 앱에서 그 번호로 가져옴
+let A2HS_EVT = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); A2HS_EVT = e; try{ track("a2hs_avail"); if(!SES && $("#sessionStart") && !$("#a2hsBar")) renderStart(); }catch(_){} });
+window.addEventListener("appinstalled", () => { A2HS_EVT = null; try{ a2hsState().inst = Date.now(); save(); track("a2hs_installed"); const b = $("#a2hsBar"); if(b) b.remove(); }catch(_){} });
+function a2hsState(){ return S.meta.a2hs || (S.meta.a2hs = {}); }
+function a2hsPlat(){ if(isStandalone()) return "pwa"; const ua = navigator.userAgent || "";
+  if(/Instagram|FBAN|FBAV|FB_IAB|FBIOS|FB4A|KAKAOTALK|Line\/|NAVER|DaumApps|Threads/i.test(ua)) return "iab";
+  if(A2HS_EVT) return "prompt"; if(isIOS()) return /CriOS|FxiOS|EdgiOS/.test(ua) ? "ios_other" : "ios"; if(/Android/i.test(ua)) return "android"; return ""; }
+function a2hsWant(){ if(REC || !S.meta.setup || isStandalone()) return ""; const h = a2hsState(), pl = a2hsPlat();
+  if(!pl || h.inst || (h.no || 0) >= 3 || Date.now() - (h.lastNo || 0) < 2 * 864e5 || attDays() < 1) return ""; return pl; }
+function a2hsBarHTML(){ if(EN()) return ""; const pl = a2hsWant(); if(!pl) return ""; const ja = S.meta.settings.ui === "ja";
+  if(!a2hsBarHTML._t){ a2hsBarHTML._t = 1; track("a2hs_show", { pl }); }
+  return `<div class="a2hs-bar" id="a2hsBar"><span class="a2hs-ic">📲</span><span class="a2hs-tx"><b>${ja ? "ホーム画面に追加" : "홈 화면에 추가"}</b><small>${ja ? "すぐ開ける · おやつ +10" : "앱처럼 바로 · 간식 +10"}</small></span><button type="button" class="btn primary sm" id="a2hsGo">${ja ? "追加" : "추가"}</button><button type="button" class="a2hs-x" id="a2hsX" aria-label="${ja ? "閉じる" : "닫기"}">✕</button></div>`; }
+function a2hsBind(root){ const g = (root || document).querySelector("#a2hsGo"), x = (root || document).querySelector("#a2hsX");
+  if(g) g.onclick = a2hsGo; if(x) x.onclick = () => { const h = a2hsState(); h.no = (h.no || 0) + 1; h.lastNo = Date.now(); save(); track("a2hs_no", { pl: a2hsPlat(), k: h.no }); const b = $("#a2hsBar"); if(b) b.remove(); }; }
+// 기록 챙기기: 동기화 코드를 켜고(없으면 만듦) 서버에 올림 → 번호 반환
+async function a2hsCode(){ if(!(S.meta.sync && S.meta.sync.code)){ S.meta.sync = { code: newCode() }; save(); } await syncNow({}); track("a2hs_code"); return S.meta.sync.code; }
+async function a2hsGo(){ const pl = a2hsPlat(), ja = S.meta.settings.ui === "ja"; track("a2hs_tap", { pl });
+  if(pl === "prompt" && A2HS_EVT){ const ev = A2HS_EVT; A2HS_EVT = null; try{ ev.prompt(); const r = await ev.userChoice; track("a2hs_prompt", { o: r && r.outcome }); if(r && r.outcome === "accepted"){ a2hsState().inst = Date.now(); save(); const b = $("#a2hsBar"); if(b) b.remove(); } }catch(_){} return; }
+  const share = `<svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true" style="vertical-align:-4px"><path d="M9 1v13M4.5 5.5 9 1l4.5 4.5" fill="none" stroke="#2f7cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 9H3.5A1.5 1.5 0 0 0 2 10.5v9A1.5 1.5 0 0 0 3.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 9H12" fill="none" stroke="#2f7cf6" stroke-width="2" stroke-linecap="round"/></svg>`;
+  let body = "";
+  if(pl === "ios") body = `<ol class="a2hs-steps"><li>${ja ? `画面下（または上）の 共有ボタン ${share} をタップ` : `화면 아래(또는 위)의 공유 버튼 ${share} 누르기`}<small>${ja ? "見えなければ「…」→「共有」" : "안 보이면 「⋯」 → 「공유」"}</small></li><li>${ja ? "下にスクロールして <b>「ホーム画面に追加」</b>" : "아래로 내려서 <b>「홈 화면에 추가」</b>"}</li><li>${ja ? "右上の <b>「追加」</b>" : "오른쪽 위 <b>「추가」</b>"}</li></ol>
+    <div class="a2hs-keep" id="a2hsKeep"><p>${ja ? "⚠️ iPhoneのホーム画面アプリは Safari と保存場所が別。追加する前に記録を預けておけば、ホーム画面アプリで番号を入れるだけでそのまま続きから。" : "⚠️ iPhone 홈 화면 앱은 Safari와 저장 공간이 따로야. 추가하기 전에 기록을 맡겨 두면, 홈 화면 앱에서 번호만 넣으면 그대로 이어서 할 수 있다냥."}</p><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預ける（同期コードをオン）" : "기록 맡기기 (동기화 코드 켜기)"}</button></div>`;
+  else if(pl === "ios_other") body = `<p>${ja ? "iPhone では <b>Safari</b> で開くとホーム画面に追加できるニャ。下の番号をコピーして、Safari で meowca.app を開いたら「記録を取り込む」に入れてね。" : "iPhone에서는 <b>Safari</b>로 열어야 홈 화면에 추가할 수 있다냥. 아래 번호를 맡겨 두고, Safari에서 meowca.app을 연 뒤 번호를 넣으면 기록이 그대로 와."}</p><div class="a2hs-keep" id="a2hsKeep"><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預ける" : "기록 맡기기"}</button></div>`;
+  else if(pl === "android") body = `<ol class="a2hs-steps"><li>${ja ? "右上の <b>⋮</b> メニュー" : "오른쪽 위 <b>⋮</b> 메뉴"}</li><li>${ja ? "<b>「ホーム画面に追加」</b> または <b>「アプリをインストール」</b>" : "<b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b>"}</li></ol><p class="muted">${ja ? "記録はそのまま使えるニャ。" : "기록은 그대로 이어진다냥."}</p>`;
+  else if(pl === "iab") body = `<p>${ja ? "Instagram・LINE などのアプリ内ブラウザではホーム画面に追加できないニャ。記録を預けてから、右上の <b>⋯</b> →「ブラウザで開く」で開いてね。" : "인스타·카톡 같은 앱 안 브라우저에서는 홈 화면 추가가 안 된다냥. 기록을 맡긴 다음, 오른쪽 위 <b>⋯</b> → 「외부 브라우저로 열기」(Safari·Chrome)로 열어 줘."}</p><div class="a2hs-keep" id="a2hsKeep"><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預けてリンクをコピー" : "기록 맡기고 링크 복사"}</button></div>`;
+  const bg = openSheet(`<div class="a2hs-sheet"><h2>📲 ${ja ? "ホーム画面に追加" : "홈 화면에 추가"}</h2>${body}<p class="muted tiny">${ja ? "ホーム画面から初めて開くと おやつ +10 🎁" : "홈 화면에서 처음 열면 간식 +10 🎁"}</p></div>`);
+  const kg = bg.querySelector("#a2hsKeepGo"); if(kg) kg.onclick = async () => { kg.disabled = true; kg.textContent = "…";
+    try{ const code = await a2hsCode(), link = `https://meowca.app/#a2=${encodeURIComponent(code)}`;
+      if(pl === "iab"){ try{ history.replaceState(null, "", location.pathname + location.search + "#a2=" + encodeURIComponent(code)); }catch(_){} }   // 「브라우저로 열기」가 지금 주소를 그대로 넘김 → 번호도 같이 감
+      try{ await navigator.clipboard.writeText(pl === "iab" ? link : code); }catch(_){}
+      $("#a2hsKeep").innerHTML = `<p>${ja ? "預けたニャ！ 番号（コピー済み）:" : "맡겼다냥! 번호 (복사됨):"}</p><div class="a2hs-code">${esc(code)}</div><p class="muted tiny">${pl === "iab" ? (ja ? "リンクもコピーしたニャ。ブラウザのアドレス欄に貼り付けてもOK。" : "링크도 복사했다냥. 브라우저 주소창에 붙여 넣어도 돼.") : (ja ? "ホーム画面アプリを開くと番号を聞くので、貼り付けてね。番号は他の人に教えないでね。" : "홈 화면 앱을 열면 번호를 물어보니까 붙여 넣어 줘. 번호는 남한테 알려 주지 마.")}</p>`; }
+    catch(_){ kg.disabled = false; kg.textContent = ja ? "もう一度" : "다시 시도"; toast(ja ? "ネットにつながらないニャ。もう一度ためしてね" : "인터넷 연결을 확인하고 다시 해 줘"); } }; }
+// 맡긴 번호로 기록 가져오기(홈 화면 앱 첫 실행 · #a2= 링크). moveIn(#move=)을 그대로 씀
+async function a2hsIn(code){ code = normCode(code); if(code.length !== 8) return false; code = code.slice(0, 4) + "-" + code.slice(4);
+  try{ history.replaceState(null, "", location.pathname + location.search + "#move=" + encodeURIComponent(code)); }catch(_){}
+  const ok = await moveIn(); try{ history.replaceState(null, "", location.pathname + location.search); }catch(_){} track("a2hs_in", { ok: !!ok }); if(ok) setTimeout(() => location.reload(), 900); return ok; }
+function a2hsAsk(){ const ja = S.meta.settings.ui === "ja" || /^ja/i.test(navigator.language || ""); a2hsState().asked = 1; save();
+  const el = document.createElement("div"); el.className = "a2hs-in"; el.id = "a2hsIn";
+  el.innerHTML = `<div class="a2hs-in-c">${nm("st_love", 64)}<h2>${ja ? "Safari の記録を取り込む？" : "Safari에서 쓰던 기록 가져올래?"}</h2><p>${ja ? "預けた番号（XXXX-XXXX）を入れてね" : "맡겨 둔 번호(XXXX-XXXX)를 넣어 줘"}</p><input id="a2hsCodeIn" inputmode="text" autocapitalize="characters" autocomplete="off" maxlength="12" placeholder="ABCD-EFGH"><div class="row"><button type="button" class="btn" id="a2hsPaste">📋 ${ja ? "貼り付け" : "붙여넣기"}</button><button type="button" class="btn primary" id="a2hsInGo">${ja ? "取り込む" : "가져오기"}</button></div><button type="button" class="linkbtn" id="a2hsNew">${ja ? "はじめて使う / あとで" : "처음 써요 / 나중에"}</button></div>`;
+  document.body.appendChild(el); const inp = el.querySelector("#a2hsCodeIn");
+  el.querySelector("#a2hsPaste").onclick = async () => { try{ const v = await navigator.clipboard.readText(); const m = String(v || "").toUpperCase().match(/[0-9A-Z]{4}-?[0-9A-Z]{4}/); if(m) inp.value = m[0]; }catch(_){ inp.focus(); } };
+  el.querySelector("#a2hsInGo").onclick = async () => { const b = el.querySelector("#a2hsInGo"); b.disabled = true; const ok = await a2hsIn(inp.value); if(!ok){ b.disabled = false; inp.focus(); } else el.remove(); };
+  el.querySelector("#a2hsNew").onclick = () => { track("a2hs_in", { ok: false, skip: 1 }); el.remove(); }; }
+function a2hsBoot(){ try{ const h = a2hsState(), m = location.hash.match(/a2=([^&]+)/);
+  if(m){ const code = decodeURIComponent(m[1]); if(!Object.keys(S.cards).length) a2hsIn(code); else history.replaceState(null, "", location.pathname + location.search); }   // 기록 있는 곳(맡긴 쪽)에선 번호만 지움
+  if(!isStandalone()) return;
+  if(!h.pwa1){ h.pwa1 = Date.now(); save(); track("a2hs_pwa1", { pl: isIOS() ? "ios" : /Android/i.test(navigator.userAgent) ? "android" : "desk" }); }
+  if(isIOS() && !Object.keys(S.cards).length && !h.asked && !S.meta.sync && !m) a2hsAsk();
+  if(!h.gift && Object.keys(S.cards).length && S.meta.setup){ const p = petState(); p.inv.stick = (p.inv.stick || 0) + 5; p.inv.can = (p.inv.can || 0) + 5; p.u = Date.now(); h.gift = Date.now(); save(); track("a2hs_gift");
+    setTimeout(() => toast(S.meta.settings.ui === "ja" ? "🏠 ホーム画面へようこそ！ おやつ +10" : "🏠 홈 화면 입주 선물! 간식 +10"), 1200); } }catch(_){} }
+
+// ③ 학습 알림 메일 — 동의(선택)한 사람만. 공부를 쉰 날 저녁(19시)에만 한 통, 쉬는 기간이 길수록 드물게, 30일 지나면 멈춤. 확인 메일의 링크를 눌러야 시작(남의 주소 막기)
+const MAIL_ON = true;
+const MAIL_FN = SB_URL + "/functions/v1/mail-nudge";
+const MAIL_VER = "m1-2026-12";   // 동의 문구가 바뀌면 올림(서버 consent_ver)
+function mailState(){ return S.meta.mail || (S.meta.mail = {}); }
+const mailOk = () => MAIL_ON && !REC && !KID() && /^(ko|ja)$/.test(S.meta.settings.ui);
+function mailCtx(){ const ja = S.meta.settings.ui === "ja", nx = attNext(); return { last: Object.keys(S.meta.days || {}).filter(d => S.meta.days[d] === true).sort().pop() || null, streak: streak(), days: attDays(), next_d: nx ? nx.d : null, next_name: nx ? attName(nx, ja) : null }; }
+function mailFormHTML(w){ const ja = S.meta.settings.ui === "ja";
+  return `<div class="mail-card" data-w="${w}"><b>📬 ${ja ? "明日わすれないよう、ネコがメールで起こそうか？" : "내일 까먹지 않게 냥이가 메일로 깨워 줄까?"}</b><small>${ja ? "勉強を休んだ日の夜だけ1通。連続記録・出席ごほうびのお知らせ。いつでも停止OK。" : "공부를 쉰 날 저녁에만 한 통. 연속 기록·출석 보상 소식. 언제든 끌 수 있어."}</small>
+    <input type="email" class="mail-in" autocomplete="email" placeholder="${ja ? "メールアドレス" : "이메일 주소"}" maxlength="254">
+    <label class="mail-ag"><input type="checkbox" class="mail-ck"> <span>${ja ? "[任意] 学習リマインド・お知らせメール（広告を含む）の受信に同意します。<br>取得項目: メールアドレス／目的: リマインド・お知らせの送信／保存: 配信停止まで（停止で即削除）" : "[선택] 학습 알림·이벤트 소식 메일(광고성 정보) 수신에 동의합니다.<br>수집 항목: 이메일 주소 · 목적: 학습 알림·서비스 소식 발송 · 보관: 수신 거부 시까지(거부하면 즉시 삭제)"} <a href="privacy.html" target="_blank" rel="noopener">${ja ? "プライバシー" : "개인정보처리방침"}</a></span></label>
+    <div class="row"><button type="button" class="btn primary sm mail-go" disabled>${ja ? "受け取る" : "받기"}</button>${w !== "set" ? `<button type="button" class="linkbtn mail-no">${ja ? "いらない" : "괜찮아"}</button>` : ""}</div></div>`; }
+function mailBind(root){ (root || document).querySelectorAll(".mail-card").forEach(c => { const w = c.dataset.w, inp = c.querySelector(".mail-in"), ck = c.querySelector(".mail-ck"), go = c.querySelector(".mail-go"), no = c.querySelector(".mail-no");
+  if(!mailBind["_" + w]){ mailBind["_" + w] = 1; track("mail_show", { w }); }
+  const upd = () => { go.disabled = !(ck.checked && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(inp.value.trim())); }; inp.oninput = upd; ck.onchange = upd;
+  if(no) no.onclick = () => { const m = mailState(); m.no = (m.no || 0) + 1; m.lastNo = Date.now(); save(); track("mail_no"); c.remove(); };
+  go.onclick = async () => { go.disabled = true; const ja = S.meta.settings.ui === "ja"; track("mail_try", { w });
+    try{ const r = await fetch(MAIL_FN, { method: "POST", headers: { apikey: SB_KEY, "content-type": "application/json" }, body: JSON.stringify(Object.assign({ act: "sub", email: inp.value.trim(), lang: S.meta.settings.ui, tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ""), ver: MAIL_VER, dev: devId() }, mailCtx())) });
+      const j = await r.json().catch(() => ({})); if(!r.ok || !j.ok) throw new Error(j.code || ("http" + r.status));
+      const m = mailState(); m.tok = j.tok; m.e = inp.value.trim().replace(/^(.).*(@.*)$/, "$1***$2"); m.at = Date.now(); m.on = 1; save(); track("mail_ok", { w });
+      c.innerHTML = `<b>📮 ${ja ? "確認メールを送ったニャ！" : "확인 메일을 보냈다냥!"}</b><small>${ja ? "メールの「受け取る」ボタンを押すと始まるニャ（迷惑メールフォルダも見てね）。" : "메일 안의 「받을게」 버튼을 누르면 시작된다냥 (스팸함도 봐 줘)."}</small>`; mailRender(); }
+    catch(e){ go.disabled = false; track("mail_err", { w, e: String(e.message || e).slice(0, 30) }); toast(ja ? "送れなかったニャ。アドレスを確かめてもう一度" : "못 보냈다냥. 주소를 확인하고 다시 해 줘"); } }; }); }
+// 공부한 날: 서버에 마지막 공부일·연속·출석만 알림(메일 문구를 맞추고 공부한 날엔 안 보내려고)
+function mailPing(){ const m = mailState(); if(!m.tok || !m.on || !MAIL_ON) return; const c = mailCtx();
+  sbRpc("mail_ping", { p_tok: m.tok, p_last: c.last, p_streak: c.streak, p_days: c.days, p_next_d: c.next_d, p_next_name: c.next_name }).catch(() => {}); }
+// 판을 끝내고 홈으로 돌아왔을 때 한 번(MAIL_ASK는 finishSession이 켬). 판 끝·홈 화면 높이 규칙 때문에 화면 안이 아니라 아래에서 올라오는 창
+let MAIL_ASK = 0;
+function mailAsk(){ if(!MAIL_ASK || SES || POP || S.meta.days[today()] !== true) return false; const h = mailFinHTML(); if(!h) { MAIL_ASK = 0; return false; } MAIL_ASK = 0;
+  const bg = openSheet(`<div class="mail-sheet">${h}</div>`); mailBind(bg); const no = bg.querySelector(".mail-no"); if(no) no.addEventListener("click", () => closePop()); return true; }
+function mailFinHTML(){ if(!mailOk()) return ""; const m = mailState(); if(m.tok || (m.no || 0) >= 2 || Date.now() - (m.lastNo || 0) < 3 * 864e5) return ""; return mailFormHTML("home"); }
+// 설정 「👤 내 계정」 안: 받는 중이면 주소·끄기, 아니면 신청
+function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk()){ box.innerHTML = ""; return; } const m = mailState(), ja = S.meta.settings.ui === "ja";
+  if(m.tok && m.on){ box.innerHTML = `<div class="mail-set"><span>📬 ${ja ? "学習リマインドメール" : "학습 알림 메일"}: <b>${esc(m.e || "")}</b></span><button type="button" class="btn sm" id="mailOff">${ja ? "停止" : "그만 받기"}</button></div>`;
+    $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
+  box.innerHTML = mailFormHTML("set"); mailBind(box); }
+{ const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); }catch(_){} return r; }; }
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
