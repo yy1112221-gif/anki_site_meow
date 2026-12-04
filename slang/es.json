@@ -1,19 +1,177 @@
 {
- "updated": "2026-12-03T22:58:34.786029Z",
+ "updated": "2026-12-04T22:12:00.731058Z",
  "lang": "es",
  "terms": [
   {
    "t": "mogging",
-   "n": 9,
+   "n": 6,
    "src": [
     "google_news"
    ],
-   "s": 11,
+   "s": 8,
    "first": "2026-11-18",
    "def": [],
    "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 11
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 8
+  },
+  {
+   "t": "slopaganda",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 4
+  },
+  {
+   "t": "demure",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [
+    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
+    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
+    "Pero, ¿qué significa 'demure' exactamente?"
+   ],
+   "ex": [
+    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
+    "Ahora el turno es para 'demure'.",
+    "La mejor traducción para \"demure\" al español podría ser 'recatado', 'modesto' o incluso 'discreto'.",
+    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 7
+  },
+  {
+   "t": "a la",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-20",
+   "def": [
+    "a la ; in the style or manner of",
+    "to the"
+   ],
+   "ex": [
+    "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 8
+  },
+  {
+   "t": "romántico",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "¿Qué significa realmente el sexo romántico?",
+    "Si bien el estilo romántico tiene una base clásica, eso no significa que no puedas modernizarlo."
+   ],
+   "ex": [
+    "Es importante hacer tiempo para tener sexo romántico en una relación, dice Aoife.",
+    "+ Estampados florales : las flores son un icono del estilo romántico.",
+    "Los vestidos largos o midi con estampado floral son un clásico del estilo romántico."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 5
+  },
+  {
+   "t": "divorciada",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-25",
+   "def": [
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
+    "female equivalent of divorciado",
+    "feminine singular of divorciado"
+   ],
+   "ex": [
+    "Para ellos, divorciada no se está, se es.",
+    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
+    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 2
+  },
+  {
+   "t": "no puedo más",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-02",
+   "def": [],
+   "ex": [
+    "No puedo más con ello."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 1
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-02",
+   "def": [
+    "El FOMO (siglas en inglés de Fear Of Missing Out ) significa \"miedo a perderse algo\" .",
+    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente."
+   ],
+   "ex": [
+    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
+    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
+    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas.",
+    "FoMO, adicción a Facebook y soledad como determinantes del phubbing en universitarios de Lima ."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 4
+  },
+  {
+   "t": "side quest",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-03",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 1
+  },
+  {
+   "t": "boomers",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [],
+   "ex": [
+    "Aquí va una guía básica con el argot que ya salpica las conversaciones de un grueso de boomers y da un nuevo nervio al habla."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 3
   },
   {
    "t": "farmear aura",
@@ -36,80 +194,6 @@
    ],
    "at": "2026-12-03T22:58:34.786029Z",
    "cue": 5
-  },
-  {
-   "t": "slopaganda",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 4
-  },
-  {
-   "t": "demure",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
-    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
-    "Pero, ¿qué significa 'demure' exactamente?"
-   ],
-   "ex": [
-    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
-    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 14
-  },
-  {
-   "t": "a la",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-20",
-   "def": [
-    "a la ; in the style or manner of",
-    "to the"
-   ],
-   "ex": [
-    "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 9
-  },
-  {
-   "t": "divorciada",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-25",
-   "def": [
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
-    "female equivalent of divorciado",
-    "feminine singular of divorciado"
-   ],
-   "ex": [
-    "Para ellos, divorciada no se está, se es.",
-    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
-    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 2
   },
   {
    "t": "alv",
@@ -304,86 +388,6 @@
    ],
    "at": "2026-12-03T22:58:34.786029Z",
    "cue": 9
-  },
-  {
-   "t": "no puedo más",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [],
-   "ex": [
-    "No puedo más con ello."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 1
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [
-    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente."
-   ],
-   "ex": [
-    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas.",
-    "FoMO, adicción a Facebook y soledad como determinantes del phubbing en universitarios de Lima .",
-    "El FOMO puede provocar ansiedad, inquietud o una sensación de vacío cuando no es posible acceder a las redes sociales.",
-    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 5
-  },
-  {
-   "t": "side quest",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-03",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 1
-  },
-  {
-   "t": "boomers",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "generación lamine yamal",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "farmeando aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "al",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "padrear",

@@ -1,26 +1,384 @@
 {
- "updated": "2026-12-03T22:58:34.786029Z",
+ "updated": "2026-12-04T22:12:00.731058Z",
  "lang": "en",
  "terms": [
   {
-   "t": "mogging",
-   "n": 26,
+   "t": "crashing out",
+   "n": 2,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 30,
+   "s": 4,
+   "first": "2026-11-28",
+   "def": [],
+   "ex": [
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "Well, not literally — though, plenty of people actually are crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 2
+  },
+  {
+   "t": "aura farming",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-24",
+   "def": [
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma"
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 3
+  },
+  {
+   "t": "mogging",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
     "The act or habit of being superior to someone or something"
    ],
    "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 35
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 8
+  },
+  {
+   "t": "aura",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "“Aura farming” means “doing random acts for the sake of gaining aura,” according to according to Urban Dictionary.",
+    "“Auramaxxing,” a similar phrase that became popular on the internet, refers to someone attempting to increase their aura."
+   ],
+   "ex": [
+    "I'm getting a migraine aura.",
+    "I just got a migraine aura.",
+    "Nowadays, aura is used as a compliment, essentially calling someone cool or suave.",
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 7
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "This article originally appeared on USA TODAY: 'Sus' meaning: Definition and usage of the online slang term.",
+    "Depending on the context, the word sus can mean either of those two words interchangeably or just mean both of them at the same time."
+   ],
+   "ex": [
+    "Here is what \"sus\" stands for and how to use it in conversation.",
+    "Used in texting and everyday speech, sus can be either a noun or an adjective.",
+    "But \"sus\" as we know it wasn't imported by English tourists."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 13
+  },
+  {
+   "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "According to Urban Dictionary , the slang \"mid\" is used to describe something or someone as below average or low quality.",
+    "The slang more so describes something that is just OK or mid-tier and is not used for things that are truly bad or awful.",
+    "ISO 639-3 language code for Mandaic"
+   ],
+   "ex": [
+    "We need to retake mid .",
+    "According to Malik, \"mid\" was used by people in cannabis culture.",
+    "According to Wright, \"mid\" is older than modern English.",
+    "See more \"Mid\" is a slang word for anything that's ... blah."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 11
+  },
+  {
+   "t": "rizz",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "To “rizz” someone means to charm or seduce them.",
+    "In contrast, unspoken rizz refers to the ability to exude charm without saying a word.",
+    "A person 's ability to attract a love interest , usually female ; attractiveness , charm"
+   ],
+   "ex": [
+    "My rizz is silent but deadly.",
+    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
+    "You got her number ? W rizz !",
+    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 23
+  },
+  {
+   "t": "ijbol",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 1
+  },
+  {
+   "t": "demure",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "The dictionary defines \"demure\" as reserved, modest, serious, and shy, while \"mindful\" means to be conscious or aware of something."
+   ],
+   "ex": [
+    "Mary is wearing demure clothes.",
+    "Skura's style of dress was described as demure.",
+    "Wright, what is occurring with \"demure\" and her cousins is not particularly special."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 5
+  },
+  {
+   "t": "wyd",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "Here is what \\\"wyd\\\" means.\",\"headline\":\"What does 'wyd' mean?",
+    "Here is what \"wyd\" means and how to use it correctly in your conversations."
+   ],
+   "ex": [
+    "Second, \"wyd\" can be used when someone is responding rhetorically to another's opinions or actions.",
+    "\"I was thinking about going to the movies, wyd?\"",
+    "\"Wyd\" is an abbreviation for \" what (are) you doing ,\" according to Dictionary.com."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 4
+  },
+  {
+   "t": "bruh",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "The Meaning of 'Bruh': How Gen Z Uses This Popular Slang Term Key takeaways Powered by Yahoo Scout.",
+    "If you've ever heard your child use it and thought to yourself, \"What does 'bruh' mean?\" you're not alone."
+   ],
+   "ex": [
+    "It was such a bruh moment.",
+    "Cohen says young watchers of TikTok are taking \"bruh\" and running with it.",
+    "Bruh can also be used as a general form of address to a general listening audience.",
+    "\"Directly tell your child, 'My name is mom, not bruh,'\" she says."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 10
+  },
+  {
+   "t": "skibidi",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-19",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary.",
+    "A nonsense word , sometimes used to form noun adjuncts for humorous effect"
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 11
+  },
+  {
+   "t": "he said he",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 1
+  },
+  {
+   "t": "or",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "Or the euphemistic phrase \"grippy sock,\" which refers to mental health.",
+    "We can assign meaning to words that fall outside the previously defined."
+   ],
+   "ex": [
+    "This leads to an assumption on the creator's part and, thus, potential censorship, including self-censorship.",
+    "Wright reminds us that our current usage doesn't represent new linguistic forms but a lexical change.",
+    "She loves reporting on people, places, and trends that are innovative and influential to the culture."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 36
+  },
+  {
+   "t": "future faker",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 2
+  },
+  {
+   "t": "breadcrumber",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-30",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 3
+  },
+  {
+   "t": "breadcrumbing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [],
+   "ex": [
+    "This frustrating little dating behavior has a name: breadcrumbing.",
+    "Breadcrumbing, dear fellow millennials, is not the charming Hansel-and-Gretel trail of carbs we once knew.",
+    "Breadcrumbing: verb Sending flirtatious but noncommittal text messages to potential mates every now and then to keep them interested without exerting much effort."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 1
+  },
+  {
+   "t": "future faking",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [],
+   "ex": [
+    "His reference to breadcrumbing and future faking was aimed at questioning Rahul Gandhi and the party's position on the issue."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 2
+  },
+  {
+   "t": "benching",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "situationship",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "clock it",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "delulu",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "millennial",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "grinding",
@@ -43,136 +401,6 @@
    ],
    "at": "2026-12-03T22:58:34.786029Z",
    "cue": 4
-  },
-  {
-   "t": "breadcrumber",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 4
-  },
-  {
-   "t": "aura farming",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-11-24",
-   "def": [
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma"
-   ],
-   "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables.",
-    "Social media scrollers, or people who have a teen in residence, have probably heard of \"Aura Farming\" ."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 9
-  },
-  {
-   "t": "clock it",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-11-18",
-   "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success",
-    "A congratulation of success ."
-   ],
-   "ex": [
-    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
-    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information.",
-    "BJP MP Bansuri Swaraj used the phrase \"clock it\" while supporting the Bill and praising the government's approach to tackling examination-related irregularities."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 4
-  },
-  {
-   "t": "skibidi",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-11-19",
-   "def": [
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
-    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary.",
-    "A nonsense word , sometimes used to form noun adjuncts for humorous effect"
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 13
-  },
-  {
-   "t": "delulu",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-11-18",
-   "def": [
-    "If someone calls you \"delulu,\" what does that mean?",
-    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?",
-    "Another term that the government now recognises as an acronym for delusions is \"Delulu.\" It refers to someone believing things that are unrealistic, often out of choice."
-   ],
-   "ex": [
-    "\"If being delulu is wrong, I don't want to be right.\"",
-    "Within online spaces, using \"delulu\" to describe someone means they have unrealistic ideas about their interest.",
-    "In other instances, \"delulu\" is used in a light-hearted manner, often in memes or social media comments, to poke fun at one's interests.",
-    "Meanwhile, words like Delulu are shortened versions of existing words."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 11
-  },
-  {
-   "t": "future faker",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 3
-  },
-  {
-   "t": "slopaganda",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-03",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 3
   },
   {
    "t": "huss",
@@ -218,23 +446,6 @@
    "cue": 4
   },
   {
-   "t": "crashing out",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-28",
-   "def": [],
-   "ex": [
-    "If you've been online lately, you've likely seen people talking about crashing out.",
-    "Well, not literally — though, plenty of people actually are crashing out.",
-    "For some, “crashing out” can be a liberating release of pent-up emotions."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 2
-  },
-  {
    "t": "zebi",
    "n": 1,
    "src": [
@@ -249,32 +460,6 @@
    ],
    "at": "2026-12-03T22:58:34.786029Z",
    "cue": 2
-  },
-  {
-   "t": "blue sweep",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 1
-  },
-  {
-   "t": "no cap",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-03",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 3
   },
   {
    "t": "gobsmacked",
@@ -336,174 +521,6 @@
    ],
    "at": "2026-12-03T22:58:34.786029Z",
    "cue": 14
-  },
-  {
-   "t": "gooner",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ratioed",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "groovy",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "far-out",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future-faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "outshines",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tante-tante code",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "rizz",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "demure",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "wyd",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bruh",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "or",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "breadcrumbing",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future faking",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "benching",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "situationship",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "firewave",
