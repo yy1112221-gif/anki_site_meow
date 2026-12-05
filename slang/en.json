@@ -1,52 +1,37 @@
 {
- "updated": "2026-12-04T22:12:00.731058Z",
+ "updated": "2026-12-05T22:05:16.863750Z",
  "lang": "en",
  "terms": [
   {
-   "t": "crashing out",
-   "n": 2,
+   "t": "rizz",
+   "n": 12,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 4,
-   "first": "2026-11-28",
-   "def": [],
-   "ex": [
-    "If you've been online lately, you've likely seen people talking about crashing out.",
-    "Well, not literally — though, plenty of people actually are crashing out.",
-    "For some, “crashing out” can be a liberating release of pent-up emotions."
-   ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 2
-  },
-  {
-   "t": "aura farming",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-24",
+   "s": 16,
+   "first": "2026-12-04",
    "def": [
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom.",
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma"
+    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
+    "Often followed by up : to attract or seduce (a love interest )",
+    "To “rizz” someone means to charm or seduce them."
    ],
    "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
-    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+    "My rizz is silent but deadly.",
+    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
+    "You got her number ? W rizz !",
+    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 3
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 19
   },
   {
    "t": "mogging",
-   "n": 2,
+   "n": 12,
    "src": [
-    "bing_news"
+    "google_news"
    ],
-   "s": 4,
+   "s": 14,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -58,174 +43,276 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 8
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 22
   },
   {
-   "t": "aura",
-   "n": 1,
+   "t": "aura farming",
+   "n": 10,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
+   "s": 14,
+   "first": "2026-11-24",
    "def": [
-    "“Aura farming” means “doing random acts for the sake of gaining aura,” according to according to Urban Dictionary.",
-    "“Auramaxxing,” a similar phrase that became popular on the internet, refers to someone attempting to increase their aura."
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
    ],
    "ex": [
-    "I'm getting a migraine aura.",
-    "I just got a migraine aura.",
-    "Nowadays, aura is used as a compliment, essentially calling someone cool or suave.",
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in."
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 7
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 18
   },
   {
-   "t": "sus",
-   "n": 1,
+   "t": "grinding",
+   "n": 5,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
+   "s": 9,
+   "first": "2026-12-01",
    "def": [
-    "This article originally appeared on USA TODAY: 'Sus' meaning: Definition and usage of the online slang term.",
-    "Depending on the context, the word sus can mean either of those two words interchangeably or just mean both of them at the same time."
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "The action of grinding together or crushing into small particles ; the sound of this action",
+    "The action of grinding a workpiece to change its size, shape, and surface finish"
    ],
    "ex": [
-    "Here is what \"sus\" stands for and how to use it in conversation.",
-    "Used in texting and everyday speech, sus can be either a noun or an adjective.",
-    "But \"sus\" as we know it wasn't imported by English tourists."
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
+    "Ominous creakings and grindings came from the innards of the machine.",
+    "Grinding sometimes involves tight tolerances on the order of a few microns."
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 13
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [
-    "According to Urban Dictionary , the slang \"mid\" is used to describe something or someone as below average or low quality.",
-    "The slang more so describes something that is just OK or mid-tier and is not used for things that are truly bad or awful.",
-    "ISO 639-3 language code for Mandaic"
-   ],
-   "ex": [
-    "We need to retake mid .",
-    "According to Malik, \"mid\" was used by people in cannabis culture.",
-    "According to Wright, \"mid\" is older than modern English.",
-    "See more \"Mid\" is a slang word for anything that's ... blah."
-   ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 11
-  },
-  {
-   "t": "rizz",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [
-    "To “rizz” someone means to charm or seduce them.",
-    "In contrast, unspoken rizz refers to the ability to exude charm without saying a word.",
-    "A person 's ability to attract a love interest , usually female ; attractiveness , charm"
-   ],
-   "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "You got her number ? W rizz !",
-    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
-   ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 23
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 1
-  },
-  {
-   "t": "demure",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [
-    "The dictionary defines \"demure\" as reserved, modest, serious, and shy, while \"mindful\" means to be conscious or aware of something."
-   ],
-   "ex": [
-    "Mary is wearing demure clothes.",
-    "Skura's style of dress was described as demure.",
-    "Wright, what is occurring with \"demure\" and her cousins is not particularly special."
-   ],
-   "at": "2026-12-04T22:12:00.731058Z",
+   "at": "2026-12-05T22:05:16.863750Z",
    "cue": 5
   },
   {
-   "t": "wyd",
-   "n": 1,
+   "t": "human",
+   "n": 5,
    "src": [
-    "bing_news"
+    "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
+   "s": 7,
+   "first": "2026-12-05",
    "def": [
-    "Here is what \\\"wyd\\\" means.\",\"headline\":\"What does 'wyd' mean?",
-    "Here is what \"wyd\" means and how to use it correctly in your conversations."
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
    ],
    "ex": [
-    "Second, \"wyd\" can be used when someone is responding rhetorically to another's opinions or actions.",
-    "\"I was thinking about going to the movies, wyd?\"",
-    "\"Wyd\" is an abbreviation for \" what (are) you doing ,\" according to Dictionary.com."
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !"
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 4
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 5
   },
   {
-   "t": "bruh",
-   "n": 1,
+   "t": "it",
+   "n": 2,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
+   "s": 6,
+   "first": "2026-12-05",
    "def": [
-    "The Meaning of 'Bruh': How Gen Z Uses This Popular Slang Term Key takeaways Powered by Yahoo Scout.",
-    "If you've ever heard your child use it and thought to yourself, \"What does 'bruh' mean?\" you're not alone."
+    "ISO 639-1 language code for Italian",
+    "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity, or non-human living thing"
    ],
    "ex": [
-    "It was such a bruh moment.",
-    "Cohen says young watchers of TikTok are taking \"bruh\" and running with it.",
-    "Bruh can also be used as a general form of address to a general listening audience.",
-    "\"Directly tell your child, 'My name is mom, not bruh,'\" she says."
+    "Take this book and put it on the shelf.",
+    "Take each day as it comes."
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 72
+  },
+  {
+   "t": "cringe",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-05",
+   "def": [
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
    "cue": 10
   },
   {
+   "t": "breadcrumber",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-11-30",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 5
+  },
+  {
+   "t": "code rot",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-11-18",
+   "def": [
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
+    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
+   ],
+   "ex": [
+    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
+    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
+    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
+    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 5
+  },
+  {
+   "t": "clock it",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success"
+   ],
+   "ex": [
+    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
+    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 8
+  },
+  {
+   "t": "gooner",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "An individual who practices gooning ( a form of masturbation that involves edging for a long period of time )",
+    "An individual addicted to sexual or sexualized content"
+   ],
+   "ex": [],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 2
+  },
+  {
+   "t": "future faker",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 3
+  },
+  {
+   "t": "slopaganda",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically.",
+    "Low-quality propaganda , often generated by artificial intelligence models"
+   ],
+   "ex": [
+    "Slopaganda is the new wave in the state-sponsored Internet propaganda war."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 5
+  },
+  {
+   "t": "huss",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-20",
+   "def": [
+    "But what exactly does \"huss\" mean, and where did it come from?",
+    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
+    "A dogfish"
+   ],
+   "ex": [
+    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
+    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
+    "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
+    "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\""
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 17
+  },
+  {
+   "t": "dollar princess",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "A wealthy American woman of the late 19th and early 20th centuries who married into a titled European family , exchanging wealth for prestige"
+   ],
+   "ex": [],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 2
+  },
+  {
+   "t": "to",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "ISO 639-1 language code for Tongan",
+    "A particle used for marking the following verb as an infinitive"
+   ],
+   "ex": [
+    "He asked me what to do.",
+    "I have places to go and people to see."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 97
+  },
+  {
    "t": "skibidi",
-   "n": 1,
+   "n": 2,
    "src": [
     "bing_news"
    ],
-   "s": 3,
+   "s": 4,
    "first": "2026-11-19",
    "def": [
     "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
@@ -238,21 +325,202 @@
     "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
     "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 11
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 12
   },
   {
-   "t": "he said he",
+   "t": "down bad",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-05",
+   "def": [
+    "In a difficult situation, despondent",
+    "Romantically or sexually attracted to someone at the expense of one's dignity"
+   ],
+   "ex": [
+    "Lord forgive me, I'm down bad for a white boy again."
+   ],
+   "at": "2026-12-05T22:05:16.863750Z",
+   "cue": 1
+  },
+  {
+   "t": "zebi",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "chicken",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "because they can",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ratioed",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "for the plot",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "groovy",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "far-out",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "anupamaa",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "future-faker",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "firewave",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "jawn",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "tante-tante code",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "aura",
    "n": 1,
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 1
+   "s": 3
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ijbol",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "demure",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "crashing out",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "wyd",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "bruh",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "or",
@@ -273,32 +541,6 @@
    ],
    "at": "2026-12-04T22:12:00.731058Z",
    "cue": 36
-  },
-  {
-   "t": "future faker",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 2
-  },
-  {
-   "t": "breadcrumber",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 3
   },
   {
    "t": "breadcrumbing",
@@ -333,135 +575,6 @@
    "cue": 2
   },
   {
-   "t": "benching",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "situationship",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "delulu",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "millennial",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "grinding",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-01",
-   "def": [
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "“Grinding” refers to putting in repetitive, long hours on a task."
-   ],
-   "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 4
-  },
-  {
-   "t": "huss",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-20",
-   "def": [
-    "But what exactly does \"huss\" mean, and where did it come from?",
-    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
-    "A dogfish"
-   ],
-   "ex": [
-    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
-    "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\"",
-    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
-    "This meme might have been the final push that the term \"huss\" needed to go mainstream."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 19
-  },
-  {
-   "t": "code rot",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc",
-    "Synonym of bit rot : the development of bugs and incompatibilities of software due to changes in its environment , etc."
-   ],
-   "ex": [
-    "Users also found \"code rot\" in other games, like Fortnite and Genshin Impact .",
-    "\"Yup yup yup i f*cking knew it this assignment is definitely code rotted.\" Can't log into your Google account?",
-    "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
-    "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 4
-  },
-  {
-   "t": "zebi",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-27",
-   "def": [],
-   "ex": [
-    "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
-    "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 2
-  },
-  {
    "t": "gobsmacked",
    "n": 1,
    "src": [
@@ -482,64 +595,6 @@
    "cue": 8
   },
   {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-24",
-   "def": [
-    "Take \"looksmaxxing,\" a term used to describe the often extreme measures young men pursue to optimize their appearance.",
-    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
-   ],
-   "ex": [
-    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says.",
-    "What Cyrus calls \"looksmaxxing\" is a sprawling online movement devoted to maximising physical attractiveness.",
-    "One of looksmaxxing's best-known creators, Clavicular, has turned that extremity into spectacle.",
-    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 7
-  },
-  {
-   "t": "chicken",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-03",
-   "def": [
-    "What it means, how it started\",\"headline\":\"What is 'chicken banana'?",
-    "He didn't fully explain what \"chicken stars\" means, but said it's \"some kind of AI thing going on.\""
-   ],
-   "ex": [
-    "Lindsay revealed this week that he has heard kids singing \"chicken stars\" in a TikTok .",
-    "\"I thought my son was talking about chicken stars the Campbells soup. 😂\" another parent quipped.",
-    "Lindsay revealed this week that he has heard kids singing “chicken stars” in a TikTok ."
-   ],
-   "at": "2026-12-03T22:58:34.786029Z",
-   "cue": 14
-  },
-  {
-   "t": "firewave",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-22",
-   "def": [
-    "The occurrence of multiple urban wildfires as a result of prolonged hot and dry weather"
-   ],
-   "ex": [
-    "Other shortlisted words included “firewave”, “ghost jobs” and “carspreading”."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 3
-  },
-  {
    "t": "friendslop",
    "n": 2,
    "src": [
@@ -558,22 +613,6 @@
    ],
    "at": "2026-12-02T23:07:39.801938Z",
    "cue": 3
-  },
-  {
-   "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-22",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 1
   },
   {
    "t": "mobland",
