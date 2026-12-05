@@ -1223,6 +1223,54 @@ body.focus #sessionBox .stage > div:has(> .word){background:var(--pop);border:2.
 .how-room .hr-t b{font-size:1.25rem;font-weight:900;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .how-room .hr-s{display:flex;gap:6px;flex-wrap:wrap}
 .how-room .hr-s span,.how-room .hr-s button{display:inline-flex;align-items:center;gap:3px;height:26px;padding:0 9px;border-radius:13px;background:var(--pop);border:0;color:var(--ink);font:inherit;font-size:.74rem;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,.1);cursor:pointer}
+
+/* ════ 단어장 = 냥이 방 책장 (12-05): 먹선 2.6·파스텔 단색·나무 선반 — 세계관 문서 그림 규칙 ════ */
+.wb,.wb-recv{--rl:#2E1F27;--rwd:#C98F62;--rpaper:#FFFDF9;--rink:#2E1F27;--rtag:rgba(255,255,255,.94)}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) :is(.wb,.wb-recv){--rl:#120C18;--rwd:#6B4A3E;--rpaper:#E9DFEA;--rink:#F5EEF6;--rtag:rgba(36,30,47,.94)} }
+:root[data-theme="dark"] :is(.wb,.wb-recv){--rl:#120C18;--rwd:#6B4A3E;--rpaper:#E9DFEA;--rink:#F5EEF6;--rtag:rgba(36,30,47,.94)}
+.wb{display:flex;flex-direction:column;gap:10px}
+.wb-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.wb-head h2{margin:0;font-size:1.15rem}.wb-sub{margin:2px 0 0;font-size:.8rem;font-weight:700;color:var(--accent)}.wb-head .btn{flex:none;white-space:nowrap}
+.wb-books{display:flex;flex-wrap:wrap;align-items:flex-end;gap:20px 6px;padding:0 8px;background:linear-gradient(to bottom,transparent 106px,var(--rwd) 106px,var(--rwd) 115px,transparent 115px) 0 0/100% 126px repeat-y;border-radius:4px;min-height:120px;margin-top:4px}
+.wb-slot{height:106px;display:flex;align-items:flex-end}
+.wb-book{position:relative;flex:none;width:var(--w);height:var(--h);padding:8px 0 22px;border:2.6px solid var(--rl);border-radius:7px;background:linear-gradient(to top,var(--c) var(--p),var(--rpaper) var(--p));color:#2E1F27;cursor:pointer;display:flex;flex-direction:column;align-items:center;overflow:hidden;transition:transform .18s cubic-bezier(.3,1.6,.5,1);-webkit-tap-highlight-color:transparent}
+.wb-book::after{content:"";position:absolute;left:3px;right:3px;top:7px;height:2px;border-radius:2px;background:var(--rl);opacity:.35}
+.wb-book .wb-bt{writing-mode:vertical-rl;font:800 .78rem/1.1 var(--body);max-height:calc(var(--h) - 38px);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin-top:6px}
+.wb-book .wb-bn{position:absolute;bottom:4px;left:0;right:0;text-align:center;font:900 .7rem var(--body)}
+.wb-book.on{transform:translateY(-10px) rotate(-3deg);box-shadow:0 6px 0 -2px var(--accent)}
+.wb-book.rest{opacity:.5}.wb-book.rest::before{content:"💤";position:absolute;top:12px;font-size:.7rem}
+.wb-book:active{transform:scale(.94)}
+.wb-add{border-style:dashed;background:transparent;color:var(--muted);justify-content:center;padding:0}.wb-add::after{display:none}.wb-add span{font-size:1.3rem;font-weight:900}
+.wb-cur{display:flex;align-items:center;gap:8px;min-height:36px;flex-wrap:wrap}
+.wb-tip{font-size:.76rem;color:var(--muted);line-height:1.45}
+.wb-pill{border:0;background:var(--accent-soft,rgba(217,74,126,.12));color:var(--accent);font:800 .78rem var(--body);border-radius:99px;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.wb-curtx{flex:1;min-width:0;display:flex;flex-direction:column}.wb-curtx b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wb-curtx small{color:var(--muted);font-size:.72rem}
+.wb-listcard{display:flex;flex-direction:column;gap:8px}
+.wb-tools{display:flex;gap:8px}.wb-tools input{flex:1;min-width:0}.wb-tools select{flex:none;width:auto;max-width:46%;font-size:.85rem;padding-left:12px;padding-right:28px}
+.wb-chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.wb-chips::-webkit-scrollbar{display:none}.wb-chips .chiptog{flex:none;white-space:nowrap}
+.wb-chips .chiptog[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#fff)}
+.wb-meta{display:flex;justify-content:space-between;align-items:center;gap:8px}.wb-meta .tiny{min-width:0}.wb-meta .linkbtn{flex:none;white-space:nowrap;font-size:.8rem;font-weight:800;text-decoration:none}
+.wb-item{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.wb-item .wb-wm{min-width:0;flex:1}.wb-nom{font-style:normal;color:var(--bad,#c0392b);font-weight:700}
+.wb-ck{flex:none;width:24px;height:24px;border-radius:8px;border:2.4px solid var(--line);display:grid;place-items:center;font-weight:900;color:var(--on-accent,#fff)}
+.wb-item.picked{background:var(--accent-soft,rgba(217,74,126,.1))}.wb-item.picked .wb-ck{background:var(--accent);border-color:var(--accent)}
+.wb-empty{padding:16px 4px;line-height:1.55}
+.wb-selbar{position:fixed;z-index:31;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-width:600px;margin:0 auto;background:var(--pop,var(--surface));color:var(--ink);border:2.6px solid var(--inkline,var(--line));border-radius:20px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;flex-direction:column;gap:8px}
+.wb-selhd{display:flex;align-items:center;gap:10px}.wb-selhd b{flex:1}.wb-selhd .linkbtn{font-size:.8rem;text-decoration:none;font-weight:800}
+.wb-x{border:0;background:none;color:var(--muted);font-size:1rem;width:32px;height:32px;cursor:pointer}
+.wb-selac{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.wb-selac .btn{white-space:nowrap;padding-left:4px;padding-right:4px}
+body.wb-sel nav.subnav,body.wb-sel #fbBtn,body.wb-sel .fb-fab{display:none!important}
+body.wb-sel #view-list{padding-bottom:120px}
+.wb-undo{position:fixed;z-index:60;left:12px;right:12px;bottom:calc(86px + env(safe-area-inset-bottom));max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 16px;border-radius:16px;background:#2E1F27;color:#fff;font-size:.86rem;box-shadow:0 8px 24px rgba(0,0,0,.25);transform:translateY(20px);opacity:0;pointer-events:none;transition:.2s}
+.wb-undo.show{transform:none;opacity:1;pointer-events:auto}.wb-undo span{flex:1;min-width:0}.wb-undo .btn{flex:none;background:#FFD978!important;color:#2E1F27!important;border:0!important;font-weight:900}
+body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
+.wb-dot{width:14px;height:20px;border-radius:3px;border:2px solid #2E1F27;flex:none}
+.wb-esheet{max-height:88vh}.wb-edit{display:flex;flex-direction:column;gap:10px}.wb-edit .modehead{padding-right:46px}.wb-edfoot{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));background:var(--pop,var(--bg));padding:8px 0 4px;margin-bottom:-4px}
+.wb-recv{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}.wb-recv h2{margin:4px 0 0}.wb-recv-n{margin:0;font-weight:700}.wb-recv .btn{width:100%}.wb-recv .chips{justify-content:center}
+.wb-recv-book{width:74px;height:104px;border:2.6px solid var(--rl);border-radius:8px;background:var(--c);display:flex;align-items:center;justify-content:center;transform:rotate(-6deg);animation:wbDrop .6s cubic-bezier(.3,1.6,.5,1)}
+.wb-recv-book span{writing-mode:vertical-rl;font:900 .85rem var(--body);color:#2E1F27;max-height:88px;overflow:hidden}
+@keyframes wbDrop{from{transform:translateY(-40px) rotate(-20deg);opacity:0}}
+.wb-brag-img{width:100%;max-width:360px;align-self:center;border-radius:16px;border:2.6px solid var(--inkline,var(--line))}
+@media (prefers-reduced-motion: reduce){.wb-book,.wb-undo{transition:none}.wb-recv-book{animation:none}}
 </style>
 </head>
 <body>
@@ -1344,24 +1392,14 @@ body.focus #sessionBox .stage > div:has(> .word){background:var(--pop);border:2.
   </section>
 
   <section id="view-list" class="view hidden">
-    <div class="card">
-      <h2 data-i18n="decksTitle"></h2>
-      <p class="muted small" data-i18n="decksHelp"></p>
-      <div id="deckMgr" class="list"></div>
-      <div class="row"><input type="text" id="newDeckName" data-i18n-ph="deckNamePh" style="flex:1"><button class="btn sm" id="btnNewDeck" type="button" data-i18n="create"></button></div>
-    </div>
-    <div class="card">
-      <div class="row" id="deckFilter"></div>
-      <input type="text" id="search" data-i18n-ph="phSearch" data-i18n-aria="phSearch">
-      <div class="row" id="filters">
-        <button class="btn sm" data-f="all" type="button" data-i18n="fAll"></button>
-        <button class="btn sm" data-f="learning" type="button" data-i18n="statLearning"></button>
-        <button class="btn sm" data-f="leech" type="button" data-i18n="fLeech"></button>
-        <button class="btn sm" data-f="mastered" type="button" data-i18n="statMastered"></button>
-      </div>
+    <div class="card wb" id="wbShelf"></div>
+    <div class="card wb-listcard">
+      <div class="wb-tools"><input type="text" id="search" data-i18n-ph="phSearch" data-i18n-aria="phSearch"><select id="wbSort" aria-label="sort"></select></div>
+      <div class="wb-chips" id="filters"></div>
+      <div class="wb-meta"><span class="tiny muted" id="wbCount"></span><button type="button" class="linkbtn" id="wbPickBtn"></button></div>
       <div class="list" id="wordList"></div>
     </div>
-    <div class="card hidden" id="editBox"></div>
+    <div class="wb-selbar hidden" id="wbSelBar" role="toolbar"></div>
   </section>
 
   <section id="view-how" class="view hidden">
@@ -3742,27 +3780,171 @@ $("#newDeckInlineOk").onclick = () => {
   fillDeckSelects(); $("#addDeck").value = d.id; toast(t().deckCreated(n));
 };
 /* 単語帳の管理 */
-function renderDecks(){
-  const x = t();
-  $("#deckMgr").innerHTML = decks().map(d => `<div class="deckrow"><input type="checkbox" data-on="${d.id}" ${d.on !== false ? "checked" : ""} aria-label="${esc(deckName(d))}" style="width:20px;height:20px;accent-color:var(--accent)">
-    <input type="text" value="${esc(deckName(d))}" data-ren="${d.id}" aria-label="${esc(x.deckOf)}"><span class="tiny muted">${x.deckWords(cardsHere().filter(c => deckOf(c) === d.id).length)}</span>
-    ${d.id === "default" ? "" : `<button class="btn sm bad" type="button" data-del="${d.id}">${x.deckDelete}</button>`}</div>`).join("");
-  $("#deckMgr").querySelectorAll("[data-on]").forEach(el => el.onchange = () => { decks().find(d => d.id === el.dataset.on).on = el.checked; save(); updateStats(); });
-  $("#deckMgr").querySelectorAll("[data-ren]").forEach(el => el.onchange = () => { const d = decks().find(d => d.id === el.dataset.ren); d.name = el.value.trim(); save(); fillDeckSelects(); renderDeckFilter(); });
-  $("#deckMgr").querySelectorAll("[data-del]").forEach(el => { let armed = false; el.onclick = () => {
-    if(!armed){ armed = true; el.textContent = x.deckDeleteConfirm; setTimeout(() => { armed = false; if(el.isConnected) el.textContent = x.deckDelete; }, 3000); return; }
-    const id = el.dataset.del; Object.values(S.cards).forEach(c => { if(c.deck === id) c.deck = "default"; });
-    S.meta.decks = decks().filter(d => d.id !== id); save(); toast(x.deckDeleted); renderDecks(); fillDeckSelects(); renderDeckFilter(); renderList(); updateStats();
-  }; });
-}
-$("#btnNewDeck").onclick = () => { const n = $("#newDeckName").value.trim(); if(!n){ $("#newDeckName").focus(); return; } addDeck(n); $("#newDeckName").value = ""; toast(t().deckCreated(n)); renderDecks(); fillDeckSelects(); renderDeckFilter(); };
+/* ════════ 단어장 = 냥이 방 책장 (12-05, 세계관 문서 ux-refs/redesign_1205/냥이방_세계관.md) ════════
+   단어장 하나 = 책 한 권. 책 두께 = 단어 수, 책 색이 아래에서 차오르는 만큼 = 외운(한 번이라도 배운) 단어 비율.
+   책을 누르면 그 단어장만 보기, 고른 책을 한 번 더 누르거나 「관리」 → 이름·오늘 공부 넣기·친구에게 보내기·지우기(되돌리기 있음).
+   단어 목록: 정렬·필터(새 단어·외우는 중·약점·뜻 없음·졸업), 길게 눌러 여러 개 고르기 → 옮기기·새 단어로·지우기(모두 되돌리기). 수정은 아래에서 올라오는 시트. */
+const WBT = {
+  ko: { shelfT: "내 책장", shelfSub: (b, m) => `단어장 ${b}권 · 외운 단어 ${m}개`, brag: "자랑", all: "전체 보기", tapBook: "책을 누르면 그 단어장만 보여요. 한 번 더 누르면 이름 바꾸기, 보내기, 지우기를 할 수 있어요.",
+    manage: "관리", study: "오늘 공부에 나와요", rest: "쉬는 중", nWords: n => `${n}개`, learnedN: n => `외운 단어 ${n}개`, newBook: "새 단어장", newBookT: "새 단어장 만들기", rename: "이름", studyIn: "오늘 공부에 넣기",
+    share: "친구에게 단어장 보내기", delDeck: "단어장 지우기", delDeckC: "한 번 더 누르면 지워요. 단어는 ‘기본’으로 옮겨져요", deckGone: n => `‘${n}’ 단어장을 지웠어요. 단어는 ‘기본’으로 옮겼어요.`, recovered: "되찾은 단어장",
+    sorts: [["new", "최근 추가순"], ["abc", "글자순"], ["due", "복습 가까운 순"], ["miss", "많이 틀린 순"], ["lv", "덜 외운 순"]],
+    fAll: "전체", fNew: "새 단어", fLearn: "외우는 중", fLeech: "약점", fNoMean: "뜻 없음", fDone: "졸업",
+    count: (v, n) => v === n ? `단어 ${n}개` : `단어 ${n}개 중 ${v}개`, pick: "여러 개 고르기", pickDone: "고르기 끝내기", picked: n => `${n}개 골랐어요`, pickAll: "보이는 것 다 고르기", pickNone: "모두 풀기",
+    move: "옮기기", reset: "새 단어로", del: "지우기", moveT: n => `${n}개를 어느 단어장으로 옮길까요?`, moved: (n, d) => `${n}개를 ‘${d}’ 단어장으로 옮겼어요.`, resetDone: n => `${n}개를 새 단어로 돌렸어요. 처음부터 다시 나와요.`,
+    deleted: n => `${n}개를 지웠어요.`, undo: "되돌리기", undone: "되돌렸어요.", longHint: "단어를 길게 누르면 여러 개를 한 번에 고를 수 있어요.",
+    emptyBook: "이 단어장은 아직 비어 있어요. 다른 단어를 길게 눌러 골라서 옮기거나, 단어 추가에서 이 단어장을 고르면 돼요.",
+    shareTxt: (k, name, n) => `${k ? k + "님이" : "친구가"} 단어장 ‘${name}’ ${n}개를 보냈어요. 묘카에서 바로 받아서 같이 외워요!`, shareCut: n => `단어가 많아서 앞의 ${n}개만 담았어요.`,
+    recvT: f => f ? `${f}님이 단어장을 보냈어요` : "친구가 단어장을 보냈어요", recvBody: (name, n) => `‘${name}’ · 단어 ${n}개`, recvGo: "내 책장에 꽂기", recvNo: "다음에 할게요",
+    recvDone: n => `${n}개를 책장에 꽂았어요. 오늘 공부부터 나와요.`, recvDup: "이미 다 있는 단어예요.",
+    cardTitle: n => n ? `${n}의 책장` : "내 책장", imgTxt: (b, m) => `묘카에서 단어를 외웠더니 책장에 책이 ${b}권 꽂혔어요. 외운 단어는 ${m}개예요!`, imgShare: "공유하기", imgSave: "이미지 저장" },
+  ja: { shelfT: "わたしの本棚", shelfSub: (b, m) => `単語帳 ${b}冊 · 覚えた単語 ${m}語`, brag: "自慢", all: "すべて表示", tapBook: "本をタップすると、その単語帳だけ表示します。もう一度タップすると、名前の変更・送信・削除ができます。",
+    manage: "管理", study: "今日の学習に出ます", rest: "お休み中", nWords: n => `${n}語`, learnedN: n => `覚えた単語 ${n}語`, newBook: "新しい単語帳", newBookT: "新しい単語帳を作る", rename: "名前", studyIn: "今日の学習に入れる",
+    share: "友だちに単語帳を送る", delDeck: "単語帳を削除", delDeckC: "もう一度押すと削除します。単語は「基本」に移ります", deckGone: n => `「${n}」を削除しました。単語は「基本」に移しました。`, recovered: "取り戻した単語帳",
+    sorts: [["new", "追加が新しい順"], ["abc", "文字順"], ["due", "復習が近い順"], ["miss", "よく間違える順"], ["lv", "覚えていない順"]],
+    fAll: "すべて", fNew: "新しい単語", fLearn: "覚えている途中", fLeech: "苦手", fNoMean: "意味なし", fDone: "卒業",
+    count: (v, n) => v === n ? `単語 ${n}語` : `${n}語のうち ${v}語`, pick: "まとめて選ぶ", pickDone: "選ぶのをやめる", picked: n => `${n}語を選びました`, pickAll: "表示中を全部選ぶ", pickNone: "選択を外す",
+    move: "移動", reset: "新しい単語に戻す", del: "削除", moveT: n => `${n}語をどの単語帳に移しますか？`, moved: (n, d) => `${n}語を「${d}」に移しました。`, resetDone: n => `${n}語を新しい単語に戻しました。最初から出題します。`,
+    deleted: n => `${n}語を削除しました。`, undo: "元に戻す", undone: "元に戻しました。", longHint: "単語を長押しすると、まとめて選べます。",
+    emptyBook: "この単語帳はまだ空です。ほかの単語を長押しで選んで移すか、単語追加でこの単語帳を選んでください。",
+    shareTxt: (k, name, n) => `${k ? k + "さん" : "友だち"}から単語帳「${name}」${n}語が届きました。MEOWCA!ですぐ受け取って、一緒に覚えよう！`, shareCut: n => `単語が多いので、最初の${n}語だけ入れました。`,
+    recvT: f => f ? `${f}さんから単語帳が届きました` : "友だちから単語帳が届きました", recvBody: (name, n) => `「${name}」 · ${n}語`, recvGo: "本棚に入れる", recvNo: "あとで",
+    recvDone: n => `${n}語を本棚に入れました。今日の学習から出てきます。`, recvDup: "すべて登録済みの単語です。",
+    cardTitle: n => n ? `${n}の本棚` : "わたしの本棚", imgTxt: (b, m) => `MEOWCA!で単語を覚えたら、本棚に本が${b}冊並びました。覚えた単語は${m}語！`, imgShare: "シェア", imgSave: "画像を保存" },
+  en: { shelfT: "My bookshelf", shelfSub: (b, m) => `${b} lists · ${m} words learned`, brag: "Show off", all: "Show all", tapBook: "Tap a book to see only that list. Tap it again to rename, send, or delete it.",
+    manage: "Manage", study: "In today's study", rest: "Resting", nWords: n => `${n} words`, learnedN: n => `${n} learned`, newBook: "New list", newBookT: "Create a new list", rename: "Name", studyIn: "Include in today's study",
+    share: "Send this list to a friend", delDeck: "Delete list", delDeckC: "Tap again to delete. Words move to “Default”", deckGone: n => `Deleted “${n}”. Its words moved to “Default”.`, recovered: "Recovered list",
+    sorts: [["new", "Recently added"], ["abc", "A to Z"], ["due", "Review soonest"], ["miss", "Most missed"], ["lv", "Least learned"]],
+    fAll: "All", fNew: "New", fLearn: "Learning", fLeech: "Weak", fNoMean: "No meaning", fDone: "Graduated",
+    count: (v, n) => v === n ? `${n} words` : `${v} of ${n} words`, pick: "Select several", pickDone: "Done selecting", picked: n => `${n} selected`, pickAll: "Select all shown", pickNone: "Clear selection",
+    move: "Move", reset: "Mark as new", del: "Delete", moveT: n => `Move ${n} words to which list?`, moved: (n, d) => `Moved ${n} words to “${d}”.`, resetDone: n => `${n} words are new again. They'll start from the beginning.`,
+    deleted: n => `Deleted ${n} words.`, undo: "Undo", undone: "Undone.", longHint: "Press and hold a word to select several at once.",
+    emptyBook: "This list is still empty. Hold other words to select and move them here, or pick this list when adding words.",
+    shareTxt: (k, name, n) => `${k || "A friend"} sent you the word list “${name}” (${n} words). Get it on MEOWCA! and learn together!`, shareCut: n => `That's a lot of words, so only the first ${n} are included.`,
+    recvT: f => f ? `${f} sent you a word list` : "A friend sent you a word list", recvBody: (name, n) => `“${name}” · ${n} words`, recvGo: "Put it on my shelf", recvNo: "Maybe later",
+    recvDone: n => `Added ${n} words to your shelf. They start in today's study.`, recvDup: "You already have all of these words.",
+    cardTitle: n => n ? `${n}'s bookshelf` : "My bookshelf", imgTxt: (b, m) => `Learning words on MEOWCA! filled my shelf with ${b} books. ${m} words learned!`, imgShare: "Share", imgSave: "Save image" }
+};
+const wt = () => WBT[EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"];
+const WB_BK = ["#F7A8C4", "#8FD3B6", "#FFD978", "#A9C0FF", "#F8B886", "#CDA8F5", "#FF9FB8"];
+const hashN = s => { let h = 7; for(const ch of String(s)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; };
+const deckById = id => decks().find(d => d.id === id);
+function deckStat(d){ const cs = cardsHere().filter(c => deckOf(c) === d.id); return { n: cs.length, learned: cs.filter(c => !c.isNew).length }; }
+function shelfDecks(){ const L = S.meta.settings.lang, used = new Set(Object.values(S.cards).map(deckOf)), here = new Set(cardsHere().map(deckOf));
+  return decks().filter(d => d.id === "default" || here.has(d.id) || (d.preset ? d.preset.startsWith(L + "-") : !used.has(d.id))); }
+// 백업·동기화로 들어온 카드가 없는 단어장 id를 가리키면 그 단어장을 되살림(예전 백업 파일엔 단어장 이름이 없었음)
+function fixOrphanDecks(){ const ids = new Set(decks().map(d => d.id)); let n = 0;
+  Object.values(S.cards).forEach(c => { if(c.deck && !ids.has(c.deck)){ decks().push({ id: c.deck, name: wt().recovered, on: true }); ids.add(c.deck); n++; } }); if(n) save(); return n; }
+function deckDelMark(id, at){ const m = S.meta.deckDel || (S.meta.deckDel = {}); if(at) m[id] = at; else delete m[id]; }
 let DECK_FILTER = "all";
-function renderDeckFilter(){
-  const box = $("#deckFilter"); const ds = decks();
-  if(ds.length < 2){ box.innerHTML = ""; DECK_FILTER = "all"; return; }
-  box.innerHTML = `<button type="button" class="chiptog" data-df="all" aria-pressed="${DECK_FILTER === "all"}">${esc(t().fAll)}</button>` + ds.map(d => `<button type="button" class="chiptog" data-df="${d.id}" aria-pressed="${DECK_FILTER === d.id}">${esc(deckName(d))}</button>`).join("");
-  box.querySelectorAll("[data-df]").forEach(b => b.onclick = () => { DECK_FILTER = b.dataset.df; renderDeckFilter(); renderList(); });
+function renderDecks(){
+  const box = $("#wbShelf"); if(!box) return; const x = wt(); fixOrphanDecks();
+  const ds = shelfDecks(); if(DECK_FILTER !== "all" && !ds.some(d => d.id === DECK_FILTER)) DECK_FILTER = "all";
+  const learned = cardsHere().filter(c => !c.isNew).length, stats = new Map(ds.map(d => [d.id, deckStat(d)])), maxN = Math.max(1, ...[...stats.values()].map(s => s.n));
+  const books = ds.map(d => { const st = stats.get(d.id), hs = hashN(d.id), w = Math.round(32 + 28 * Math.sqrt(st.n / maxN)), h = 84 + (hs % 4) * 7, p = st.n ? Math.round(st.learned / st.n * 100) : 0, on = DECK_FILTER === d.id;
+    return `<div class="wb-slot"><button type="button" class="wb-book${on ? " on" : ""}${d.on === false ? " rest" : ""}" data-book="${esc(d.id)}" style="--w:${w}px;--h:${h}px;--p:${p}%;--c:${WB_BK[hs % WB_BK.length]}" aria-pressed="${on}" aria-label="${esc(deckName(d))} · ${esc(x.nWords(st.n))} · ${esc(x.learnedN(st.learned))}"><span class="wb-bt">${esc(deckName(d))}</span><span class="wb-bn">${st.n}</span></button></div>`; }).join("");
+  const sel = DECK_FILTER === "all" ? null : deckById(DECK_FILTER), st = sel && stats.get(sel.id);
+  box.innerHTML = `<div class="wb-head"><div><h2>📚 ${esc(x.shelfT)}</h2><p class="wb-sub">${esc(x.shelfSub(ds.length, learned))}</p></div><button type="button" class="btn sm" id="wbBrag">📸 ${esc(x.brag)}</button></div>
+    <div class="wb-books">${books}<div class="wb-slot"><button type="button" class="wb-book wb-add" id="wbAddBook" style="--w:36px;--h:84px" aria-label="${esc(x.newBookT)}"><span aria-hidden="true">＋</span></button></div></div>
+    <div class="wb-cur">${sel ? `<button type="button" class="wb-pill" id="wbAllBtn">← ${esc(x.all)}</button><span class="wb-curtx"><b>${esc(deckName(sel))}</b><small>${esc(x.nWords(st.n))}${sel.total > st.n ? ` / ${Number(sel.total).toLocaleString()}` : ""} · ${esc(sel.on === false ? x.rest : x.study)}</small></span><button type="button" class="btn sm" id="wbDeckOpts">⋯ ${esc(x.manage)}</button>` : `<span class="wb-tip">${esc(x.tapBook)}</span>`}</div>`;
+  box.querySelectorAll("[data-book]").forEach(b => b.onclick = () => { const id = b.dataset.book; if(DECK_FILTER === id){ deckSheet(id); return; } DECK_FILTER = id; LIST_SHOW = 200; renderDecks(); renderList(); });
+  $("#wbAddBook").onclick = newDeckSheet; $("#wbBrag").onclick = shelfBrag;
+  const ab = $("#wbAllBtn"); if(ab) ab.onclick = () => { DECK_FILTER = "all"; renderDecks(); renderList(); };
+  const ob = $("#wbDeckOpts"); if(ob) ob.onclick = () => deckSheet(sel.id);
 }
+function renderDeckFilter(){ renderDecks(); }
+function newDeckSheet(){ const x = wt(), T = t();
+  const bg = openSheet(`<h2>📕 ${esc(x.newBookT)}</h2><input type="text" id="newDeckName" placeholder="${esc(T.deckNamePh)}" maxlength="30"><button class="btn primary" type="button" id="btnNewDeck">${esc(T.create)}</button>`);
+  const inp = bg.querySelector("#newDeckName"); setTimeout(() => inp.focus(), 50);
+  const go = () => { const n = inp.value.trim(); if(!n){ inp.focus(); return; } const d = addDeck(n); closePop(); toast(T.deckCreated(n)); DECK_FILTER = d.id; fillDeckSelects(); renderDecks(); renderList(); };
+  bg.querySelector("#btnNewDeck").onclick = go; inp.onkeydown = e => { if(e.key === "Enter") go(); };
+}
+function deckSheet(id){ const d = deckById(id); if(!d) return; const x = wt(), T = t(), st = deckStat(d);
+  const bg = openSheet(`<h2>📖 ${esc(deckName(d))}</h2><p class="muted small">${esc(x.nWords(st.n))} · ${esc(x.learnedN(st.learned))}</p>
+    <label for="wbRen">${esc(x.rename)}<span class="row"><input type="text" id="wbRen" value="${esc(deckName(d))}" maxlength="30" style="flex:1"><button class="btn sm" id="wbRenOk" type="button">${esc(T.save)}</button></span></label>
+    <label class="switch" for="wbOn"><span>${esc(x.studyIn)}</span><input type="checkbox" id="wbOn" ${d.on !== false ? "checked" : ""}></label>
+    <p class="tiny muted">${esc(T.decksHelp)}</p>
+    <button class="btn primary" type="button" id="wbShare" ${st.n ? "" : "disabled"}>💌 ${esc(x.share)}</button>
+    ${d.id === "default" ? "" : `<button class="btn bad" type="button" id="wbDel">${esc(x.delDeck)}</button>`}`);
+  bg.querySelector("#wbRenOk").onclick = () => { const v = bg.querySelector("#wbRen").value.trim(); if(!v) return; d.name = v; d.u = Date.now(); save(); closePop(); toast(T.savedShort); fillDeckSelects(); renderDecks(); };
+  bg.querySelector("#wbOn").onchange = e => { d.on = e.target.checked; d.u = Date.now(); save(); updateStats(); renderDecks(); };
+  bg.querySelector("#wbShare").onclick = () => deckShare(d);
+  const del = bg.querySelector("#wbDel"); let armed = false;
+  if(del) del.onclick = () => { if(!armed){ armed = true; del.textContent = x.delDeckC; setTimeout(() => { armed = false; if(del.isConnected) del.textContent = x.delDeck; }, 3000); return; }
+    const idx = decks().indexOf(d), snap = Object.assign({}, d), moved = Object.values(S.cards).filter(c => c.deck === id).map(c => c.id), now = Date.now(), name = deckName(d);
+    moved.forEach(cid => { const c = S.cards[cid]; c.deck = "default"; c.u = now; }); S.meta.decks = decks().filter(o => o.id !== id); deckDelMark(id, now); if(S.meta.lastDeck === id) S.meta.lastDeck = "default";
+    save(); closePop(); DECK_FILTER = "all"; fillDeckSelects(); renderDecks(); renderList(); updateStats();
+    undoToast(x.deckGone(name), () => { const t2 = Date.now(); snap.u = t2; deckDelMark(id); const ds = decks(); ds.splice(Math.min(idx, ds.length), 0, snap); moved.forEach(cid => { const c = S.cards[cid]; if(c){ c.deck = id; c.u = t2; } }); save(); fillDeckSelects(); DECK_FILTER = id; });
+  };
+}
+/* 되돌리기 알림: 지우기·옮기기 뒤 7초 동안 아래에 뜸 */
+function undoToast(msg, fn){ let el = $("#wbUndo"); if(!el){ el = document.createElement("div"); el.id = "wbUndo"; el.className = "wb-undo"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+  el.innerHTML = `<span>${esc(msg)}</span><button type="button" class="btn sm">${esc(wt().undo)}</button>`; el.classList.add("show"); clearTimeout(undoToast._t);
+  el.querySelector("button").onclick = () => { el.classList.remove("show"); clearTimeout(undoToast._t); fn(); toast(wt().undone); renderAll(); if(!$("#view-list").classList.contains("hidden")){ renderDecks(); renderList(); } };
+  undoToast._t = setTimeout(() => el.classList.remove("show"), 7000); }
+/* 친구에게 단어장 보내기: 단어·뜻(·예문)을 링크 #dk= 에 담음(서버 없음). 링크가 너무 길면 예문을 빼고, 그래도 길면 앞에서부터 자름 */
+async function deckShare(d){ const x = wt(), cs = cardsHere().filter(c => deckOf(c) === d.id).sort((a, b) => (a.created || 0) - (b.created || 0)); if(!cs.length) return;
+  const base = `${location.origin}${location.pathname.replace(/[^/]*$/, "")}`, ui = S.meta.settings.ui, cut = (v, n) => String(v || "").slice(0, n);
+  const mk = (n, ex) => b64uEnc({ v: 1, n: cut(deckName(d), 30), l: S.meta.settings.lang, m: ui, f: cut(myNick(), 24), w: cs.slice(0, n).map(c => { const r = [cut(c.word, 60), cut(c.meaning, 80)]; if(ex && c.example){ r.push(cut(c.example, 140)); if(c.exampleKo) r.push(cut(c.exampleKo, 140)); } return r; }) });
+  let n = Math.min(cs.length, 150), ex = true, enc = mk(n, ex); if(enc.length > 6000){ ex = false; enc = mk(n, ex); } while(enc.length > 6000 && n > 10){ n = Math.floor(n * .8); enc = mk(n, ex); }
+  if(n < cs.length) toast(x.shareCut(n));
+  const how = await shareOut(x.shareTxt(myNick(), deckName(d), n), `${base}#dk=${enc}`); track("deck_share", { n, ex: ex ? 1 : 0, how });
+}
+function deckBoot(){ const m = location.hash.match(/(?:^#|&)dk=([\w-]+)/); if(!m || deckBoot._d) return; deckBoot._d = 1; let o;
+  try{ o = b64uDec(m[1]); }catch(_){ o = null; } try{ history.replaceState(history.state, "", location.pathname + location.search); }catch(_){}
+  if(!o || !Array.isArray(o.w) || !/^[a-z]{2}$/.test(o.l || "")) return; const cut = (v, n) => String(v || "").slice(0, n);
+  const list = o.w.slice(0, 150).filter(r => Array.isArray(r) && r[0]).map(r => ({ word: cut(r[0], 60).trim(), meaning: cut(r[1], 80).trim(), example: cut(r[2], 140).trim(), exampleKo: cut(r[3], 140).trim() })).filter(r => r.word);
+  if(!list.length) return; const p = { name: cut(o.n, 30).trim() || "♥", from: cut(o.f, 24), lang: o.l, ui: /^(ko|ja|en)$/.test(o.m || "") ? o.m : "", list };
+  track("deck_open", { n: list.length, fresh: needSetup() ? 1 : 0 }); setTimeout(() => deckRecv(p), needSetup() ? 700 : 400); }
+window.addEventListener("hashchange", () => { if(/(?:^#|&)dk=/.test(location.hash)){ deckBoot._d = 0; deckBoot(); } });
+function deckRecv(o){ const fresh = needSetup(), x = wt(), fl = FLAGS[o.lang] || "";
+  const bg = openSheet(`<div class="wb-recv"><div class="wb-recv-book" style="--c:${WB_BK[hashN(o.name) % WB_BK.length]}"><span>${esc(o.name)}</span></div><h2>${esc(x.recvT(o.from))}</h2><p class="wb-recv-n">${fl} ${esc(x.recvBody(o.name, o.list.length))}</p>
+    <div class="chips">${o.list.slice(0, 12).map(r => `<span class="chip">${esc(r.word)}</span>`).join("")}${o.list.length > 12 ? `<span class="chip">+${o.list.length - 12}</span>` : ""}</div>
+    <button class="btn primary" type="button" id="wbRecvGo">📚 ${esc(x.recvGo)}</button><button class="btn ghost" type="button" id="wbRecvNo">${esc(x.recvNo)}</button></div>`);
+  if(fresh) bg.style.zIndex = 95;
+  bg.querySelector("#wbRecvNo").onclick = () => { closePop(); track("deck_recv", { n: 0 }); };
+  bg.querySelector("#wbRecvGo").onclick = async () => { const st = S.meta.settings;
+    if(fresh){ if(o.lang === "ja") setUiLang("ko"); else if(o.lang === "ko") setUiLang("ja"); else if(o.ui && o.ui !== st.ui) setUiLang(o.ui); S.meta.setup = 1; S.meta.tutAsked = 1; $("#setupBox") && $("#setupBox").remove(); }
+    if(st.lang !== o.lang){ st.lang = o.lang; save(); try{ fillLangs(); fillVoices(); }catch(_){} }
+    const sameUi = !o.ui || o.ui === S.meta.settings.ui, d = addDeck(o.name), y = wt();
+    const rows = o.list.map(r => ({ word: r.word, meaning: sameUi ? r.meaning : "", example: r.example, exampleKo: sameUi ? r.exampleKo : "", deck: d.id, lang: o.lang }));
+    closePop(); const note = document.createElement("p"), btn = document.createElement("button");
+    const p = addMany(rows, note, btn, rows.some(r => !r.meaning || !r.example)); const added = (await Promise.race([p, sleep(80).then(() => null)])) || cardsHere().filter(c => c.deck === d.id);
+    const n = added.length; if(!n){ S.meta.decks = decks().filter(z => z.id !== d.id); save(); toast(y.recvDup); return; }
+    toast(y.recvDone(n)); track("deck_recv", { n, fresh: fresh ? 1 : 0 }); DECK_FILTER = d.id; renderAll(); showView("list");
+  };
+}
+/* 책장 자랑 이미지(1080×1350): 벽·나무 책장·책(두께=단어 수, 색 차오름=외운 비율)·냥이 */
+function wbImg(src){ return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
+async function shelfCanvas(){ const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d"), x = wt(), INK = "#2E1F27";
+  const ds = shelfDecks().map(d => [d, deckStat(d)]).filter(([, s]) => s.n), learned = cardsHere().filter(c => !c.isNew).length, F = "'Pretendard','Noto Sans KR','Noto Sans JP',system-ui,sans-serif";
+  g.fillStyle = "#FFE6EE"; g.fillRect(0, 0, W, H); g.fillStyle = "rgba(217,74,126,.07)"; for(let i = 0; i < W; i += 90) g.fillRect(i, 0, 45, H);
+  g.fillStyle = "#E9C7A5"; g.fillRect(0, H - 300, W, 300); g.strokeStyle = INK; g.lineWidth = 6; g.beginPath(); g.moveTo(0, H - 300); g.lineTo(W, H - 300); g.stroke();
+  g.textAlign = "center"; g.fillStyle = INK; g.font = `900 70px ${F}`; g.fillText(x.cardTitle(myNick()), W / 2, 150);
+  g.fillStyle = "#D94A7E"; g.font = `800 46px ${F}`; g.fillText(x.shelfSub(ds.length, learned), W / 2, 226);
+  const rr = (X, Y, w, h, r) => { g.beginPath(); g.moveTo(X + r, Y); g.arcTo(X + w, Y, X + w, Y + h, r); g.arcTo(X + w, Y + h, X, Y + h, r); g.arcTo(X, Y + h, X, Y, r); g.arcTo(X, Y, X + w, Y, r); g.closePath(); };
+  const maxN = Math.max(1, ...ds.map(([, s]) => s.n)), L = 110, R = W - 110, two = ds.reduce((a, [, s]) => a + 84 + Math.round(70 * Math.sqrt(s.n / maxN)), 0) > R - L, rows = two ? [640, 960] : [820], big = two ? 0 : 90; let row = 0, bx = L, shown = 0;
+  const plank = y => { g.fillStyle = "#C98F62"; rr(80, y, W - 160, 34, 10); g.fill(); g.lineWidth = 6; g.strokeStyle = INK; g.stroke(); };
+  rows.forEach(plank);
+  const lay = []; for(const [d, s] of ds){ const w = Math.round(70 + 70 * Math.sqrt(s.n / maxN)); if(bx + w > R){ row++; bx = L; } if(row >= rows.length) break; lay.push([d, s, w, row, bx]); bx += w + 14; }
+  const rowEnd = rows.map((_, r) => Math.max(L, ...lay.filter(z => z[3] === r).map(z => z[4] + z[2])));
+  for(const [d, s, w, rw, x0] of lay){ const hs = hashN(d.id), h = 230 + big + (hs % 4) * 18, bx = x0 + Math.round((R - rowEnd[rw]) / 2);
+    const base = rows[rw], y = base - h, p = s.n ? s.learned / s.n : 0, col = WB_BK[hs % WB_BK.length];
+    g.save(); rr(bx, y, w, h, 12); g.clip(); g.fillStyle = "#FFFDF9"; g.fillRect(bx, y, w, h); g.fillStyle = col; g.fillRect(bx, y + h * (1 - p), w, h * p + 1); g.restore();
+    rr(bx, y, w, h, 12); g.lineWidth = 6; g.strokeStyle = INK; g.stroke();
+    const fs = Math.min(40, Math.round(w * .48)), chs = [...deckName(d).replace(/\s+/g, "")], room = Math.floor((h - 100) / (fs * 1.08)); let cs = chs.length > room ? chs.slice(0, Math.max(1, room - 1)).concat(["…"]) : chs;   // 책등 글자는 위에서 아래로 한 글자씩(한글이 눕지 않게)
+    g.fillStyle = INK; g.font = `800 ${fs}px ${F}`; g.textAlign = "center"; cs.forEach((ch, i) => { if(ch !== " ") g.fillText(ch, bx + w / 2, y + 34 + fs + i * fs * 1.08); });
+    g.fillStyle = INK; g.font = `900 30px ${F}`; g.textAlign = "center"; g.fillText(String(s.n), bx + w / 2, base - 22); shown++; }
+  if(!shown){ g.fillStyle = INK; g.font = `700 40px ${F}`; g.fillText("📚", W / 2, rows[0] - 60); }
+  const cat = await wbImg("cat/card/cat_a_love.png"); if(cat){ const cw = 360, ch = cw * cat.height / cat.width; g.drawImage(cat, W / 2 - cw / 2, H - 70 - ch, cw, ch); }
+  g.fillStyle = INK; g.font = `900 40px ${F}`; g.textAlign = "center"; g.fillText("MEOWCA!  meowca.app", W / 2, H - 34);
+  return cv; }
+async function shelfBrag(){ const x = wt(); let cv; try{ cv = await shelfCanvas(); }catch(_){ return; } const url = cv.toDataURL("image/png");
+  const bg = openSheet(`<h2>📸 ${esc(x.cardTitle(myNick()))}</h2><img class="wb-brag-img" src="${url}" alt=""><button class="btn primary" type="button" id="wbBragGo">${esc(x.imgShare)}</button><a class="btn ghost" id="wbBragSave" href="${url}" download="meowca-shelf.png">${esc(x.imgSave)}</a>`);
+  const learned = cardsHere().filter(c => !c.isNew).length, nb = shelfDecks().filter(d => deckStat(d).n).length;
+  bg.querySelector("#wbBragGo").onclick = async () => { let file = null; try{ const b = await new Promise(r => cv.toBlob(r, "image/png")); file = new File([b], "meowca-shelf.png", { type: "image/png" }); }catch(_){}
+    const how = await shareOut(x.imgTxt(nb, learned), "https://meowca.app/?src=shelf", file); track("shelf_brag", { how, b: nb }); };
+  track("shelf_brag_open", { b: nb }); }
 
 /* ════════ 今日のアート: 日付ごとに形と色が変わる ════════ */
 const ART_PALETTES = [
@@ -4292,44 +4474,93 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { const tk = e.target.closest && e.target.closest(".tok"); if(tk && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); tk.click(); } });
 
 /* ───────── 単語帳 ───────── */
-let FILTER = "all";
-function renderList(){
-  const x = t(), q = stripAcc(norm($("#search").value));
-  let arr = cardsHere().sort((a,b) => b.created - a.created);
-  if(DECK_FILTER !== "all") arr = arr.filter(c => deckOf(c) === DECK_FILTER);
-  if(FILTER === "learning") arr = arr.filter(c => !c.mastered);
-  if(FILTER === "leech") arr = arr.filter(isLeech);
-  if(FILTER === "mastered") arr = arr.filter(c => c.mastered);
-  if(q) arr = arr.filter(c => stripAcc(norm(c.word)).includes(q) || norm(c.meaning).includes(q));
-  document.querySelectorAll("#filters button").forEach(b => b.classList.toggle("primary", b.dataset.f === FILTER));
-  const total = arr.length; arr = arr.slice(0, LIST_SHOW);
-  $("#wordList").innerHTML = arr.length ? arr.map(c => `<button class="item" type="button" data-id="${c.id}"><span style="min-width:0"><span class="w">${esc(c.word)}</span><span class="m">${esc(c.meaning || x.noMeaningShort)}</span></span><span class="right"><span>${rankChip(c)} ${levelChip(c)}</span><span>${c.mastered ? "" : c.isNew ? x.waiting : esc(x.nextOn(c.due))}</span></span></button>`).join("") : `<p class="muted small">${x.none}</p>`;
-  $("#wordList").querySelectorAll(".item").forEach(el => el.onclick = () => openEdit(el.dataset.id));
-  if(total > arr.length){ const mb = document.createElement("button"); mb.className = "btn"; mb.type = "button"; mb.textContent = t().showMore(total - arr.length); mb.onclick = () => { LIST_SHOW += 200; renderList(); }; $("#wordList").appendChild(mb); }
+let FILTER = "all", WB_SORT = "new", LIST_SHOW = 200, WB_PICK = null, LP_AT = 0;   // WB_PICK: 여러 개 고르기 중이면 Set(id)
+const WB_F = { new: c => c.isNew && !c.mastered, learning: c => !c.mastered && !c.isNew, leech: c => isLeech(c), nomean: c => !String(c.meaning || "").trim(), mastered: c => !!c.mastered };
+function listBase(){ let arr = cardsHere(); if(DECK_FILTER !== "all") arr = arr.filter(c => deckOf(c) === DECK_FILTER); return arr; }
+function listCards(){ const q = stripAcc(norm($("#search").value)); let arr = listBase();
+  if(WB_F[FILTER]) arr = arr.filter(WB_F[FILTER]);
+  if(q) arr = arr.filter(c => stripAcc(norm(c.word)).includes(q) || stripAcc(norm(c.meaning || "")).includes(q));
+  const L = S.meta.settings.lang, rk = c => c.mastered ? 2 : c.isNew ? 1 : 0, nw = (a, b) => (b.created || 0) - (a.created || 0);
+  const by = { abc: (a, b) => String(a.word).localeCompare(String(b.word), L), due: (a, b) => rk(a) - rk(b) || String(a.due || "9").localeCompare(String(b.due || "9")) || nw(a, b),
+    miss: (a, b) => (b.lapses || 0) - (a.lapses || 0) || nw(a, b), lv: (a, b) => rk(a) - rk(b) || (a.level || 0) - (b.level || 0) || (a.S || 0) - (b.S || 0) }[WB_SORT] || nw;
+  return arr.sort(by); }
+function renderListTools(){ const w = wt(), base = listBase(), sel = $("#wbSort");
+  if(sel.dataset.ui !== S.meta.settings.ui){ sel.dataset.ui = S.meta.settings.ui; sel.innerHTML = w.sorts.map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join(""); }
+  sel.value = WB_SORT; if(!WB_F[FILTER] && FILTER !== "all") FILTER = "all";
+  const fs = [["all", w.fAll], ["new", w.fNew], ["learning", w.fLearn], ["leech", w.fLeech], ["nomean", w.fNoMean], ["mastered", w.fDone]];
+  $("#filters").innerHTML = fs.map(([k, n]) => { const cnt = k === "all" ? base.length : base.filter(WB_F[k]).length; if(!cnt && k !== "all" && FILTER !== k && k !== "new" && k !== "learning") return "";
+    return `<button type="button" class="chiptog" data-f="${k}" aria-pressed="${FILTER === k}">${esc(n)} <span class="tiny">${cnt}</span></button>`; }).join("");
+  $("#filters").querySelectorAll("[data-f]").forEach(b => b.onclick = () => { FILTER = b.dataset.f; LIST_SHOW = 200; renderList(); });
+  $("#wbPickBtn").textContent = WB_PICK ? w.pickDone : "☑ " + w.pick;
 }
-let LIST_SHOW = 200;
+function renderList(){
+  const x = t(), w = wt(); renderListTools();
+  const all = listCards(), total = all.length, arr = all.slice(0, LIST_SHOW), nAll = cardsHere().length;
+  $("#wbCount").textContent = w.count(total, DECK_FILTER === "all" ? nAll : listBase().length) ;
+  const empty = DECK_FILTER !== "all" && !listBase().length ? w.emptyBook : x.none;
+  $("#wordList").innerHTML = arr.length ? arr.map(c => { const on = !!(WB_PICK && WB_PICK.has(c.id));
+    return `<button class="item wb-item${on ? " picked" : ""}" type="button" data-id="${c.id}"${WB_PICK ? ` aria-pressed="${on}"` : ""}>${WB_PICK ? `<span class="wb-ck" aria-hidden="true">${on ? "✓" : ""}</span>` : ""}<span class="wb-wm"><span class="w">${esc(c.word)}</span><span class="m">${c.meaning ? esc(c.meaning) : `<em class="wb-nom">${esc(x.noMeaningShort)}</em>`}</span></span><span class="right"><span>${rankChip(c)} ${levelChip(c)}</span><span>${c.mastered ? "" : c.isNew ? x.waiting : esc(x.nextOn(c.due))}</span></span></button>`; }).join("") : `<p class="muted small wb-empty">${esc(empty)}</p>`;
+  $("#wordList").querySelectorAll(".wb-item").forEach(bindItem);
+  if(total > arr.length){ const mb = document.createElement("button"); mb.className = "btn"; mb.type = "button"; mb.textContent = x.showMore(total - arr.length); mb.onclick = () => { LIST_SHOW += 200; renderList(); }; $("#wordList").appendChild(mb); }
+  renderSelBar();
+}
+function bindItem(el){ let tm = null, sx = 0, sy = 0; const stop = () => clearTimeout(tm);
+  el.addEventListener("pointerdown", e => { if(e.button > 0) return; sx = e.clientX; sy = e.clientY; stop(); tm = setTimeout(() => { LP_AT = Date.now(); if(!WB_PICK) WB_PICK = new Set(); WB_PICK.add(el.dataset.id); try{ navigator.vibrate && navigator.vibrate(12); }catch(_){} renderList(); }, 450); });
+  el.addEventListener("pointermove", e => { if(Math.abs(e.clientX - sx) > 8 || Math.abs(e.clientY - sy) > 8) stop(); });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(k => el.addEventListener(k, stop));
+  el.addEventListener("contextmenu", e => e.preventDefault());
+  el.onclick = () => { if(Date.now() - LP_AT < 350) return; const id = el.dataset.id; if(WB_PICK){ WB_PICK.has(id) ? WB_PICK.delete(id) : WB_PICK.add(id); renderList(); return; } openEdit(id); };
+}
+function pickEnd(){ WB_PICK = null; renderList(); }
+$("#wbPickBtn").onclick = () => { WB_PICK = WB_PICK ? null : new Set(); if(WB_PICK) toast(wt().longHint); renderList(); };
+$("#wbSort").onchange = e => { WB_SORT = e.target.value; LIST_SHOW = 200; renderList(); };
+function renderSelBar(){ const bar = $("#wbSelBar"), w = wt(); document.body.classList.toggle("wb-sel", !!WB_PICK);
+  if(!WB_PICK){ bar.classList.add("hidden"); bar.innerHTML = ""; return; }
+  const n = WB_PICK.size, vis = listCards().slice(0, LIST_SHOW), allOn = vis.length && vis.every(c => WB_PICK.has(c.id)), dis = n ? "" : " disabled";
+  bar.classList.remove("hidden");
+  bar.innerHTML = `<div class="wb-selhd"><b>${esc(w.picked(n))}</b><button type="button" class="linkbtn" id="wbSelAll">${esc(allOn ? w.pickNone : w.pickAll)}</button><button type="button" class="wb-x" id="wbSelX" aria-label="${esc(w.pickDone)}">✕</button></div>
+    <div class="wb-selac"><button type="button" class="btn sm" id="wbMv"${dis}>📚 ${esc(w.move)}</button><button type="button" class="btn sm" id="wbRs"${dis}>↺ ${esc(w.reset)}</button><button type="button" class="btn sm bad" id="wbDl"${dis}>🗑 ${esc(w.del)}</button></div>`;
+  $("#wbSelAll").onclick = () => { if(allOn) WB_PICK.clear(); else vis.forEach(c => WB_PICK.add(c.id)); renderList(); };
+  $("#wbSelX").onclick = pickEnd;
+  $("#wbMv").onclick = () => pickMove();
+  $("#wbRs").onclick = () => { const ids = [...WB_PICK].filter(id => S.cards[id]), snap = ids.map(id => JSON.parse(JSON.stringify(S.cards[id])));
+    ids.forEach(id => { const c = S.cards[id]; Object.assign(c, { level: 0, isNew: true, mastered: false, manualGrad: false, due: null, introduced: null, relearn: false }); saveCard(c); });
+    WB_PICK = null; renderAll(); renderDecks(); renderList(); undoToast(w.resetDone(ids.length), () => restoreCards(snap)); };
+  $("#wbDl").onclick = () => { const ids = [...WB_PICK].filter(id => S.cards[id]), snap = ids.map(id => JSON.parse(JSON.stringify(S.cards[id])));
+    ids.forEach(removeCard); WB_PICK = null; renderAll(); renderDecks(); renderList(); undoToast(w.deleted(ids.length), () => restoreCards(snap)); };
+}
+function restoreCards(snap){ const now = Date.now(); snap.forEach(c => { c.u = now; S.cards[c.id] = c; if(S.meta.deleted) delete S.meta.deleted[c.id]; }); save(); }
+function pickMove(){ const w = wt(), ids = [...WB_PICK].filter(id => S.cards[id]); if(!ids.length) return;
+  const ds = shelfDecks(), bg = openSheet(`<h2>📚 ${esc(w.moveT(ids.length))}</h2><div>${ds.map(d => `<button class="opt" type="button" data-mv="${esc(d.id)}"><span class="wb-dot" style="background:${WB_BK[hashN(d.id) % WB_BK.length]}"></span><span class="grow">${esc(deckName(d))}</span><span class="tiny muted">${esc(w.nWords(deckStat(d).n))}</span></button>`).join("")}</div>
+    <div class="row"><input type="text" id="wbMvNew" placeholder="${esc(t().deckNamePh)}" maxlength="30" style="flex:1"><button class="btn sm" type="button" id="wbMvNewOk">＋ ${esc(t().create)}</button></div>`);
+  const go = d => { const snap = ids.map(id => [id, S.cards[id].deck]); const now = Date.now(); ids.forEach(id => { const c = S.cards[id]; c.deck = d.id; c.u = now; }); save(); closePop(); WB_PICK = null; fillDeckSelects(); renderDecks(); renderList(); updateStats();
+    undoToast(w.moved(ids.length, deckName(d)), () => { const t2 = Date.now(); snap.forEach(([id, dk]) => { const c = S.cards[id]; if(c){ c.deck = dk; c.u = t2; } }); save(); }); };
+  bg.querySelectorAll("[data-mv]").forEach(b => b.onclick = () => go(deckById(b.dataset.mv)));
+  bg.querySelector("#wbMvNewOk").onclick = () => { const n = bg.querySelector("#wbMvNew").value.trim(); if(!n){ bg.querySelector("#wbMvNew").focus(); return; } go(addDeck(n)); };
+}
+/* 단어 수정: 목록 아래 카드 → 아래에서 올라오는 시트(보던 자리 그대로) */
 function openEdit(id){
   const c = S.cards[id], x = t(); if(!c) return;
-  const box = $("#editBox"); box.classList.remove("hidden");
-  const hist = c.log.slice(-10).map(l => `<span class="chip ${l.ok ? "done" : "leech"}">${esc(l.d.slice(5))} ${l.ok ? "○" : "×"}</span>`).join(" ");
-  box.innerHTML = `<div class="modehead"><h2>${esc(c.word)}</h2><span>${levelChip(c)}</span></div>
+  const hist = (c.log || []).slice(-10).map(l => `<span class="chip ${l.ok ? "done" : "leech"}">${esc(l.d.slice(5))} ${l.ok ? "○" : "×"}</span>`).join(" ");
+  const ds = decks(), dsel = ds.some(d => d.id === deckOf(c)) ? ds : ds.concat([{ id: deckOf(c), name: wt().recovered }]);
+  const bg = openSheet(`<div class="wb-edit"><div class="modehead"><h2>${esc(c.word)}</h2><span>${levelChip(c)}</span></div>
     <p class="muted small">${rankChip(c)} ${esc(x.reviews(c.reps, c.lapses))}${c.due && !c.mastered ? " · " + esc(x.nextOn(c.due)) : ""}</p>
     ${hist ? `<div class="row">${hist}</div>` : ""}
     <label for="eWord">${x.eWord}<input type="text" id="eWord" value="${esc(c.word)}" autocapitalize="off" spellcheck="false"></label>
     <label for="eMeaning">${x.eMeaning}<input type="text" id="eMeaning" value="${esc(c.meaning)}"></label>${siblings(c)}<div class="row"><button class="btn sm" id="eMeanFix" type="button">${x.meanRefetch}</button></div><div id="eMeanAlts"></div>
-    <label for="eDeck">${x.deckOf}<select id="eDeck">${decks().map(d => `<option value="${d.id}" ${deckOf(c) === d.id ? "selected" : ""}>${esc(deckName(d))}</option>`).join("")}</select></label>
+    <label for="eDeck">${x.deckOf}<select id="eDeck">${dsel.map(d => `<option value="${esc(d.id)}" ${deckOf(c) === d.id ? "selected" : ""}>${esc(deckName(d))}</option>`).join("")}</select></label>
     <label for="eExample">${x.eExample}<textarea id="eExample">${esc(c.example)}</textarea></label>
     <label for="eExampleTr">${x.eExampleTr}<input type="text" id="eExampleTr" value="${esc(c.exampleKo)}"></label>
     <label for="eForm">${x.eForm}<input type="text" id="eForm" value="${esc(c.form)}" autocapitalize="off" spellcheck="false"></label>
     ${srcLine(c)}
     <div class="row"><button class="btn" id="eFind" type="button">${x.findOther}</button>${c.mastered ? `<button class="btn primary" id="eRevive" type="button">${x.revive}</button>` : ""}<button class="btn" id="eReset" type="button">${x.reset}</button></div>
     <div id="eCands"></div>
-    <div class="row"><button class="btn bad" id="eDel" type="button">${x.del}</button><span class="grow"></span><button class="btn ghost" id="eClose" type="button">${x.close}</button><button class="btn primary" id="eSave" type="button">${x.save}</button></div>`;
-  box.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    <div class="row wb-edfoot"><button class="btn bad" id="eDel" type="button">${x.del}</button><span class="grow"></span><button class="btn primary" id="eSave" type="button">${x.save}</button></div></div>`);
+  bg.querySelector(".sheet").classList.add("wb-esheet");
   let eSrc = c.src, eAudio = c.audio || null;
   $("#eExample").oninput = () => { eSrc = null; eAudio = null; };
-  $("#eClose").onclick = closeEdit;
-  $("#eSave").onclick = () => { const cur = S.cards[id]; if(!cur) return; cur.word = $("#eWord").value.trim() || cur.word; cur.meaning = $("#eMeaning").value.trim(); cur.example = $("#eExample").value.trim(); cur.exampleKo = $("#eExampleTr").value.trim(); cur.form = $("#eForm").value.trim() || findForm(cur.example, cur.word); cur.src = eSrc; cur.audio = eAudio; cur.deck = $("#eDeck").value; delete cur.rank; saveCard(cur); ensureRanks(); toast(x.savedShort); closeEdit(); renderAll(); };
+  const after = () => { renderAll(); if(!$("#view-list").classList.contains("hidden")) renderDecks(); };
+  $("#eSave").onclick = () => { const cur = S.cards[id]; if(!cur) return; cur.word = $("#eWord").value.trim() || cur.word; cur.meaning = $("#eMeaning").value.trim(); cur.example = $("#eExample").value.trim(); cur.exampleKo = $("#eExampleTr").value.trim(); cur.form = $("#eForm").value.trim() || findForm(cur.example, cur.word); cur.src = eSrc; cur.audio = eAudio; cur.deck = $("#eDeck").value; delete cur.rank; saveCard(cur); ensureRanks(); toast(x.savedShort); closeEdit(); after(); };
   $("#eMeanFix").onclick = async () => {
     const b = $("#eMeanFix"); b.disabled = true; const w = searchTerm($("#eWord").value.trim());
     try{ delete trCache[L().mm + "|" + U().mm + "|" + w]; await translate(w, L().mm); }catch(e){}
@@ -4338,12 +4569,12 @@ function openEdit(id){
     $("#eMeanAlts").innerHTML = alts.length ? `<div class="chips">${alts.map(a => `<button type="button" class="chiptog" data-alt="${esc(a)}" aria-pressed="false">${esc(a)}</button>`).join("")}</div>` : `<p class="muted small">${esc(x.popNoMeaning)}</p>`;
     $("#eMeanAlts").querySelectorAll("[data-alt]").forEach(o => o.onclick = () => { $("#eMeaning").value = o.dataset.alt; $("#eMeanAlts").querySelectorAll("[data-alt]").forEach(z => z.setAttribute("aria-pressed", z === o)); });
   };
-  const rv = $("#eRevive"); if(rv) rv.onclick = () => { const cur = S.cards[id]; cur.mastered = false; cur.manualGrad = false; cur.level = Math.max(1, Math.min(cur.level, LADDER.length - 1)); cur.due = today(); saveCard(cur); toast(x.revived(cur.word)); openEdit(id); renderAll(); };
-  $("#eReset").onclick = () => { const cur = S.cards[id]; Object.assign(cur, { level:0, isNew:true, mastered:false, due:null, introduced:null, relearn:false }); saveCard(cur); toast(x.resetDone); openEdit(id); renderAll(); };
+  const rv = $("#eRevive"); if(rv) rv.onclick = () => { const cur = S.cards[id]; cur.mastered = false; cur.manualGrad = false; cur.level = Math.max(1, Math.min(cur.level, LADDER.length - 1)); cur.due = today(); saveCard(cur); toast(x.revived(cur.word)); openEdit(id); after(); };
+  $("#eReset").onclick = () => { const cur = S.cards[id]; Object.assign(cur, { level:0, isNew:true, mastered:false, due:null, introduced:null, relearn:false }); saveCard(cur); toast(x.resetDone); openEdit(id); after(); };
   $("#eFind").onclick = async () => {
     const b = $("#eFind"); b.disabled = true; b.textContent = x.finding;
     let cands = []; try{ cands = await tatoeba($("#eWord").value.trim(), $("#eMeaning").value.trim()); }catch(e){}
-    b.disabled = false; b.textContent = x.findOther;
+    if(!b.isConnected) return; b.disabled = false; b.textContent = x.findOther;
     const wrap = $("#eCands");
     if(!cands.length){ wrap.innerHTML = `<p class="muted small">${x.noneFound}</p>`; return; }
     wrap.innerHTML = candList(cands);
@@ -4353,12 +4584,10 @@ function openEdit(id){
       if(!cd.tr){ $("#eExampleTr").value = await trOf(cd); }
     });
   };
-  const del = $("#eDel"); let armed = false;
-  del.onclick = () => { if(!armed){ armed = true; del.textContent = x.delConfirm; setTimeout(() => { armed = false; if(del.isConnected) del.textContent = x.del; }, 3000); return; } removeCard(id); toast(x.deleted); closeEdit(); renderAll(); };
+  $("#eDel").onclick = () => { const cur = S.cards[id]; if(!cur) return; const snap = [JSON.parse(JSON.stringify(cur))]; removeCard(id); closeEdit(); after(); undoToast(wt().deleted(1) + " (" + cur.word + ")", () => restoreCards(snap)); };
 }
-function closeEdit(){ $("#editBox").classList.add("hidden"); $("#editBox").innerHTML = ""; }
-$("#search").oninput = renderList;
-document.querySelectorAll("#filters button").forEach(b => b.onclick = () => { FILTER = b.dataset.f; renderList(); });
+function closeEdit(){ if(POP && POP.querySelector("#eWord")) closePop(); }
+$("#search").oninput = () => { LIST_SHOW = 200; renderList(); };
 
 /* ───────── しくみ・設定 ───────── */
 function renderHow(){ try{ bindCorner(); renderAuthBox(); }catch(e){}
@@ -4399,7 +4628,7 @@ $("#setVoice").onchange = e => { S.meta.settings.voices = S.meta.settings.voices
 $("#setRate").oninput = e => { S.meta.settings.rate = Number(e.target.value); $("#rateOut").textContent = "×" + Number(e.target.value).toFixed(2); save(); };
 $("#btnPreview").onclick = () => { const sample = { es: t().previewText, fr:"Bonjour, comment ça va ? Il fait très beau aujourd'hui.", de:"Hallo, wie geht's? Heute ist das Wetter sehr schön.", it:"Ciao, come stai? Oggi fa bel tempo.", pt:"Olá, tudo bem? Hoje está um dia muito bonito.", en:"Hi, how are you? The weather is lovely today.", ko:"안녕하세요, 오늘 날씨가 정말 좋네요.", ja:"こんにちは、今日はとてもいい天気ですね。" }[S.meta.settings.lang]; if(!speak(sample, { audio: null })) toast(t().noVoice); };
 $("#setEmail").onchange = e => { S.meta.settings.email = e.target.value.trim(); save(); };
-const exportData = () => JSON.stringify({ app: "focus-vocab", version: 2, exported: new Date().toISOString(), cards: Object.values(S.cards), settings: S.meta.settings, days: S.meta.days });
+const exportData = () => JSON.stringify({ app: "focus-vocab", version: 2, exported: new Date().toISOString(), cards: Object.values(S.cards), decks: S.meta.decks, deckDel: S.meta.deckDel, settings: S.meta.settings, days: S.meta.days });   // 단어장 이름도 담음(12-05: 빠져 있어서 옮기면 단어장 구분이 사라졌음)
 $("#btnExport").onclick = () => {
   try{ const blob = new Blob([exportData()], { type: "application/json" }); const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = t().backupName + today() + ".json"; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); }
   catch(e){ toast(t().exportFail); }
@@ -4408,10 +4637,11 @@ $("#btnCopy").onclick = async () => { const d = exportData(); try{ await navigat
 function importJSON(text){
   try{
     const d = JSON.parse(text); const arr = Array.isArray(d) ? d : (d.cards || []); let n = 0;
-    arr.forEach(c => { if(!c || !c.word) return; const lang = c.lang || "es"; const ex = Object.values(S.cards).find(o => (o.lang||"es") === lang && norm(o.word) === norm(c.word) && !o.slang === !c.slang); const card = Object.assign(newCard(c), c, { id: ex ? ex.id : (c.id || uid()), lang, u: Date.now() }); if(!Array.isArray(card.log)) card.log = []; S.cards[card.id] = card; n++; });
+    const dmap = {}; if(Array.isArray(d.decks)) d.decks.forEach(dk => { if(!dk || !dk.id) return; const same = decks().find(o => o.id === dk.id) || (dk.name && decks().find(o => o.name === dk.name)); if(same){ dmap[dk.id] = same.id; return; } decks().push(Object.assign({}, dk, { name: String(dk.name || "") })); });
+    arr.forEach(c => { if(!c || !c.word) return; const lang = c.lang || "es"; const ex = Object.values(S.cards).find(o => (o.lang||"es") === lang && norm(o.word) === norm(c.word) && !o.slang === !c.slang); const card = Object.assign(newCard(c), c, { id: ex ? ex.id : (c.id || uid()), lang, u: Date.now() }, c.deck && dmap[c.deck] ? { deck: dmap[c.deck] } : {}); if(!Array.isArray(card.log)) card.log = []; S.cards[card.id] = card; n++; });
     if(d.settings) S.meta.settings = Object.assign({}, DEFAULT_SETTINGS, S.meta.settings, d.settings);
     if(d.days) Object.keys(d.days).forEach(k => { if(S.meta.days[k] !== true) S.meta.days[k] = d.days[k]; });
-    save(); applyUi(); toast(t().imported(n)); return true;
+    fixOrphanDecks(); save(); applyUi(); toast(t().imported(n)); return true;
   }catch(e){ toast(t().importFail); return false; }
 }
 $("#btnImport").onclick = () => { if(importJSON($("#importBox").value)) $("#importBox").value = ""; };
@@ -4455,7 +4685,7 @@ function fillLangs(){
   $("#langBtn").title = x.langNames[S.meta.settings.lang];
   $("#uiCode").textContent = S.meta.settings.ui.toUpperCase();
   fillDeckSelects(); fillImport();
-  if(!$("#view-list").classList.contains("hidden")){ renderDecks(); renderDeckFilter(); }
+  if(!$("#view-list").classList.contains("hidden")){ renderDecks(); renderList(); }
   $("#fWord").placeholder = L().ph;
 }
 
@@ -4464,7 +4694,7 @@ function showView(v){ if(v === "fr" && !FR_OK()) v = "today";
   document.querySelectorAll(".view").forEach(s => s.classList.add("hidden"));
   $("#view-" + v).classList.remove("hidden"); if(v === "fr") renderFrView(); try{ snFrSync(); }catch(_){} if(v === "how") renderSupBox(); if(v === "add") setAddPanel();
   document.querySelectorAll("nav.tabs button, nav.subnav button").forEach(b => b.setAttribute("aria-selected", b.dataset.view === v ? "true" : "false")); document.body.dataset.view = v; if(v !== "today"){ const ta = $("#tutAsk"); if(ta) ta.remove(); }
-  if(v === "list"){ renderDecks(); renderDeckFilter(); renderList(); } if(v === "how"){ renderHow(); renderSync(); const hs = $("#hshop"); if(hs){ hs.ontoggle = () => { if(hs.open) renderShop(); }; if(hs.open) renderShop(); } } if(v === "add"){ fillDeckSelects(); fillImport(); renderPresets(); }
+  if(v === "list"){ renderDecks(); renderList(); } else if(WB_PICK){ WB_PICK = null; renderSelBar(); } if(v === "how"){ renderHow(); renderSync(); const hs = $("#hshop"); if(hs){ hs.ontoggle = () => { if(hs.open) renderShop(); }; if(hs.open) renderShop(); } } if(v === "add"){ fillDeckSelects(); fillImport(); renderPresets(); }
   if(v === "today" && SES){ document.body.classList.add("focus"); centerBox($("#sessionBox")); }
   else { document.body.classList.remove("focus"); const first = $("#view-" + v + " .card"); if(first && first.getBoundingClientRect().top < 0 || v !== "today") window.scrollTo({ top: 0 }); }
 }
@@ -4482,13 +4712,13 @@ function renderAll(){
   const d = new Date(), x = t();
   $("#todayLabel").textContent = `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,"0")}.${String(d.getDate()).padStart(2,"0")} ${x.week[d.getDay()]}`;
   updateStats(); if(!SES) renderStart();
-  if(!$("#view-list").classList.contains("hidden")) renderList();
+  if(!$("#view-list").classList.contains("hidden")){ renderDecks(); renderList(); }
   if(!$("#view-how").classList.contains("hidden")) renderHow();
 }
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v234";
+const APP_VER = "v236";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -4860,7 +5090,8 @@ function mergeData(remote, opt){
   if(rm.pet){ const lp = S.meta.pet, bs0 = (opt && opt.noBase) ? null : S.meta.petBase, bs = (bs0 && bs0.c === ((S.meta.sync || {}).code || "")) ? bs0 : null, mp = mergePet(lp, rm.pet, bs); if(JSON.stringify(mp) !== JSON.stringify(lp)){ S.meta.pet = mp; PET_SIG = petSig(); } }
   if(opt && opt.server) S.meta.petBase = petSnap(rm.pet);   // 서버에서 받은 냥이 = 다음 병합의 기준
   // 単語帳: 両方の単語帳を残す（同じ id はこの端末を優先）
-  const dk = new Map(); (rm.decks || []).forEach(d => dk.set(d.id, d)); (S.meta.decks || []).forEach(d => dk.set(d.id, d)); if(dk.size) S.meta.decks = [...dk.values()];
+  const dd = Object.assign({}, rm.deckDel || {}, S.meta.deckDel || {}); Object.keys(rm.deckDel || {}).forEach(k => { dd[k] = Math.max(rm.deckDel[k] || 0, (S.meta.deckDel || {})[k] || 0); }); if(Object.keys(dd).length) S.meta.deckDel = dd;   // 지운 단어장이 다른 기기에서 되살아나지 않게(되돌리기로 다시 만든 건 d.u가 더 새로움)
+  const dk = new Map(); (rm.decks || []).forEach(d => dk.set(d.id, d)); (S.meta.decks || []).forEach(d => { const r = dk.get(d.id); dk.set(d.id, r && (r.u || 0) > (d.u || 0) ? r : d); }); if(dk.size) S.meta.decks = [...dk.values()].filter(d => d.id === "default" || !(dd[d.id] && dd[d.id] >= (d.u || 0)));
   // 設定は新しく変えた方。ただし表示言語・学習言語はこの端末のまま
   if((rm.mu || 0) > (S.meta.mu || 0) && rm.settings){ const keep = { ui: S.meta.settings.ui, lang: S.meta.settings.lang }; S.meta.settings = Object.assign({}, DEFAULT_SETTINGS, rm.settings, keep); }
 }
@@ -7499,7 +7730,7 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
 if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
-if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
+if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
 if(syncReady() && S.meta.sync && S.meta.sync.code) setTimeout(() => syncNow(), 300);
 addEventListener("storage", e => { if(e.key !== LS_KEY || !e.newValue || LOAD_BAD || REC) return;   // 다른 탭에서 저장됨 → 이 탭 메모리에 합침(옛 탭이 새 기록을 덮지 않게)
