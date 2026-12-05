@@ -26,7 +26,7 @@ const TX = {
     pr: ["나", "너", "그·그녀·당신", "우리", "너희", "그들·당신들"], q: (v, tn, p) => p ? `<b>${v}</b>의 <b>${tn}</b> · <b>${p}</b>는?` : `<b>${v}</b>의 <b>${tn}</b>은?`,
     ok: ["좋았어!", "뿌셨다냥!", "정확해!", "냥펀치!"], ng: "정답은", accent: "악센트까지 맞혀야 해", timeout: "시간 초과!", next: "다음", send: "확인", back: "뒤로", close: "닫기",
     win: v => `${v} 격파!`, lose: "냥이가 쓰러졌다…", again: "다시 하기", other: "다른 동사", acc: "정답률", combo: "최고 콤보", score: "점수", best: "최고", newBest: "최고 기록!",
-    misses: "틀린 활용", noMiss: "틀린 것 없음. 완벽하다냥!", enemy: { irr: "불규칙 대마왕", stem: "어간 바꾸미", spell: "철자 꼬리", reg: "규칙 슬라임", mix: "뒤섞인 괴물" },
+    misses: "틀린 활용", noMiss: "하나도 안 틀렸다냥. 완벽해!", enemy: { irr: "불규칙 대마왕", stem: "어간 바꾸미", spell: "철자 꼬리", reg: "규칙 슬라임", mix: "뒤섞인 괴물" },
     ready: "준비…", go: "시작!", timeLeft: "남은 시간", wins: n => `${n}승`, irrMark: "노란 칸 = 규칙에서 벗어난 형태", tapSay: "줄을 누르면 읽어 줘요", vsHint: "맞히면 냥이 공격, 틀리거나 시간이 다 되면 괴물 공격" },
   ja: { title: "動詞つぶし", sub: "動詞をひとつ選んで、活用を全部つぶすニャ", battle: "バトル", battleD: "ネコ vs 動詞モンスター", ta: "タイムアタック", taD: "60秒でいくつ？", table: "活用表", tableD: "先にざっと見る",
     pickVerb: "動詞をえらぶ", search: "動詞・意味で検索", mix: "まぜる", mixD: "選んだグループからランダム", grp: { all: "全部", irr: "不規則", stem: "語幹変化", spell: "つづり・分詞", reg: "規則" },
