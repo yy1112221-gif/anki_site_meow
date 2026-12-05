@@ -4,6 +4,10 @@
 // 필요한 Secret (Supabase → Edge Functions → Secrets. 채팅에 붙이지 말 것):
 //   MAIL_PROVIDER = resend | brevo,  MAIL_API_KEY = 그 서비스의 API 키,  MAIL_FROM = "MEOWCA <neko@meowca.app>",  MAIL_CRON_KEY = 아무 긴 문자열(cron 호출 확인용)
 // SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY 는 Supabase가 자동으로 넣어 줌. 함수 설정에서 「Verify JWT」는 끔(앱이 공개 키로 부름)
+// 웹 푸시(12-05): VAPID_PUBLIC_KEY / VAPID_PRIVATE_KEY Secrets가 있으면 push_sub(push_setup.sql)에도 같은 규칙으로 보냄. act=psub/punsub 은 앱이 부름
+import webpush from "npm:web-push@3.6.7";
+const VPUB = Deno.env.get("VAPID_PUBLIC_KEY") || "", VPRI = Deno.env.get("VAPID_PRIVATE_KEY") || "";
+if (VPUB && VPRI) webpush.setVapidDetails("https://meowca.app", VPUB, VPRI);
 const SB = Deno.env.get("SUPABASE_URL")!, SR = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
 const PROV = (Deno.env.get("MAIL_PROVIDER") || "resend").toLowerCase(), KEY = Deno.env.get("MAIL_API_KEY") || "", FROM = Deno.env.get("MAIL_FROM") || "MEOWCA <neko@meowca.app>", CRON = Deno.env.get("MAIL_CRON_KEY") || "";
 const SITE = "https://meowca.app";
@@ -56,6 +60,7 @@ function pick(s: any, gap: number) {
     body: (ja ? "このメールはしばらくお休みするニャ。また来たら、続きからできるニャ。" : "이 메일은 당분간 쉴게. 다시 오면 하던 데부터 이어서 할 수 있다냥.") + reward, cta: ja ? "のぞいてみる" : "들러 보기" };
 }
 const SEND_GAPS = [1, 2, 3, 5, 7, 14, 30];
+const plain = (h: string) => h.replace(/<br>/g, " ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').trim();
 
 // 앱 하루는 새벽 4시에 바뀜 → 19시(한국·일본)의 앱 날짜 = 그날 달력 날짜
 function todayIn(tz: string) { try { return new Intl.DateTimeFormat("en-CA", { timeZone: tz || "Asia/Seoul" }).format(new Date()); } catch { return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Seoul" }).format(new Date()); } }
@@ -84,6 +89,15 @@ Deno.serve(async (req) => {
       await db("mail_log", { method: "POST", body: JSON.stringify({ kind: "confirm", ok: true }) });
       return J({ ok: true, tok: row.tok }, H);
     }
+    if (q.act === "psub") {   // 웹 푸시 구독 저장(같은 endpoint면 갱신)
+      const sub = q.sub || {}, ep = String(sub.endpoint || ""), k = sub.keys || {};
+      if (!/^https:\/\//.test(ep) || ep.length > 1000 || !k.p256dh || !k.auth) return J({ ok: false, code: "BAD" }, H, 400);
+      const row = { endpoint: ep, p256dh: String(k.p256dh).slice(0, 200), auth: String(k.auth).slice(0, 100), lang: q.lang === "ja" ? "ja" : "ko", tz: String(q.tz || "").slice(0, 40), tok: crypto.randomUUID(),
+        last_study: /^\d{4}-\d{2}-\d{2}$/.test(q.last || "") ? q.last : null, streak: Math.max(0, +q.streak || 0), days: Math.max(0, +q.days || 0), next_d: q.next_d != null && Number.isFinite(+q.next_d) ? +q.next_d : null, next_name: q.next_name ? String(q.next_name).slice(0, 60) : null, created_at: new Date().toISOString() };
+      const r = await db("push_sub?on_conflict=endpoint", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=representation" }, body: JSON.stringify(row) });
+      if (!r.ok) return J({ ok: false, code: "DB" }, H, 500);
+      return J({ ok: true, tok: row.tok }, H);
+    }
     if (q.act === "daily") {
       if (!CRON || q.key !== CRON) return J({ ok: false }, H, 403);
       const subs = await (await db("mail_sub?unsub_at=is.null&confirmed_at=not.is.null&select=*")).json();
@@ -100,7 +114,22 @@ Deno.serve(async (req) => {
         catch (e) { fail++; await db("mail_log", { method: "POST", body: JSON.stringify({ sub_id: s.id, kind: p.kind, ok: false, err: String(e).slice(0, 200) }) }); }
         await new Promise(r => setTimeout(r, 600));   // 무료 요금제 초당 한도(Resend 2건/초)
       }
-      return J({ ok: true, sent, skip, fail, total: subs.length }, H);
+      let psent = 0, pgone = 0, pfail = 0;
+      if (VPUB && VPRI) {
+        const ps = await (await db("push_sub?select=*")).json();
+        for (const s of ps) {
+          const td = todayIn(s.tz), base = s.last_study || String(s.created_at).slice(0, 10), gap = dayDiff(base, td);
+          if (s.sent_at && td === todayIn(s.tz) && new Intl.DateTimeFormat("en-CA", { timeZone: s.tz || "Asia/Seoul" }).format(new Date(s.sent_at)) === td) continue;
+          if (!SEND_GAPS.includes(gap)) continue;
+          const p = pick(s, gap);
+          try { await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, JSON.stringify({ title: plain(p.subj), body: plain(p.body), url: go(p.kind).replace("utm_medium=email", "utm_medium=push").replace("src=mail", "src=push") }), { TTL: 6 * 3600 });
+            psent++; await db(`push_sub?id=eq.${s.id}`, { method: "PATCH", body: JSON.stringify({ sent_at: new Date().toISOString(), sent_n: (s.sent_n || 0) + 1, last_kind: p.kind }) });
+            await db("mail_log", { method: "POST", body: JSON.stringify({ sub_id: -s.id, kind: "push_" + p.kind, ok: true }) }); }
+          catch (e: any) { if (e && (e.statusCode === 404 || e.statusCode === 410)) { pgone++; await db(`push_sub?id=eq.${s.id}`, { method: "DELETE" }); }   // 알림 끔·앱 지움 → 구독 삭제
+            else { pfail++; await db("mail_log", { method: "POST", body: JSON.stringify({ sub_id: -s.id, kind: "push_" + p.kind, ok: false, err: String(e?.body || e).slice(0, 200) }) }); } }
+        }
+      }
+      return J({ ok: true, sent, skip, fail, total: subs.length, psent, pgone, pfail }, H);
     }
     return J({ ok: false, code: "ACT" }, H, 400);
   } catch (_) { return J({ ok: false, code: "ERR" }, H, 500); }
