@@ -2189,7 +2189,8 @@ function buildCourse(){
   if(S.meta.settings.lang === "ja"){ jaxLoad(); kjxLoad(); }
   if(activeCards().some(c => c.script && (c.isNew || (!c.mastered && c.due && c.due <= today())))) return buildSession();
   const first = S.meta.first1 === 1 && !Object.keys(S.meta.days || {}).length, N = first ? COURSE_FIRST : COURSE_N, used = new Set(), take = c => { used.add(c.id); return c; };
-  const ret = isReturnDay(); let pool = dueCards().filter(c => !c.script).map(c => ({ c, R: Rof(c) }));
+  let pool = dueCards().filter(c => !c.script).map(c => ({ c, R: Rof(c) }));
+  const ret = isReturnDay() && pool.length > 0;   // 12-05 장애: 며칠 쉬다 온 날(복귀 판) 새 단어를 0개로 막아서, 새 단어뿐인 언어(다른 언어 하다 바꾼 일본어 등)는 「시작하기」를 눌러도 판이 비어 아무 일도 없었음 → 살릴 복습이 있을 때만 복귀 판
   if(ret){ const mid = pool.filter(z => z.R >= .4 && z.R <= .8); if(mid.length) pool = mid.concat(pool.filter(z => z.R > .8)); }   // 복귀 판: 살릴 수 있는 것(R 0.4~0.8)부터, R<0.4는 다음 판으로(순서만)
   const cd = cdayState(), capped = id => (cd.n[id] || 0) >= COURSE_DAY_MAX;   // 같은 단어는 하루 2판까지(검수단 R1-10-1: 끈질긴 단어가 「한 판 더」마다 반복되던 것)
   pool = pool.filter(z => !capped(z.c.id));
@@ -2616,6 +2617,7 @@ function meltLine(kind, a, b){ const st = meltStage(), L = meltL()[kind]; if(!st
   return Array.isArray(v) ? v[Math.floor(Math.random() * v.length)] : String(v).replace("{a}", a).replace("{b}", b); }
 function meltCheck(){ const st = meltStage(), seen = S.meta.meltSeen; if(seen == null){ S.meta.meltSeen = st; save(); return; }
   if(st !== seen){ const m = meltL(); S.meta.meltSeen = st; save(); setTimeout(() => toast(st > seen ? "🐾 " + m.up[st] : "🧊 " + m.down), 1200); } }
+const courseDoneToday = () => !!(S.meta.cday && S.meta.cday.d === today() && S.meta.cday.c > 0);
 function courseEndToday(){ if(savedSession() || SES) return false; const z = S.meta.cday; if(!z || z.d !== today() || !(z.c > 0)) return false;
   try{ const b = buildCourse(); return !!(b && b.course && !b.queue.length); }catch(_){ return false; } }
 function renderStartInner(){
@@ -2645,7 +2647,9 @@ function renderStartInner(){
 function startSession(){
   { const ta = $("#tutAsk"); if(ta) ta.remove(); }
   if(S.meta.hfTip === 1 && S.meta.settings.handsFree){ S.meta.hfTip = 2; save(); setTimeout(() => toast((EN() ? "No-typing mode is on. If you have a keyboard for this language, tap the button above to type" : S.meta.settings.ui === "ko" ? "지금은 '입력 없이' 모드예요. 일본어 키보드가 있으면 위 버튼을 눌러 직접 써 보세요" : "いまは「入力なし」モード。キーボードがあれば上のボタンで書く練習もできます")), 900); }
-  SES = buildCourse(); if(SES.course && SES.course.first){ S.meta.first1 = 2; track("first_course", { n: SES.queue.length }); } if(!SES.queue.length){ SES = null; renderStart(); if(S.meta.cday && S.meta.cday.d === today() && S.meta.cday.c > 0) toast((EN() ? "That's it for today! See you tomorrow" : S.meta.settings.ui === "ja" ? "今日はここまで！また明日ニャ" : "오늘은 여기까지! 내일 다시 하자냥")); return; } courseMark(SES); nearPreload();
+  SES = buildCourse(); if(SES.course && SES.course.first){ S.meta.first1 = 2; track("first_course", { n: SES.queue.length }); }
+  if(!SES.queue.length && !courseDoneToday()){ const fb = buildSession(); if(fb && fb.queue && fb.queue.length){ track("course_empty_fb", { lang: S.meta.settings.lang, n: fb.queue.length }); SES = fb; } }   // 안전망: 오늘 끝난 게 아닌데 판이 비면 일반 판으로라도 시작(누르면 반드시 시작)
+  if(!SES.queue.length){ SES = null; renderStart(); if(S.meta.cday && S.meta.cday.d === today() && S.meta.cday.c > 0) toast((EN() ? "That's it for today! See you tomorrow" : S.meta.settings.ui === "ja" ? "今日はここまで！また明日ニャ" : "오늘은 여기까지! 내일 다시 하자냥")); return; } courseMark(SES); nearPreload();
   prefetchLazy([...new Set(SES.queue.map(it => it.id))]);
   saveSession();
   $("#sessionStart").classList.add("hidden"); $("#sessionBox").classList.remove("hidden"); nextItem();
