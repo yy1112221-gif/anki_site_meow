@@ -1101,6 +1101,17 @@ button,a,[role=button],label,summary{-webkit-tap-highlight-color:transparent}
 /* 화면 자판이 떠 있으면: 문제 칸이 남는 높이를 갖고, 입력칸+자판은 진짜 키보드처럼 화면 아래에 붙음 */
 body.focus #sessionBox:has(.vk-host .vk) .stage{flex:1 1 auto;height:auto;max-height:none}
 body.focus #sessionBox:has(.vk-host .vk) .dock{flex:0 0 auto;overflow:visible}
+/* 냥이 화면 분홍 버튼(#f2708f)은 흰 글씨 대비가 2.8로 낮아 한 단계 진한 분홍으로(라이트·다크 공통) */
+.s7-opts .btn.no,.brag-a button,.bg-ft button,.cos-tabs button[aria-pressed="true"],.cos-want{background:#D4436F;border-color:#D4436F}
+/* 출석 주황 글씨(#e8743c)는 밝은 노랑 위에서 대비 2.7 → 라이트 모드만 진한 주황 */
+.att-n b,.att-t b,.att-cell .att-rd,.hv2-rwt b{color:#B4501C}
+@media (prefers-color-scheme:dark){.att-n b,.att-t b,.att-cell .att-rd,.hv2-rwt b{color:#e8743c}}
+/* 다크 모드 대비(12-05 「흰 버튼에 흰 글씨」): 다크 모드의 강조색은 밝은 분홍이라 그 위 글씨는 흰색이 아니라 진한 색(--on-accent) */
+@media (prefers-color-scheme:dark){
+.btn.primary,.btn.good,#hfToggle.primary,.addmenu .am-rec,.fb-m.me,.onb-n,.sup-hot,.mic-in.on,.kk-tg.on,.kk-fn button.on,.hv2-n,.hv2-fgo em,.hv2-day.on i,.brag-capr button{color:var(--on-accent,#1E1A16)}
+#chk.primary,#chk.good{color:#fff}   /* #chk는 진한 분홍(#C23B6E)이라 흰 글씨 유지 */
+#pet.pf .pet-top,#pet.pf .pw-layer{--ink:#1E1A16;--muted:#6b6259}   /* 자랑하기 액자(밝은 분홍 배경) 위 글씨 */
+}
 </style>
 </head>
 <body>
@@ -4289,7 +4300,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v228";
+const APP_VER = "v229";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
