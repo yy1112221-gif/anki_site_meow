@@ -1555,7 +1555,7 @@ ja: {
   setSign:"看板ねこが通る間隔（ペット画面）", signOff:"出さない", sign30:"30秒ごと", sign60:"1分ごと", sign180:"3分ごと", sign600:"10分ごと",
   meaningAlts:"意味の候補：", sideStreak:"日 連続学習", sideWeek:"これからの7日", sideLadder:"復習のはしご", syncTitle:"端末間で同期", syncNotReady:"同期サーバーを準備中です。もうすぐ使えるようになります。", syncHelp:"同期コードを発行すると、ほかの端末でも同じ単語と進み具合で続けられます。メールや名前は不要です。", syncStart:"同期を始める（コードを発行）", syncHaveCode:"別の端末で発行したコードがある場合", syncJoin:"このコードでつなぐ", syncBadCode:"コードは英数字8文字です（例：K7P2-QX9M）。", syncWorking:"つないでいます…", syncNotFound:"このコードは見つかりませんでした。もう一度確かめてください。", syncErr:"同期できませんでした。ネット接続を確認して、少ししてから試してください。", syncStarted:"同期を始めました。コードをメモしておいてください。", syncJoined:"つながりました！両方の端末の単語をまとめました。", syncOnHelp:"このコードをほかの端末で入れると、同じ単語帳で続けられます。変更は自動で同期されます。コードはパスワード代わりなので、人に教えないでください。", syncYourCode:"同期コード", syncBusy:"同期しています…", syncLast:t0=>`最後に同期：${t0}`, syncNowBtn:"今すぐ同期", syncOff:"この端末の同期をやめる", syncOffConfirm:"もう一度押すと解除（単語はこの端末に残ります）", syncCopied:"コードをコピーしました。", grad:"卒業", gradTitle:"もう完璧に覚えた単語を、毎日の復習から外します", gradAsk:w=>`「${w}」はもう完璧？ 卒業させる？`, gradSafe:"卒業した単語は「単語帳 › 卒業」に入るだけなので、いつでも復活させられます。安心してね！", gradCancel:"まだ続ける", gradDo:"卒業させる", gradDone:w=>`「${w}」は卒業！単語帳からいつでも復活できます。`, revive:"復活させる", revived:w=>`「${w}」を復活させました。今日の復習に入ります。`, home:"ホーム", pausedToast:"ここまで保存しました。「続きから」で再開できます。", setOrder:"新しい単語を出す順番", orderAdded:"追加した順", orderEasy:"よく使う単語から", orderHelp:"どちらの場合も、おたがいの例文に出てくる単語や、いま覚えている単語とつながる単語は、まとめて先に出します。", todayNewList:"今日の新しい単語：", linkedHint:"🔗 は例文でつながっている単語です。いっしょに覚えると効率的です。", levelsFreq:["基本","よく使う","中級","難しめ"], meanRefetch:"意味の候補を取り直す", uiLangTitle:"表示言語", learnLangTitle:"学習する言語", deckDefault:"基本", addTo:"追加先の単語帳", newDeck:"＋ 新しい単語帳…", deckNamePh:"単語帳の名前（例：旅行、ビジネス）", create:"作成", deckCreated:n=>`「${n}」を作りました。`,
   decksTitle:"単語帳", decksHelp:"チェックした単語帳だけが今日の学習に出ます。範囲をしぼると覚えやすくなります。", deckWords:n=>`${n}語`, deckDelete:"削除", deckDeleteConfirm:"もう一度押すと削除（単語は「基本」へ移動）", deckDeleted:"単語帳を削除し、単語は「基本」に移しました。", studyDecks:"学習する単語帳：", deckOf:"単語帳",
-  photoTitle:"写真から追加", photoHelp:"本や画面を撮ると、端末の中で文字を読み取ります（AIサービスには送りません）。読み取った単語から覚えたいものを選んでください。", photoPick:"写真を撮る・選ぶ", camBtn:"📷 連写で撮る", riskTitle:"データを守ろう", riskLocal:"単語や記録がこの端末のブラウザの中だけにあります。ブラウザのデータ削除・機種変更・故障で消えてしまいます。",
+  photoTitle:"写真から追加", photoHelp:"本や画面を撮ると、端末の中で文字を読み取ります（AIサービスには送りません）。読み取った単語から覚えたいものを選んでください。初回だけ文字認識エンジン（約6MB）をダウンロードします。", photoPick:"写真を撮る・選ぶ", camBtn:"📷 連写で撮る", riskTitle:"データを守ろう", riskLocal:"単語や記録がこの端末のブラウザの中だけにあります。ブラウザのデータ削除・機種変更・故障で消えてしまいます。",
   riskIos:"iPhone の Safari では、7日間このサイトを開かないとデータが自動で消されることがあります。", riskStale:(d)=>`同期が${d}日間うまくいっていません。この端末の新しい記録はまだ保存先に送られていません。`, riskSave:"保存に失敗しています（容量不足）。このままだと今の記録が消えます。",
   riskWhy:"識別コード（例: ABCD-1234）を作ると、記録がネットにも保存されます。消えても、別のスマホやPCでも、コードを入れればそのまま続きから。メールも名前もいりません。",
   riskMake:"識別コードを作る（10秒）", riskLater:"あとで", riskOpen:"同期の設定を開く", riskMade:c=>`できました！ あなたのコード: ${c}`, riskKeep:"このコードはスクショかメモで残してね。これがあれば復元できます。", riskCopy:"コードをコピー",
@@ -1644,7 +1644,7 @@ ko: {
   setSign:"팻말 냥이 지나가는 간격 (펫 화면)", signOff:"안 나옴", sign30:"30초마다", sign60:"1분마다", sign180:"3분마다", sign600:"10분마다",
   meaningAlts:"뜻 후보:", sideStreak:"일 연속 학습", sideWeek:"앞으로 7일", sideLadder:"복습 사다리", syncTitle:"기기 간 동기화", syncNotReady:"동기화 서버를 준비 중이에요. 곧 쓸 수 있어요.", syncHelp:"동기화 코드를 만들면 다른 기기에서도 같은 단어와 진도로 이어서 할 수 있어요. 이메일이나 이름은 필요 없어요.", syncStart:"동기화 시작 (코드 만들기)", syncHaveCode:"다른 기기에서 만든 코드가 있다면", syncJoin:"이 코드로 연결", syncBadCode:"코드는 영문·숫자 8자예요 (예: K7P2-QX9M).", syncWorking:"연결하는 중…", syncNotFound:"이 코드를 찾지 못했어요. 다시 확인해 주세요.", syncErr:"동기화하지 못했어요. 인터넷 연결을 확인하고 잠시 뒤 다시 해 주세요.", syncStarted:"동기화를 시작했어요. 코드를 메모해 두세요.", syncJoined:"연결됐어요! 두 기기의 단어를 합쳤어요.", syncOnHelp:"이 코드를 다른 기기에 입력하면 같은 단어장으로 이어서 할 수 있어요. 바뀐 내용은 자동으로 동기화돼요. 코드는 비밀번호 대신이니 남에게 알려 주지 마세요.", syncYourCode:"동기화 코드", syncBusy:"동기화하는 중…", syncLast:t0=>`마지막 동기화: ${t0}`, syncNowBtn:"지금 동기화", syncOff:"이 기기 동기화 끄기", syncOffConfirm:"한 번 더 누르면 해제 (단어는 이 기기에 남아요)", syncCopied:"코드를 복사했어요.", grad:"졸업", gradTitle:"이미 완벽하게 외운 단어를 매일 복습에서 뺍니다", gradAsk:w=>`"${w}"은(는) 이제 완벽해? 졸업시킬까?`, gradSafe:"졸업한 단어는 ‘단어장 › 졸업’에 들어갈 뿐이라 언제든 다시 살릴 수 있어요. 안심해!", gradCancel:"계속할래", gradDo:"졸업시키기", gradDone:w=>`"${w}" 졸업! 단어장에서 언제든 다시 살릴 수 있어요.`, revive:"다시 살리기", revived:w=>`"${w}"을(를) 다시 살렸어요. 오늘 복습에 들어갑니다.`, home:"홈", pausedToast:"여기까지 저장했어요. ‘이어서 하기’로 다시 시작할 수 있어요.", setOrder:"새 단어를 내는 순서", orderAdded:"추가한 순서", orderEasy:"자주 쓰는 단어부터", orderHelp:"어느 쪽이든 서로의 예문에 나오는 단어나 지금 외우는 단어와 이어진 단어는 묶어서 먼저 냅니다.", todayNewList:"오늘의 새 단어:", linkedHint:"🔗 는 예문으로 이어진 단어예요. 같이 외우면 효율적이에요.", levelsFreq:["기본","자주 씀","중급","어려움"], meanRefetch:"뜻 후보 다시 가져오기", uiLangTitle:"화면 언어", learnLangTitle:"학습 언어", deckDefault:"기본", addTo:"추가할 단어장", newDeck:"＋ 새 단어장…", deckNamePh:"단어장 이름 (예: 여행, 비즈니스)", create:"만들기", deckCreated:n=>`"${n}" 단어장을 만들었어요.`,
   decksTitle:"단어장", decksHelp:"체크한 단어장만 오늘 학습에 나와요. 범위를 좁히면 더 잘 외워집니다.", deckWords:n=>`${n}개`, deckDelete:"삭제", deckDeleteConfirm:"한 번 더 누르면 삭제 (단어는 ‘기본’으로 이동)", deckDeleted:"단어장을 지우고 단어는 ‘기본’으로 옮겼어요.", studyDecks:"학습할 단어장:", deckOf:"단어장",
-  photoTitle:"사진으로 추가", photoHelp:"책이나 화면을 찍으면 기기 안에서 글자를 읽어요 (AI 서비스로 보내지 않아요). 읽힌 단어 중 외울 단어를 골라 주세요.", photoPick:"사진 찍기·고르기", camBtn:"📷 연속으로 찍기", riskTitle:"데이터를 지키자", riskLocal:"단어와 기록이 이 기기의 브라우저 안에만 있어요. 브라우저 데이터 삭제·기기 변경·고장 때 사라져요.",
+  photoTitle:"사진으로 추가", photoHelp:"책이나 화면을 찍으면 기기 안에서 글자를 읽어요 (AI 서비스로 보내지 않아요). 읽힌 단어 중 외울 단어를 골라 주세요. 처음 한 번은 글자 인식 엔진 약 6MB를 받아요.", photoPick:"사진 찍기·고르기", camBtn:"📷 연속으로 찍기", riskTitle:"데이터를 지키자", riskLocal:"단어와 기록이 이 기기의 브라우저 안에만 있어요. 브라우저 데이터 삭제·기기 변경·고장 때 사라져요.",
   riskIos:"iPhone Safari에서는 이 사이트를 7일 동안 안 열면 데이터가 자동으로 지워질 수 있어요.", riskStale:(d)=>`동기화가 ${d}일째 안 되고 있어요. 이 기기의 새 기록이 아직 저장되지 않았어요.`, riskSave:"저장에 실패하고 있어요 (용량 부족). 이대로면 지금 기록이 사라져요.",
   riskWhy:"식별 코드(예: ABCD-1234)를 만들면 기록이 인터넷에도 저장돼요. 사라져도, 다른 폰이나 PC에서도 코드만 넣으면 그대로 이어서 할 수 있어요. 이메일도 이름도 필요 없어요.",
   riskMake:"식별 코드 만들기 (10초)", riskLater:"나중에", riskOpen:"동기화 설정 열기", riskMade:c=>`완료! 당신의 코드: ${c}`, riskKeep:"이 코드는 캡처나 메모로 남겨 두세요. 이게 있으면 복구할 수 있어요.", riskCopy:"코드 복사",
@@ -1733,7 +1733,7 @@ en: {
   setSign:"How often the sign-holding cat walks by (pet screen)", signOff:"Never", sign30:"Every 30 sec", sign60:"Every minute", sign180:"Every 3 min", sign600:"Every 10 min",
   meaningAlts:"Other meanings:", sideStreak:"-day streak", sideWeek:"Next 7 days", sideLadder:"Review ladder", syncTitle:"Sync between devices", syncNotReady:"The sync server is being set up. Coming soon.", syncHelp:"Create a sync code to continue with the same words and progress on another device. No email or name needed.", syncStart:"Start sync (create a code)", syncHaveCode:"Have a code from another device?", syncJoin:"Connect with this code", syncBadCode:"Codes are 8 letters/numbers (e.g. K7P2-QX9M).", syncWorking:"Connecting…", syncNotFound:"Couldn't find that code. Please check it again.", syncErr:"Couldn't sync. Check your connection and try again in a moment.", syncStarted:"Sync started. Write down your code.", syncJoined:"Connected! Words from both devices were merged.", syncOnHelp:"Enter this code on another device to continue with the same word lists. Changes sync automatically. The code works like a password, so don't share it.", syncYourCode:"Sync code", syncBusy:"Syncing…", syncLast:t0=>`Last synced: ${t0}`, syncNowBtn:"Sync now", syncOff:"Turn off sync on this device", syncOffConfirm:"Tap again to turn off (words stay on this device)", syncCopied:"Code copied.", grad:"Graduate", gradTitle:"Remove a word you know perfectly from daily reviews", gradAsk:w=>`Do you know "${w}" perfectly now? Graduate it?`, gradSafe:"Graduated words just move to Word lists › Graduated, and you can bring them back anytime. No worries!", gradCancel:"Keep studying", gradDo:"Graduate", gradDone:w=>`"${w}" graduated! You can bring it back from your word list anytime.`, revive:"Bring back", revived:w=>`"${w}" is back. It's in today's reviews.`, home:"Home", pausedToast:"Saved up to here. Pick it up again with ‘Continue’.", setOrder:"Order of new words", orderAdded:"Order added", orderEasy:"Most common first", orderHelp:"Either way, words that appear in each other's examples or connect to words you're learning come together first.", todayNewList:"Today's new words:", linkedHint:"🔗 marks words linked through examples. Learning them together is efficient.", levelsFreq:["Basic","Common","Intermediate","Hard"], meanRefetch:"Fetch meanings again", uiLangTitle:"Display language", learnLangTitle:"Learning language", deckDefault:"Default", addTo:"Add to list", newDeck:"＋ New list…", deckNamePh:"List name (e.g. Travel, Business)", create:"Create", deckCreated:n=>`Created the "${n}" list.`,
   decksTitle:"Word lists", decksHelp:"Only checked lists appear in today's study. A narrower range sticks better.", deckWords:n=>`${n} words`, deckDelete:"Delete", deckDeleteConfirm:"Tap again to delete (words move to “Default”)", deckDeleted:"List deleted; its words moved to “Default”.", studyDecks:"Lists to study:", deckOf:"List",
-  photoTitle:"Add from a photo", photoHelp:"Snap a book or screen and the text is read on your device (nothing is sent to an AI service). Then pick the words you want to learn.", photoPick:"Take or choose a photo", camBtn:"📷 Snap several", riskTitle:"Protect your data", riskLocal:"Your words and progress live only in this device's browser. They disappear if browser data is cleared or the device is changed or broken.",
+  photoTitle:"Add from a photo", photoHelp:"Snap a book or screen and the text is read on your device (nothing is sent to an AI service). Then pick the words you want to learn. The first time, the text reader (about 6 MB) is downloaded once.", photoPick:"Take or choose a photo", camBtn:"📷 Snap several", riskTitle:"Protect your data", riskLocal:"Your words and progress live only in this device's browser. They disappear if browser data is cleared or the device is changed or broken.",
   riskIos:"On iPhone Safari, data can be deleted automatically if you don't open this site for 7 days.", riskStale:(d)=>`Sync hasn't worked for ${d} days. New progress on this device isn't saved yet.`, riskSave:"Saving is failing (storage full). Your current progress may be lost.",
   riskWhy:"Create an ID code (e.g. ABCD-1234) and your progress is saved online too. If it's lost, or on another phone or PC, just enter the code to continue. No email or name needed.",
   riskMake:"Create an ID code (10 sec)", riskLater:"Later", riskOpen:"Open sync settings", riskMade:c=>`Done! Your code: ${c}`, riskKeep:"Screenshot or write down this code. With it you can recover your progress.", riskCopy:"Copy code",
@@ -2008,11 +2008,89 @@ async function tatoebaRaw(word){
     return { id: r.id, text: r.text, tr: own ? own.text : "", en: en ? en.text : "", form, score, audio };
   }).filter(x => x.form || !/[぀-ヿ一-龯가-힣]/.test(word)).sort((a,b) => a.score - b.score);
 }
+/* ════════ 스페인어 도우미 (12-05 직접 입력 점검 P1·P2·P8·P12) ════════
+   직접 넣은 단어의 뜻은 우리 단어장(es-a1~c1, 6,255개)을 먼저 쓰고, 활용형은 동사 활용표(data/verbs_es.json 117개)와 어미 규칙으로 원형을 찾는다.
+   둘 다 처음 쓸 때 한 번만 받는다. 번역 서비스는 단어장에 없을 때만 쓴다. */
+/* 단어장에 없는 기본 인사·맞장구(직접 입력에서 자주 들어옴). [단어, 한국어, 일본어, 영어] */
+const ES_EXTRA = [["hola", "안녕, 안녕하세요", "こんにちは、やあ", "hello"], ["gracias", "고마워요, 감사합니다", "ありがとう", "thank you"], ["por favor", "부탁해요, 제발", "お願いします", "please"],
+  ["de nada", "천만에요", "どういたしまして", "you're welcome"], ["lo siento", "미안해요", "ごめんなさい", "I'm sorry"], ["perdona", "실례해요, 미안해", "すみません、ごめん", "excuse me, sorry"],
+  ["buenos días", "좋은 아침이에요, 안녕하세요", "おはよう", "good morning"], ["buenas tardes", "안녕하세요 (오후)", "こんにちは (午後)", "good afternoon"], ["buenas noches", "안녕하세요 (밤), 잘 자요", "こんばんは、おやすみ", "good evening, good night"],
+  ["hasta luego", "또 봐요", "またね", "see you"], ["qué tal", "어때?, 잘 지내?", "どう？、元気？", "how's it going"], ["vale", "좋아, 알았어 (스페인)", "OK、了解 (スペイン)", "OK (Spain)"],
+  ["oye", "저기, 있잖아", "ねえ、ちょっと", "hey, listen"], ["venga", "자, 어서, 좋아", "さあ、よし", "come on, OK"], ["vamos", "가자, 자", "行こう、さあ", "let's go"], ["ojalá", "~하면 좋겠다", "～だといいな", "hopefully, I hope"],
+  ["guay", "멋진, 좋은 (스페인 구어)", "いいね、かっこいい (スペイン口語)", "cool (Spain)"], ["sobremesa", "식사 뒤에 둘러앉아 나누는 이야기", "食後のおしゃべり", "after-meal chat"]];
+let ESD = null, ESD_P = null;
+const ES_LV = ["a1", "a2", "b1", "b2", "c1"];
+function esDict(){
+  if(ESD) return Promise.resolve(ESD); if(ESD_P) return ESD_P;
+  ESD_P = (async () => {
+    const W = new Map(), A = new Map(), F = new Map(), V = new Map();
+    const files = await Promise.all(ES_LV.map(l => presetData("es-" + l).catch(() => null)));
+    if(!files.some(Boolean)) throw new Error("esd");
+    ES_EXTRA.forEach(([w, ko, ja, en]) => { W.set(w, { w, ko, ja, en, lv: "a1" }); const a = stripAcc(w); if(a !== w) (A.get(a) || A.set(a, []).get(a)).push(w); });
+    files.forEach((d, i) => ((d && d.items) || []).forEach(it => { const w = String(it[0] || "").trim(), k = w.toLowerCase(); if(!k || W.has(k)) return;
+      W.set(k, { w, ko: it[1] || "", ja: it[2] || "", lv: ES_LV[i] }); const a = stripAcc(k); if(a !== k) (A.get(a) || A.set(a, []).get(a)).push(w); }));
+    try{ const r = await fetch("data/verbs_es.json"); if(r.ok) (await r.json()).forEach(v => { V.set(v.v, v);
+      Object.entries(v.f || {}).forEach(([tn, fs]) => (Array.isArray(fs) ? fs : [fs]).forEach((f, p) => { f = String(f || "").toLowerCase(); if(f && !F.has(f)) F.set(f, { inf: v.v, t: tn, p: Array.isArray(fs) ? p : -1 }); })); }); }catch(e){}
+    ESD = { W, A, F, V }; return ESD;
+  })().catch(e => { ESD_P = null; throw e; });
+  return ESD_P;
+}
+const ES_TN = { pres: ["현재형", "現在形", "present"], pret: ["점과거형", "点過去形", "preterite"], impf: ["선과거형", "線過去形", "imperfect"], fut: ["미래형", "未来形", "future"],
+  cond: ["가능법", "過去未来形", "conditional"], subj: ["접속법 현재형", "接続法現在形", "present subjunctive"], part: ["과거분사", "過去分詞", "past participle"], ger: ["현재분사", "現在分詞", "gerund"], pl: ["복수형", "複数形", "plural"], fem: ["여성형", "女性形", "feminine"], cl: ["대명사가 붙은 형태", "代名詞つきの形", "form with a pronoun"] };
+const ES_PN = ["yo", "tú", "él/ella/usted", "nosotros", "vosotros", "ellos/ustedes"];
+const esTenseTxt = h => { if(!h) return ""; const i = EN() ? 2 : S.meta.settings.ui === "ko" ? 0 : 1; const tn = (ES_TN[h.t] || [])[i] || ""; return tn + (h.p >= 0 && h.p < 6 ? ` (${ES_PN[h.p]})` : ""); };
+/* 규칙으로 원형 찾기: [어미, 붙일 것들, 시제, 인칭]. 단어장에 있는 원형만 받는다 */
+const ES_RULES = [
+  ...[["é", 0], ["ás", 1], ["á", 2], ["emos", 3], ["éis", 4], ["án", 5]].map(([e, p]) => [e, [""], "fut", p, /(ar|er|ir)$/]),
+  ...[["ía", 0], ["ías", 1], ["íamos", 3], ["íais", 4], ["ían", 5]].map(([e, p]) => [e, [""], "cond", p, /(ar|er|ir)$/]),
+  ...[["é", 0], ["aste", 1], ["ó", 2], ["amos", 3], ["asteis", 4], ["aron", 5]].map(([e, p]) => [e, ["ar"], "pret", p]),
+  ...[["í", 0], ["iste", 1], ["ió", 2], ["imos", 3], ["isteis", 4], ["ieron", 5]].map(([e, p]) => [e, ["er", "ir"], "pret", p]),
+  ...[["aba", 0], ["abas", 1], ["ábamos", 3], ["abais", 4], ["aban", 5]].map(([e, p]) => [e, ["ar"], "impf", p]),
+  ...[["ía", 0], ["ías", 1], ["íamos", 3], ["íais", 4], ["ían", 5]].map(([e, p]) => [e, ["er", "ir"], "impf", p]),
+  ...[["o", 0], ["as", 1], ["a", 2], ["amos", 3], ["áis", 4], ["an", 5]].map(([e, p]) => [e, ["ar"], "pres", p]),
+  ...[["es", 1], ["e", 2], ["emos", 3], ["éis", 4], ["en", 5]].map(([e, p]) => [e, ["er", "ir"], "pres", p]), ["o", ["er", "ir"], "pres", 0], ["imos", ["ir"], "pres", 3], ["ís", ["ir"], "pres", 4],
+  ["ando", ["ar"], "ger", -1], ["iendo", ["er", "ir"], "ger", -1], ["yendo", ["er", "ir"], "ger", -1],
+  ...["ado", "ada", "ados", "adas"].map(e => [e, ["ar"], "part", -1]), ...["ido", "ida", "idos", "idas"].map(e => [e, ["er", "ir"], "part", -1]),
+  ["es", [""], "pl", -1], ["s", [""], "pl", -1], ["ces", ["z"], "pl", -1], ["as", ["o"], "fem", -1], ["a", ["o"], "fem", -1], ["os", ["o"], "pl", -1]
+];
+const ES_SP = s => [s, s.replace(/qu$/, "c"), s.replace(/gu$/, "g"), s.replace(/c$/, "z"), s.replace(/j$/, "g")];   // busqué→buscar, llegué→llegar, empecé→empezar
+function esInfo(D, word){
+  const k = searchTerm(word).toLowerCase().replace(/^[¿¡]+|[?!.,;:]+$/g, "").trim(); if(!k || !D) return null;
+  const ent = w => D.W.get(w) || (D.V.get(w) ? { w, ko: D.V.get(w).m.ko, ja: D.V.get(w).m.ja, en: D.V.get(w).m.en, lv: "" } : null);
+  if(D.W.has(k)) return { e: D.W.get(k), base: null, how: null, fix: null, verb: D.V.has(k) ? k : null };
+  const f = D.F.get(k); if(f) return { e: ent(f.inf), base: f.inf, how: f, fix: null, verb: f.inf };
+  if(stripAcc(k) === k){ const acc = D.A.get(k); if(acc && acc.length === 1) return { e: D.W.get(acc[0].toLowerCase()), base: null, how: null, fix: acc[0], verb: D.V.has(acc[0].toLowerCase()) ? acc[0].toLowerCase() : null }; }
+  // 대명사가 붙은 원형(levantarse·decirlo·dármelo)
+  const cl = k.match(/^(.+?(?:ar|er|ir|ár|ér|ír))(se|me|te|nos|os|lo|la|le|los|las|les)+$/);
+  if(cl){ const b = stripAcc(cl[1]); if(ent(b)) return { e: ent(b), base: b, how: { t: "cl", p: -1 }, fix: null, verb: D.V.has(b) ? b : null }; }
+  if(k.length < 3 || /\s/.test(k)) return null;
+  for(const [e, adds, tn, p, need] of ES_RULES){ if(!k.endsWith(e) || k.length - e.length < 2) continue; const st = k.slice(0, -e.length);
+    if(need && !need.test(st)) continue;
+    for(const s of ES_SP(st)) for(const a of adds){ const b = s + a; if(b !== k && ent(b) && (tn === "pl" || tn === "fem" || /(ar|er|ir)$/.test(b))) return { e: ent(b), base: b, how: { t: tn, p }, fix: null, verb: D.V.has(b) ? b : null }; } }
+  return null;
+}
+const esMean = e => { if(!e) return ""; const u = S.meta.settings.ui; return u === "ko" ? e.ko : u === "ja" ? e.ja : (e.en || ""); };
+/* 번역 서비스가 준 「단어 뜻」 거르기: 문장(마침표로 끝남), 로마자·깨진 글자, 짝 안 맞는 괄호, 너무 긴 것 */
+function meanOkTr(s, to){
+  s = String(s || "").replace(/﻿/g, "").trim(); if(!s) return "";
+  if(/[À-ÿ][\u0080-¿]/.test(s) || /ì|ë|ê°/.test(s)) return "";
+  if((to === "ko" || to === "ja") && /[A-Za-z]{3,}/.test(s)) return "";
+  if((s.match(/\(/g) || []).length !== (s.match(/\)/g) || []).length) return "";
+  if(/[.。!！]$/.test(s) && /\s/.test(s)) return "";
+  if(s.length > 30) return "";
+  return s;
+}
+const esVerbBtn = v => v ? `<button type="button" class="btn sm" data-vbgo="${esc(v)}">⚔️ ${esc(EN() ? `Practice “${v}” in Verb Smash` : S.meta.settings.ui === "ko" ? `${v} 활용을 동사 뿌수기로 연습` : `${v} の活用を動詞つぶしで練習`)}</button>` : "";
+function esVerbBind(root){ (root || document).querySelectorAll("[data-vbgo]").forEach(b => b.onclick = () => vbOpen({ verb: b.dataset.vbgo })); }
 async function lookup(word, mean){
-  const [m, c, w] = await Promise.allSettled([ translate(searchTerm(word), L().mm), tatoebaRaw(word), wiktionary(searchTerm(word)) ]);
-  const meaning = m.status === "fulfilled" ? m.value : "";
+  let es = null;
+  if(S.meta.settings.lang === "es"){ try{ es = esInfo(await esDict(), word); }catch(e){} }
+  const own = es ? esMean(es.e) : "", q = es && (es.base || es.fix) ? (es.base || es.fix) : searchTerm(word);   // 활용형·악센트 빠진 입력은 원형으로 찾는다
+  const [m, c, w] = await Promise.allSettled([ own ? Promise.resolve(own) : translate(q, L().mm), tatoebaRaw(es && es.fix ? es.fix : word), wiktionary(q) ]);
+  let meaning = m.status === "fulfilled" ? m.value : "";
+  if(!own && meaning){ const to = U().mm; meaning = meanOkTr(meaning, to) || altsFor(q, L().mm).map(a => meanOkTr(a, to)).find(Boolean) || ""; }
   return {
-    meaning,
+    meaning, own: !!own, es,
     meaningErr: m.status === "rejected" ? String(m.reason && m.reason.message || "") : "",
     cands: c.status === "fulfilled" ? exFit(c.value, mean || meaning, word).slice(0, 6) : [], candsErr: c.status === "rejected",
     wikt: w.status === "fulfilled" ? w.value : []
@@ -2137,10 +2215,17 @@ function siblings(c){
 }
 function highlight(c){ const p = clozeParts(c); return p ? tokHTML(c.example, p.before.length, p.before.length + p.answer.length, c.lang) : tokHTML(c.example, null, null, c.lang); }
 function hlText(text, form){ if(!form) return esc(text); const i = stripAcc(text.toLowerCase()).indexOf(stripAcc(form.toLowerCase())); if(i < 0) return esc(text); return esc(text.slice(0,i)) + "<mark>" + esc(text.slice(i, i+form.length)) + "</mark>" + esc(text.slice(i+form.length)); }
+/* 정답에 붙은 문법 표시(tener que + inf, + subj)는 답에서 뺀다 · 관사(el perro ↔ perro)는 있든 없든 같은 답 (12-05 P6·P10) */
+const gramCut = s => String(s || "").replace(/\s*[(（]?\s*\+\s*[^)）]*[)）]?\s*$/, "").trim();
+const artCut = s => { const a = L().articles; return a ? s.replace(a, "").trim() : s; };
+/* 12-05 P8: ñ를 n으로 써서 틀렸을 때(ano ↔ año) 한 줄 안내 */
+function enyeHint(v, target){ const a = stripAcc(norm(v)), b = stripAcc(norm(gramCut(target) || target)); if(!a || a === b || !/ñ/.test(b) || a !== b.replace(/ñ/g, "n")) return "";
+  return `<span class="fb-note">${esc(EN() ? "So close! ñ and n are different letters: año (year) is not the same word as ano." : S.meta.settings.ui === "ko" ? "아깝네요! ñ와 n은 다른 글자예요. año는 해(년), ano는 전혀 다른 말이에요." : "おしい！ ñ と n は別の文字です。año は「年」、ano はまったく別の言葉です。")}</span>`; }
 function check(input, target){
-  const a = norm(input), b = norm(target);
+  let a = norm(input), b = norm(gramCut(target) || target);
   if(!a) return "no"; if(a === b) return "ok";
-  if(stripAcc(a) === stripAcc(b)) return S.meta.settings.strictAccent ? "no" : "accent";
+  if(artCut(a) && artCut(a) === artCut(b)) return "ok";
+  if(stripAcc(a) === stripAcc(b) || (artCut(a) && stripAcc(artCut(a)) === stripAcc(artCut(b)))) return S.meta.settings.strictAccent ? "no" : "accent";
   if(/[ぁ-ヶ]/.test(a) && toHira(a) === toHira(b)) return "ok";
   return "no";
 }
@@ -3344,7 +3429,7 @@ function askTyped(c, mode, promptHTML, target, isGuess){
     // 不正解：答えを見せて、書き写してから次へ（書かずに進むこともできる）
     phase = "copy";
     fillBlank(false);
-    const sl = !isGuess && Math.random() < .3 ? slangPick() : null; $("#fb").innerHTML = `<div class="feedback ${isGuess ? "meh" : "no"}">${fbh(isGuess ? "st_default" : "st_surprised", isGuess ? x.guessWrong : (sl ? `…${esc(sl)}. ` : "") + x.wrong)}${answerBlock()}<span class="fb-note"><b>${x.copyPrompt}</b>${isGuess ? "" : " " + x.retryLater}</span>${isGuess ? "" : kanjiSib(c)}</div>`; showFb(); if(!isGuess) ansFx(false);
+    const sl = !isGuess && Math.random() < .3 ? slangPick() : null; $("#fb").innerHTML = `<div class="feedback ${isGuess ? "meh" : "no"}">${fbh(isGuess ? "st_default" : "st_surprised", isGuess ? x.guessWrong : (sl ? `…${esc(sl)}. ` : "") + x.wrong)}${answerBlock()}<span class="fb-note"><b>${x.copyPrompt}</b>${isGuess ? "" : " " + x.retryLater}</span>${isGuess ? "" : kanjiSib(c)}${enyeHint(input.value, target)}</div>`; showFb(); if(!isGuess) ansFx(false);
     input.value = ""; input.classList.add("miss"); input.placeholder = x.copyPh; input.focus({ preventScroll: true });
     $("#acts").innerHTML = `${listenBtn(target)}<span class="grow"></span><button class="btn ghost" type="button" id="skipCopy">${x.skipCopy}</button>`;
     bindSay(box);
@@ -3691,7 +3776,8 @@ function renderItem0(c, mode){
 }
 
 /* ───────── 単語の追加 ───────── */
-const findDup = word => cardsHere().find(c => norm(c.word) === norm(word));
+const dupKey = w => norm(searchTerm(gramCut(w) || w));   // la casa = casa (관사·문법 표시 무시)
+const findDup = word => { const k = dupKey(word); return cardsHere().find(c => dupKey(c.word) === k); };
 let PICK = null;
 function candList(cands){ return `<div class="cands">` + cands.map((cd, i) => `<button type="button" class="cand" aria-pressed="false" data-i="${i}"><span>${hlText(cd.text, cd.form)}</span><span class="tr" data-tr="${i}">${esc(cd.tr || "")}</span></button>`).join("") + `</div>`; }
 async function runFind(){
@@ -3704,8 +3790,9 @@ async function runFind(){
   const alts = altsFor(searchTerm(word), L().mm);
   const altHTML = alts.length > 1 ? `<div class="chips"><span class="tiny muted" style="align-self:center">${esc(x.meaningAlts)}</span>${alts.map(a => `<button type="button" class="chiptog" data-alt="${esc(a)}" aria-pressed="${a === $("#fMeaning").value}">${esc(a)}</button>`).join("")}</div>` : "";
   const wk = r.wikt.length ? `<p class="small"><span class="muted">${x.englishGloss}</span> ${r.wikt.map(w => `<span>${esc(w.pos ? "(" + w.pos + ") " : "")}${esc(w.def)}</span>`).join(" · ")}</p>` : "";
-  box.innerHTML = altHTML + wk + (r.cands.length ? `<p class="muted small">${x.pickOne}</p>` + candList(r.cands) : `<p class="muted small">${r.candsErr ? x.candsErr : x.candsNone}</p>`);
+  box.innerHTML = esFindHTML(word, r) + altHTML + wk + (r.cands.length ? `<p class="muted small">${x.pickOne}</p>` + candList(r.cands) : `<p class="muted small">${r.candsErr ? x.candsErr : x.candsNone}</p>`);
   if(r.meaningErr === "quota") $("#findNote").textContent = x.quota;
+  esFindBind(box, r);
   box.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => { $("#fMeaning").value = b.dataset.alt; box.querySelectorAll("[data-alt]").forEach(o => o.setAttribute("aria-pressed", o === b)); });
   box.querySelectorAll(".cand").forEach(el => el.onclick = async () => {
     const cd = r.cands[+el.dataset.i];
@@ -3715,6 +3802,20 @@ async function runFind(){
     if(!cd.tr){ const tr = await trOf(cd); cd.tr = tr; if($("#fExample").value === cd.text) $("#fExampleTr").value = tr; const s = box.querySelector(`[data-tr="${el.dataset.i}"]`); if(s) s.textContent = tr; }
     speak(cd.text, { audio: cd.audio });
   });
+}
+/* 직접 입력 도우미 줄(스페인어): 악센트 고치기 · 활용형이면 원형 안내 · 동사면 동사 뿌수기 */
+function esFindHTML(word, r){
+  const es = r && r.es; if(!es) return ""; const ko = S.meta.settings.ui === "ko", out = [];
+  if(es.fix) out.push(`<p class="small">${esc(EN() ? `Did you mean “${es.fix}”? (accent missing)` : ko ? `악센트를 빼고 쓰셨나요? 바른 철자는 ${es.fix}예요.` : `アクセントが抜けていませんか？ 正しくは ${es.fix} です。`)} <button type="button" class="btn sm primary" data-esword="${esc(es.fix)}">${esc(EN() ? `Use ${es.fix}` : ko ? `${es.fix}로 고치기` : `${es.fix} に直す`)}</button></p>`);
+  if(es.base) out.push(`<p class="small">${esc(EN() ? `“${searchTerm(word)}” is the ${esTenseTxt(es.how)} of “${es.base}”.` : ko ? `${searchTerm(word)}는 ${es.base}의 ${esTenseTxt(es.how)}이에요.` : `${searchTerm(word)} は ${es.base} の${esTenseTxt(es.how)}です。`)} <button type="button" class="btn sm" data-esword="${esc(es.base)}">${esc(EN() ? `Save as ${es.base}` : ko ? `${es.base}(원형)로 저장` : `${es.base}（原形）で保存`)}</button></p>`);
+  if(r.own) out.push(`<p class="tiny muted">${esc(EN() ? "Meaning from the MEOWCA word list" : ko ? "묘카 단어장에 있는 뜻이에요" : "MEOWCA単語帳の意味です")}</p>`);
+  if(es.verb) out.push(`<p>${esVerbBtn(es.verb)}</p>`);
+  return out.length ? `<div class="esfind">${out.join("")}</div>` : "";
+}
+function esFindBind(box, r){
+  box.querySelectorAll("[data-esword]").forEach(b => b.onclick = () => { const w = b.dataset.esword, own = r.es && esMean(r.es.e);
+    $("#fWord").value = w; if(own) $("#fMeaning").value = own; b.closest("p").remove(); });
+  esVerbBind(box);
 }
 $("#btnFind").onclick = runFind;
 $("#findForm").onsubmit = e => { e.preventDefault(); runFind(); };
@@ -3728,35 +3829,50 @@ $("#btnSave").onclick = () => {
   $("#dictBox").classList.add("hidden"); $("#dictBox").innerHTML = ""; $("#btnFind").textContent = x.btnFind; $("#findNote").textContent = "";
   toast(x.saved(word)); renderAll(); $("#fWord").focus();
 };
+/* 붙여넣기 한 줄 = 「단어 = 뜻 | 예문 | 번역」. 12-05 P9·P10: 번호·글머리표 떼기, 「ventana 창문」처럼 띄어쓰기만 있어도 한글·가나가 시작되는 곳에서 나누기,
+   뜻 없이 쉼표로 늘어놓은 줄은 단어 여러 개, 「tener que + inf」의 문법 표시는 뜻 칸으로 */
+const NATIVE_CH = /[\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
 function parseBulk(text){
-  return text.split(/\n+/).map(l => l.trim()).filter(Boolean).map(line => {
+  const out = [], latin = !["ko", "ja"].includes(S.meta.settings.lang);
+  text.split(/\n+/).map(l => l.trim()).filter(Boolean).forEach(line0 => {
+    const line = line0.replace(/^(?:\(?\d{1,3}[.)]|[-–•*·・▪●○◦]|\d{1,3}\s*[-–])\s*/, "");
     const [h, ex, tr] = line.split("|").map(s => (s||"").trim());
     let word = h, meaning = ""; const m = h.match(/^(.+?)\s*(?:=|＝|\t|\s-\s|:|：)\s*(.+)$/);
     if(m){ word = m[1].trim(); meaning = m[2].trim(); }
-    return { word, meaning, example: ex||"", exampleKo: tr||"" };
-  }).filter(o => o.word);
+    else if(latin && NATIVE_CH.test(h) && !NATIVE_CH.test(h[0])){ const i = h.search(NATIVE_CH); const w = h.slice(0, i).replace(/[\s,;:\-–(（]+$/, "").trim(); if(w){ word = w; meaning = h.slice(i).trim(); } }
+    else if(!ex && /[,;、]/.test(h) && !NATIVE_CH.test(h)){ const parts = h.split(/\s*[,;、]\s*/).filter(Boolean); if(parts.length > 1 && parts.every(p => p.split(/\s+/).length <= 3)){ parts.forEach(p => out.push({ word: p, meaning: "", example: "", exampleKo: "" })); return; } }
+    const g = word.match(/^(.+?)\s*[(（]?\s*(\+\s*[^)）]+)[)）]?$/); if(g){ word = g[1].trim(); meaning = (meaning ? meaning + " " : "") + "(" + g[2].replace(/\s+/g, " ") + ")"; }
+    out.push({ word, meaning, example: ex||"", exampleKo: tr||"" });
+  });
+  return out.filter(o => o.word);
 }
 async function addMany(rows, note, b, fill){
   const x = t(); const added = []; let dup = 0;
-  rows.forEach(r => { if(findDup(r.word) || added.some(a => norm(a.word) === norm(r.word))){ dup++; return; } const c = newCard(Object.assign(r, { form: r.form || findForm(r.example, r.word) })); added.push(c); saveCard(c); });
+  rows.forEach(r => { if(findDup(r.word) || added.some(a => dupKey(a.word) === dupKey(r.word))){ dup++; return; } const c = newCard(Object.assign(r, { form: r.form || findForm(r.example, r.word) })); added.push(c); saveCard(c); });
   renderAll();
   note.textContent = x.bulkAdded(added.length, dup);
   if(!fill) return added;
   const need = added.filter(c => !c.meaning || !c.example); if(!need.length) return added;
-  b.disabled = true; let filled = 0, quota = false;
+  b.disabled = true; let filled = 0, quota = false; const verbs = [];
   for(let i = 0; i < need.length; i++){
     note.textContent = x.bulkFilling(added.length, i+1, need.length);
     const c = S.cards[need[i].id]; if(!c) continue;
     try{
       const r = await lookup(c.word, c.meaning);
-      if(!c.meaning && r.meaning) c.meaning = r.meaning;
+      if(r.es && r.es.fix && !findDup(r.es.fix)) c.word = r.es.fix;   // 악센트 빠진 입력(lapiz → lápiz)
+      if(!c.meaning && r.meaning) c.meaning = r.meaning + (r.own && r.es && r.es.base ? ` (${r.es.base} ${esTenseTxt(r.es.how)})` : "");
+      if(r.own && c.meaning) c.mOk = 1;
+      if(!c.meaning) c.lazy = 1;   // 오프라인·번역 한도: 학습을 시작할 때 다시 채운다
+      if(r.es && r.es.verb && !verbs.includes(r.es.verb)) verbs.push(r.es.verb);
       if(r.meaningErr === "quota") quota = true;
       if(!c.example && r.cands.length){ const cd = r.cands[0]; c.example = cd.text; c.form = cd.form; c.src = cd.id; c.audio = cd.audio || null; try{ c.exampleKo = await trOf(cd); }catch(e){} }
       saveCard(c); filled++;
     }catch(e){}
     await sleep(400);
   }
-  b.disabled = false; note.textContent = x.bulkDone(added.length, filled, quota); renderAll();
+  b.disabled = false; note.textContent = x.bulkDone(added.length, filled, quota) + (!quota && need.some(n => S.cards[n.id] && S.cards[n.id].lazy && !S.cards[n.id].meaning) ? " " + (EN() ? "Meanings that couldn't be found yet will be filled in when you start studying." : S.meta.settings.ui === "ko" ? "아직 못 찾은 뜻은 공부를 시작할 때 다시 채울게요." : "まだ見つからない意味は、学習を始めるときにもう一度探します。") : "");
+  if(verbs.length && S.meta.settings.lang === "es"){ note.insertAdjacentHTML("beforeend", " " + esVerbBtn(verbs[0])); esVerbBind(note); }
+  renderAll();
   return added;
 }
 $("#btnBulk").onclick = async () => {
@@ -4118,15 +4234,20 @@ function wordsFromText(text){
       元の文とのコサイン類似度は √(1 − wᵢ²/Σw²)。よって意味の変化 = 1 − √(1 − wᵢ²/Σw²)（モデル不要・厳密）
    ③ つながり: 文の中で一緒に出る語のグラフで TextRank（多くの語とつながる中心語ほど高い）
    優先度 = ① × (0.45 + 0.35×② + 0.2×③) × 写真の中の登場回数ボーナス。登録済みは除外 */
-function sentencesOf(text){ return text.replace(/\s+/g, " ").replace(/([.!?。！？;:])\s+/g, "$1\n").split(/\n|[¡¿]/).map(x => x.trim()).filter(x => x.length > 1); }
+function sentencesOf(text){ return text.replace(/\s+/g, " ").replace(/([.!?。！？;:])\s+/g, "$1\n").replace(/\s*([¡¿])/g, "\n$1").split(/\n/).map(x => x.replace(/^[—–-]+\s*/, "").trim()).filter(x => x.replace(/[¡¿]/g, "").length > 1); }   // 12-05 P7: ¿¡는 문장 앞에 그대로 둔다
 async function scoreOcrWords(text){
   const lang = S.meta.settings.lang, stop = new Set((STOP[lang] || "").split(" "));
   const m = await freqMap(lang).catch(() => null);
+  const D = lang === "es" ? await esDict().catch(() => null) : null;   // 12-05: 우리 단어장으로 원형·난이도
+  let ACC = null; const accFix = k => { if(!m || m.has(k)) return k; if(!ACC){ ACC = new Map(); m.forEach((r, w) => { const a = stripAcc(w); if(a !== w && !ACC.has(a)) ACC.set(a, w); }); } return ACC.get(k) || k; };   // pinguino → pingüino
+  const known1 = w => (m && (m.has(w) || accFix(w) !== w)) || (D && D.W.has(w));
   // 写真の背景が読み取りゴミになった行を捨てる: 行の中で「ちゃんとした単語」の割合が低い行は使わない
   const okTok = w => /^[\p{L}][\p{L}\p{M}'’\-]*[.,;:!?»”"]?$/u.test(w);
   text = text.split(/\n/).filter(line => { const tk = line.trim().split(/\s+/).filter(Boolean); if(!tk.length) return true;
-    const good = tk.filter(w => okTok(w) && w.replace(/[^\p{L}]/gu, "").length >= 2), known = m ? good.filter(w => m.has(w.replace(/[^\p{L}\p{M}'’\-]/gu, "").toLowerCase())).length : good.length;
-    const q = good.length / tk.length, kq = good.length ? known / good.length : 0; return good.length >= 2 && q >= .7 && kq >= .6; }).join("\n");
+    const good = tk.filter(w => okTok(w) && w.replace(/[^\p{L}]/gu, "").length >= 2), known = (m || D) ? good.filter(w => known1(w.replace(/[^\p{L}\p{M}'’\-]/gu, "").toLowerCase())).length : good.length;
+    const q = good.length / tk.length, kq = good.length ? known / good.length : 0;
+    return (good.length >= 2 && q >= .7 && kq >= .6) || (tk.length <= 3 && known >= 1 && q >= .5 && kq >= .5); }).join("\n");   // 12-05 P3: 한 줄 한 단어 목록도 살림
+  const rawLines = text.split(/\n/).map(l => l.replace(/\s+/g, " ").replace(/^[—–-]+\s*/, "").trim()).filter(Boolean);
   // 文の途中で大文字で始まる語（固有名詞らしい）
   const proper = new Set(), lowSeen = new Set();
   sentencesOf(text).forEach(sn => (sn.match(/[\p{L}][\p{L}\p{M}'’\-]*/gu) || []).forEach((w, i) => { if(/^\p{Ll}/u.test(w)) lowSeen.add(w.toLowerCase()); else if(i > 0 && /^\p{Lu}\p{Ll}/u.test(w)) proper.add(w.toLowerCase()); }));
@@ -4136,7 +4257,9 @@ async function scoreOcrWords(text){
   // 活用形 → 辞書形（頻度表に載っていて、元の形より順位が上の候補だけ採用）
   const ENDS = ["aríamos","eríamos","iríamos","ábamos","íamos","asteis","isteis","aremos","eremos","iremos","ieron","aron","aban","ió","aste","iste","ían","aba","ía","ando","iendo","ado","ido","ada","ida","amos","emos","imos","áis","éis","ará","erá","irá","an","en","as","es","a","e","o","ó","é","s"];
   const LEM = new Map();
-  const lemma = k => { if(LEM.has(k)) return LEM.get(k); let best = { w: k, r: rank0(k) };
+  const lemma = k => { if(LEM.has(k)) return LEM.get(k);
+    if(D){ const inf = esInfo(D, k); if(inf){ const w = String(inf.fix || inf.base || (inf.e && inf.e.w) || k).toLowerCase(); const b = { w, r: rank0(w) || rank0(k) }; LEM.set(k, b); return b; } }
+    k = accFix(k); let best = { w: k, r: rank0(k) };
     if(m && k.length >= 5 && /^(es|pt|it|fr)$/.test(lang)) for(const e of ENDS){ if(!k.endsWith(e) || k.length - e.length < 3) continue; const b = k.slice(0, -e.length);
       for(const inf of (e === "s" || e === "es" ? ["", "ar","er","ir"] : ["ar","er","ir","are","ere","ire","re"])){ const r = rank0(b + inf); if(r && (!best.r || r < best.r) && (best.w === k ? !rank0(k) || r < rank0(k) : true)) best = { w: b + inf, r }; } }
     LEM.set(k, best); return best; };
@@ -4157,8 +4280,10 @@ async function scoreOcrWords(text){
     const r = rank(w.word), tr = pr.get(w.word) / prMax, ab = w.abl / ablMax;
     const score = util(w.word) * (.45 + .35 * ab + .2 * tr) * (1 + Math.min(2, w.tf - 1) * .5);   // 写真に何度も出る語＝その文章の話題
     // 例文: 5〜18語で、まわりの語が多い（穴埋めで推測しやすい）文
-    const line = w.lines.slice().sort((a, b) => { const fa = a.split(" ").length, fb = b.split(" ").length; const ga = fa >= 5 && fa <= 18 ? 0 : 1, gb = fb >= 5 && fb <= 18 ? 0 : 1; return ga - gb || fb - fa; })[0];
-    const lv = !m ? "" : !r ? "?" : r < 800 ? "A" : r < 3000 ? "B1" : r < 8000 ? "B2" : "C";
+    let line = w.lines.slice().sort((a, b) => { const fa = a.split(" ").length, fb = b.split(" ").length; const ga = fa >= 5 && fa <= 18 ? 0 : 1, gb = fb >= 5 && fb <= 18 ? 0 : 1; return ga - gb || fb - fa; })[0];
+    if(line && line.split(" ").length < 4){ const rl = rawLines.find(x => x.includes(line) && x.split(" ").length >= 4 && x.split(" ").length <= 25); if(rl) line = rl; }   // 12-05 P7: 짧은 문장은 그 줄 전체를 예문으로
+    const de = D && D.W.get(w.word);
+    const lv = de ? ({ a1: "A", a2: "A", b1: "B1", b2: "B2", c1: "C" }[de.lv] || "A") : !m ? "" : !r ? "?" : r < 800 ? "A" : r < 3000 ? "B1" : r < 8000 ? "B2" : "C";
     return { word: w.word, line, score, rank: r, lv, tf: w.tf, abl: ab, tr };
   }).filter(w => !(/^\d/.test(w.word)) && !proper.has(w.word) && !(w.word.length <= 3 && !w.rank));
   out.sort((a, b) => b.score - a.score);
@@ -4172,14 +4297,47 @@ function ocrJunk(w, lang){
 }
 const ocrIgnore = () => { const ig = S.meta.ignore || (S.meta.ignore = {}); return ig[S.meta.settings.lang] || (ig[S.meta.settings.lang] = []); };
 const OCRF_DEF = { A: false, B1: true, B2: true, C: true, q: false, dup: false, q2: "" };
+/* 초급인지: 레벨 진단 결과가 A1·A2(입문·초급)이거나, 진단 없이 공부한 카드가 300개 미만 */
+function ocrBeginner(){ const lang = S.meta.settings.lang, dg = (S.meta.diag || {})[lang];
+  if(dg && (dg.rec || dg.est)) return /^(a1|a2|beg|n5|n4)$/i.test(dg.rec || "") || /A1|A2|입문|入門|초급|初級|Beginner/i.test(dg.est || "");
+  return cardsHere().filter(c => !c.isNew).length < 300; }
+/* 12-05 P4: 「단어 뜻」이 같이 적힌 단어장 사진 — 줄마다 앞쪽 외국어 단어와 뒤쪽 한국어·일본어 뜻을 쌍으로 */
+const CJK_RE = /[\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
+function ocrPairs(text){
+  const pairs = [], rest = [], lang = S.meta.settings.lang;
+  String(text || "").split(/\n/).forEach(line => { const ln = line.replace(/\s+/g, " ").trim();
+    if(["ko", "ja"].includes(lang) || !ln || !CJK_RE.test(ln)){ rest.push(line); return; }
+    const i = ln.search(CJK_RE); let w = ln.slice(0, i).replace(/^(?:\d{1,3}[.)]|[-–•*·])\s*/, "").replace(/[\s,;:\-–=(（|]+$/, "").trim();
+    let mean = ln.slice(i).replace(/[^\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff\s,~·.?!()（）、ー〜]+/g, " ").replace(/\s+/g, " ").replace(/[\s,]+$/, "").trim();
+    const toks = w.split(" ").filter(Boolean);
+    if(w && toks.length <= 4 && /^[¿¡]?[\p{L}][\p{L}\p{M}'’ ?!¿¡-]*$/u.test(w) && !CJK_RE.test(w) && /[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(mean)) pairs.push({ word: w, meaning: mean });
+    else rest.push(line); });
+  return { pairs, rest: rest.join("\n") };
+}
+function renderOcrPairs(text){
+  const box = $("#ocrBox"), host = box && box.querySelector("#ocrPairs"); if(!host) return;
+  const { pairs } = ocrPairs(text), ko = S.meta.settings.ui === "ko";
+  const fresh = pairs.filter(p => !findDup(p.word)); if(!pairs.length){ host.innerHTML = ""; return; }
+  const on = new Set(fresh.map((p, i) => i));
+  host.innerHTML = `<div class="card" style="margin:8px 0;padding:12px"><p class="small"><b>${esc(EN() ? `Word list with meanings: ${pairs.length}` : ko ? `뜻이 같이 적힌 단어 ${pairs.length}개` : `意味つきの単語 ${pairs.length}個`)}</b> <span class="muted">${esc(EN() ? "Saved with the meaning in the photo" : ko ? "사진에 적힌 뜻 그대로 저장해요" : "写真の意味のまま保存します")}</span></p>
+    <div class="chips">${fresh.map((p, i) => `<button type="button" class="chiptog" data-pr="${i}" aria-pressed="true">${esc(p.word)} <span class="tiny muted">${esc(p.meaning)}</span></button>`).join("")}</div>
+    <div class="row end"><button class="btn primary" type="button" id="ocrPairAdd">${esc(EN() ? `Add ${fresh.length}` : ko ? `${fresh.length}개 추가` : `${fresh.length}個追加`)}</button></div><p class="muted small" id="ocrPairNote" aria-live="polite"></p></div>`;
+  const btn = host.querySelector("#ocrPairAdd"), upd = () => { btn.textContent = EN() ? `Add ${on.size}` : ko ? `${on.size}개 추가` : `${on.size}個追加`; btn.disabled = !on.size; };
+  host.querySelectorAll("[data-pr]").forEach(b => b.onclick = () => { const i = +b.dataset.pr; on.has(i) ? on.delete(i) : on.add(i); b.setAttribute("aria-pressed", on.has(i)); upd(); });
+  btn.onclick = async () => { await addMany([...on].map(i => ({ word: fresh[i].word, meaning: fresh[i].meaning, example: "", exampleKo: "" })), host.querySelector("#ocrPairNote"), btn, true); renderOcrPairs(box.querySelector("#ocrText").value); };
+  if(!fresh.length) host.querySelector(".chips").innerHTML = `<p class="muted small">${esc(t().fNoneShown)}</p>`;
+  upd();
+}
 async function renderOcrWords(text){
+  const PR = ocrPairs(text); text = PR.rest;
   const x = t(), box = $("#ocrBox"); const area = box.querySelector("#ocrWords"); const picked = new Set();
   area.innerHTML = `<p class="muted small">${x.ocrScoring}</p>`;
   let list = await scoreOcrWords(text).catch(() => null);
   if(!list) list = wordsFromText(text).map(w => Object.assign(w, { score: 0, lv: "" }));
   const lang = S.meta.settings.lang; list = list.filter(w => !ocrJunk(w.word, lang));
-  if(!list.length){ area.innerHTML = `<p class="muted small">${x.ocrNone}</p>`; return; }
-  const F = Object.assign({}, OCRF_DEF, S.meta.settings.ocrFilter || {}); F.q2 = "";
+  if(!list.length){ area.innerHTML = PR.pairs.length ? "" : `<p class="muted small">${x.ocrNone}</p>`; return; }
+  const beg = ocrBeginner(); const F = Object.assign({}, OCRF_DEF, { A: beg }, S.meta.settings.ocrFilter || {}); F.q2 = "";   // 12-05 P5: 초급이면 쉬운 단어도 기본으로 보임
+  if(beg) list.forEach(w => { if(w.lv === "A") w.score *= 1.6; else if(w.lv === "B1") w.score *= 1.2; }); if(beg) list.sort((a, b) => b.score - a.score);
   const saveF = () => { const { q2, ...keep } = F; S.meta.settings.ocrFilter = keep; save(); };
   let banMode = false;
   const fresh = list.filter(w => !findDup(w.word)); const topN = Math.min(Math.max(3, S.meta.settings.newLimit || 7), fresh.length);
@@ -4233,24 +4391,48 @@ function ocrEnqueue(files){
   files.forEach(f => OCRQ.items.push({ id: uid(), file: f, st: "wait", pct: 0, text: "", thumb: URL.createObjectURL(f) }));
   renderOcrQueue(); ocrPump();
 }
-async function ocrWorker(){
-  const lang = L().tatoeba; if(OCRQ.worker && OCRQ.wlang === lang) return OCRQ.worker;
+async function ocrWorker(lang0){
+  const lang = lang0 || L().tatoeba; if(OCRQ.worker && OCRQ.wlang === lang) return OCRQ.worker;
   if(OCRQ.worker){ try{ await OCRQ.worker.terminate(); }catch(e){} OCRQ.worker = null; }
   const T5 = await ensureTess();
   OCRQ.worker = await T5.createWorker(lang, 1, { logger: m => { if(m.status === "recognizing text" && OCRQ.cur){ OCRQ.cur.pct = Math.round(m.progress * 100); renderOcrQueue(true); } } });
   OCRQ.wlang = lang; return OCRQ.worker;
 }
+/* 12-05 P4·P11 도우미 */
+const ocrMixLang = () => { const lg = S.meta.settings.lang, ui = S.meta.settings.ui; if(["ko", "ja"].includes(lg) || !["ko", "ja"].includes(ui)) return ""; return L().tatoeba + "+" + (ui === "ko" ? "kor" : "jpn"); };
+async function ocrLooksMixed(text){   // 줄 앞은 아는 외국어 단어인데 뒤가 알 수 없는 글자 → 한글·일본어가 깨진 것으로 본다
+  const m = await freqMap(S.meta.settings.lang).catch(() => null), D = S.meta.settings.lang === "es" ? await esDict().catch(() => null) : null; if(!m && !D) return false;
+  const kn = w => { w = w.toLowerCase().replace(/[^\p{L}\p{M}]/gu, ""); return !!w && ((m && m.has(w)) || (D && D.W.has(w))); };
+  const lines = text.split(/\n/).map(l => l.trim()).filter(Boolean); let n = 0;
+  lines.forEach(l => { const tk = l.split(/\s+/); if(tk.length >= 2 && tk.length <= 7 && kn(tk[0].replace(/^[¿¡]/, "")) && tk.slice(1).some(w => !kn(w))) n++; });
+  return n >= 2 && n >= lines.length * .4;
+}
+let OCR_OFF = false;
+function ocrOfflineWait(){ if(OCR_OFF) return; OCR_OFF = true; const ko = S.meta.settings.ui === "ko";
+  toast(EN() ? "You're offline. Reading will start when you're back online." : ko ? "지금은 인터넷이 끊겨 있어요. 연결되면 바로 읽기 시작할게요." : "いまオフラインです。つながったらすぐ読み取りを始めます。");
+  addEventListener("online", () => { OCR_OFF = false; ocrPump(); }, { once: true }); }
 async function ocrPump(){
   if(OCRQ.busy) return; OCRQ.busy = true;
   try{ let it;
     while((it = OCRQ.items.find(i => i.st === "wait"))){
       it.st = "run"; it.pct = 0; OCRQ.cur = it; renderOcrQueue();
-      try{ const w = await ocrWorker(); const { canvas } = await prepImage(it.file); const r = await w.recognize(canvas); it.text = (r && r.data && r.data.text || "").trim(); it.st = it.text ? "ok" : "empty"; }
-      catch(e){ it.st = "err"; }
+      if(!OCRQ.worker && !navigator.onLine){ it.st = "wait"; OCRQ.cur = null; renderOcrQueue(); ocrOfflineWait(); break; }   // 12-05 P11: 엔진을 아직 못 받았는데 오프라인 → 연결되면 이어서
+      let canvas = null;
+      try{ canvas = (await prepImage(it.file)).canvas; }catch(e){ it.st = "err"; it.why = /hei[cf]/i.test((it.file.type || "") + (it.file.name || "")) ? "heic" : "img"; }
+      if(canvas) try{ let w = await ocrWorker(); let r = await w.recognize(canvas); it.text = (r && r.data && r.data.text || "").trim();
+        const mix = ocrMixLang(); if(it.text && mix && await ocrLooksMixed(it.text)){ w = await ocrWorker(mix); r = await w.recognize(canvas); const t2 = (r && r.data && r.data.text || "").trim(); if(t2) it.text = t2; }   // 12-05 P4: 한국어·일본어 뜻이 섞인 사진은 두 언어 엔진으로 한 번 더
+        it.st = it.text ? "ok" : "empty"; }
+      catch(e){ it.st = "err"; it.why = navigator.onLine ? "img" : "net"; if(!navigator.onLine){ it.st = "wait"; OCRQ.cur = null; renderOcrQueue(); ocrOfflineWait(); break; } }
       OCRQ.cur = null; renderOcrQueue(); ocrMergeText(it);
     }
   } finally { OCRQ.busy = false; }
 }
+/* 12-05 P11: 못 읽은 사진의 이유를 한 줄로 */
+function ocrWhyHTML(){ const ko = S.meta.settings.ui === "ko", w = new Set(OCRQ.items.filter(i => i.st === "err").map(i => i.why || "img")); if(!w.size) return "";
+  const M = { heic: EN() ? "HEIC photos can't be opened here. Change the photo to JPG, or take a screenshot of it and upload that." : ko ? "HEIC 사진은 여기서 열 수 없어요. 사진을 JPG로 바꾸거나, 화면을 캡처해서 올려 주세요." : "HEIC写真はここでは開けません。JPGに変えるか、スクショを撮って入れてください。",
+    img: EN() ? "Some photos couldn't be read. Try a brighter photo with the text large." : ko ? "못 읽은 사진이 있어요. 글자가 크고 밝게 나오게 다시 찍어 보세요." : "読めなかった写真があります。文字が大きく明るく写るように撮り直してみてください。",
+    net: EN() ? "The connection dropped while reading." : ko ? "읽는 중에 인터넷이 끊겼어요." : "読み取り中に通信が切れました。" };
+  return `<p class="muted small">${[...w].map(k => esc(M[k] || M.img)).join(" ")}</p>`; }
 let OCRQ_T = null;
 function renderOcrQueue(light){
   const q = $("#ocrQueue"); if(!q) return; const x = t(), n = OCRQ.items.length; q.classList.toggle("hidden", !n); if(!n){ q.innerHTML = ""; return; }
@@ -4259,21 +4441,21 @@ function renderOcrQueue(light){
   if(light && q.querySelector(".oq-bar")){ q.querySelector(".oq-bar i").style.width = pct + "%"; const c = run && q.querySelector(`[data-q="${run.id}"] .oq-st`); if(c) c.textContent = run.pct + "%"; return; }
   q.innerHTML = `<div class="oq-head"><b>${done === n ? "✓ " + esc(x.qDone) : esc(x.qTitle(done, n))}</b><button class="btn sm ghost" type="button" id="oqClear">${esc(x.qClear)}</button></div>
     <div class="oq-bar"><i style="width:${pct}%"></i></div>
-    <div class="oq-grid">${OCRQ.items.map(i => `<div class="oq-it ${i.st}" data-q="${i.id}"><img src="${i.thumb}" alt=""><span class="oq-st">${i.st === "run" ? i.pct + "%" : i.st === "ok" ? "✓" : i.st === "empty" ? esc(x.qEmpty) : i.st === "err" ? esc(x.qErr) : "…"}</span><button type="button" class="oq-x" data-qx="${i.id}" aria-label="×">×</button></div>`).join("")}</div>`;
+    ${ocrWhyHTML()}<div class="oq-grid">${OCRQ.items.map(i => `<div class="oq-it ${i.st}" data-q="${i.id}"><img src="${i.thumb}" alt=""><span class="oq-st">${i.st === "run" ? i.pct + "%" : i.st === "ok" ? "✓" : i.st === "empty" ? esc(x.qEmpty) : i.st === "err" ? esc(x.qErr) : "…"}</span><button type="button" class="oq-x" data-qx="${i.id}" aria-label="×">×</button></div>`).join("")}</div>`;
   q.querySelector("#oqClear").onclick = () => { OCRQ.items.forEach(i => URL.revokeObjectURL(i.thumb)); OCRQ.items = OCRQ.items.filter(i => i.st === "run"); OCRQ.edited = false; OCRQ.user.clear(); renderOcrQueue(); ocrMergeText(); };
   q.querySelectorAll("[data-qx]").forEach(b => b.onclick = () => { const i = OCRQ.items.findIndex(k => k.id === b.dataset.qx); if(i < 0 || OCRQ.items[i].st === "run") return; URL.revokeObjectURL(OCRQ.items[i].thumb); OCRQ.items.splice(i, 1); renderOcrQueue(); ocrMergeText(); });
 }
 function ocrMergeText(added){
   const box = $("#ocrBox"), x = t(); const all = OCRQ.items.filter(i => i.st === "ok").map(i => i.text).join("\n\n");
   if(!box.querySelector("#ocrText")){
-    box.innerHTML = `<details class="oq-text"><summary>${esc(x.textFold)}</summary><textarea id="ocrText" spellcheck="false"></textarea><div class="row"><button class="btn sm" type="button" id="ocrReparse">${x.ocrReparse}</button></div></details><div id="ocrWords"></div>`;
+    box.innerHTML = `<details class="oq-text"><summary>${esc(x.textFold)}</summary><textarea id="ocrText" spellcheck="false"></textarea><div class="row"><button class="btn sm" type="button" id="ocrReparse">${x.ocrReparse}</button></div></details><div id="ocrPairs"></div><div id="ocrWords"></div>`;
     box.querySelector("#ocrText").oninput = () => { OCRQ.edited = true; };
-    box.querySelector("#ocrReparse").onclick = () => renderOcrWords(box.querySelector("#ocrText").value);
+    box.querySelector("#ocrReparse").onclick = () => { renderOcrPairs(box.querySelector("#ocrText").value); renderOcrWords(box.querySelector("#ocrText").value); };
   }
   const ta = box.querySelector("#ocrText");
   if(OCRQ.edited){ if(added && added.st === "ok") ta.value += "\n\n" + added.text; } else ta.value = all;
   box.classList.toggle("hidden", !ta.value.trim() && !OCRQ.items.length);
-  clearTimeout(OCRQ_T); OCRQ_T = setTimeout(() => { if(ta.value.trim()) renderOcrWords(ta.value); else box.querySelector("#ocrWords").innerHTML = OCRQ.items.length && !OCRQ.items.some(i => i.st === "wait" || i.st === "run") ? `<p class="muted small">${x.ocrNone}</p>` : ""; }, 350);
+  clearTimeout(OCRQ_T); OCRQ_T = setTimeout(() => { renderOcrPairs(ta.value); if(ta.value.trim()) renderOcrWords(ta.value); else box.querySelector("#ocrWords").innerHTML = OCRQ.items.length && !OCRQ.items.some(i => i.st === "wait" || i.st === "run") ? `<p class="muted small">${x.ocrNone}</p>` : ""; }, 350);
 }
 $("#ocrFile").onchange = e => { ocrEnqueue(e.target.files); e.target.value = ""; };
 $("#ocrCam").onchange = e => { ocrEnqueue(e.target.files); e.target.value = ""; $("#ocrCam").click(); };   // 端末のカメラ: 撮るたびにキューへ、続けて次の撮影
@@ -7728,7 +7910,7 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
     $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
   box.innerHTML = mailFormHTML("set"); mailBind(box); }
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);

@@ -1,0 +1,83 @@
+# 스페인어 직접 입력 점검 12-05 (P1~P12): 우리 단어장 뜻 우선·활용형 원형·악센트 고치기·관사 채점·붙여넣기 형식·사진(단어 목록·한국어 섞인 단어장·쉬운 단어)
+# 사용: python3 -m http.server 8765 를 띄운 뒤 python3 tools/qa/t_esinput.py  (사진 칸은 글자 인식 엔진을 인터넷에서 받음)
+import asyncio, sys, json, os
+from playwright.async_api import async_playwright
+R=[]
+def ok(n,c,i=""): R.append(bool(c)); print(("✅" if c else "❌"), n, "" if c else i)
+IMG=os.path.join(os.path.dirname(os.path.abspath(__file__)),"es_img")
+def state(ui="ko"): return {"cards":{},"meta":{"setup":1,"tutAsked":1,"loginAsked":1,"days":{},"stepv":1,"settings":{"ui":ui,"lang":"es"}}}
+async def main():
+  async with async_playwright() as pw:
+    b=await pw.chromium.launch(); errs=[]
+    ctx=await b.new_context(viewport={"width":390,"height":844},locale="ko-KR",is_mobile=True,has_touch=True)
+    pg=await ctx.new_page(); pg.on("pageerror",lambda e:errs.append(str(e)))
+    await pg.goto("http://localhost:8765/index.html")
+    await pg.evaluate("s=>localStorage.setItem('focus-vocab-v1', s)", json.dumps(state())); await pg.reload(); await pg.wait_for_timeout(1500)
+    info=await pg.evaluate("""async()=>{ const t=window.__t, D=await t.esDict(); const g=w=>{ const r=t.esInfo(D,w); return r?{m:r.e&&r.e.ko,base:r.base,t:r.how&&r.how.t,p:r.how&&r.how.p,fix:r.fix,verb:r.verb}:null; };
+      return Object.fromEntries(["coger","intentaré","podré","encantó","quedamos","iremos","lapiz","pájaros","bonitas","hola","vale","busqué","tener","la casa","decírselo"].map(w=>[w,g(w)])); }""")
+    ok("P1 coger 뜻 = 우리 단어장(잡다, 타다)", (info["coger"] or {}).get("m")=="잡다, 타다", info["coger"])
+    ok("P2 intentaré → intentar 미래형 yo", (info["intentaré"] or {}).get("base")=="intentar" and info["intentaré"]["t"]=="fut" and info["intentaré"]["p"]==0, info["intentaré"])
+    ok("P2 podré → poder (활용표)", (info["podré"] or {}).get("base")=="poder", info["podré"])
+    ok("P2 encantó → encantar 점과거", (info["encantó"] or {}).get("base")=="encantar" and info["encantó"]["t"]=="pret", info["encantó"])
+    ok("P2 quedamos → quedar(만나기로 하다)", (info["quedamos"] or {}).get("base")=="quedar" and "만나기로" in (info["quedamos"]["m"] or ""), info["quedamos"])
+    ok("P2 iremos → ir", (info["iremos"] or {}).get("base")=="ir", info["iremos"])
+    ok("P2 busqué → buscar (철자 바뀜)", (info["busqué"] or {}).get("base")=="buscar", info["busqué"])
+    ok("P2 pájaros·bonitas → pájaro·bonito", (info["pájaros"] or {}).get("base")=="pájaro" and (info["bonitas"] or {}).get("base")=="bonito", [info["pájaros"],info["bonitas"]])
+    ok("P2 decírselo → decir", (info["decírselo"] or {}).get("base")=="decir", info["decírselo"])
+    ok("P8 lapiz → lápiz 제안", (info["lapiz"] or {}).get("fix")=="lápiz", info["lapiz"])
+    ok("P1 hola·vale 인사 뜻", "안녕" in ((info["hola"] or {}).get("m") or "") and "알았어" in ((info["vale"] or {}).get("m") or ""), [info["hola"],info["vale"]])
+    ok("P1 관사 붙은 la casa도 찾음", (info["la casa"] or {}).get("m")=="집", info["la casa"])
+    ok("P12 tener는 동사 뿌수기 동사", (info["tener"] or {}).get("verb")=="tener", info["tener"])
+    lk=await pg.evaluate("async()=>{ const r=await window.__t.lookup('coger'); return {m:r.meaning, own:r.own}; }")
+    ok("P1 lookup('coger')는 번역 서비스 대신 단어장 뜻", lk["m"]=="잡다, 타다" and lk["own"], lk)
+    mt=await pg.evaluate("()=>{ const f=window.__t.meanOkTr; return [f('juhwangsaek) (noun)','ko'), f('노력해 보겠습니다.','ko'), f('\\ufeff베일','ko'), f('ì\\u008bê°\\u0084','ko'), f('고양이','ko')]; }")
+    ok("P1 번역 거르기(로마자·문장·깨진 글자는 버림, BOM 제거)", mt==["","","베일","","고양이"], mt)
+    pb=await pg.evaluate("""()=>window.__t.parseBulk(["hablar = 말하다","1. dormir 자다","ventana 창문","- comer 먹다","casa, perro, gato","tener que + inf = ~해야 한다","beber\\t마시다"].join("\\n")).map(o=>[o.word,o.meaning])""")
+    want=[["hablar","말하다"],["dormir","자다"],["ventana","창문"],["comer","먹다"],["casa",""],["perro",""],["gato",""],["tener que","~해야 한다 (+ inf)"],["beber","마시다"]]
+    ok("P9·P10 붙여넣기 형식(번호·띄어쓰기·쉼표·문법 표시)", pb==want, pb)
+    ck=await pg.evaluate("""()=>{ const t=window.__t; return [t.check('perro','el perro'), t.check('el perro','perro'), t.check('la mano','mano'), t.check('tener que','tener que + inf'), t.check('ano','año'), t.check('lapiz','lápiz'), t.check('casa','perro')]; }""")
+    ok("P6·P10 관사·문법 표시 채점", ck==["ok","ok","ok","ok","no","accent","no"], ck)
+    eh=await pg.evaluate("()=>[!!window.__t.enyeHint('ano','año'), !!window.__t.enyeHint('casa','año')]")
+    ok("P8 ñ 빠뜨림 안내", eh==[True,False], eh)
+    dp=await pg.evaluate("""()=>{ const t=window.__t, S=t.S(); S.cards.d1={id:'d1',lang:'es',word:'la casa',meaning:'집',deck:'default',isNew:true,log:[]}; return [!!t.findDup('casa'), !!t.findDup('Casa'), !!t.findDup('el perro')]; }""")
+    ok("P6 중복: la casa = casa", dp==[True,True,False], dp)
+    pr=await pg.evaluate("""()=>window.__t.ocrPairs("hablar 말하다\\ncomer 먹다\\nla mañana 아침\\n¿por qué? 왜?\\nUna frase normal sin coreano.").pairs.map(p=>[p.word,p.meaning])""")
+    ok("P4 단어-뜻 쌍 읽기", pr==[["hablar","말하다"],["comer","먹다"],["la mañana","아침"],["¿por qué?","왜?"]], pr)
+    ok("P5 새 사용자는 초급(쉬운 단어 보임)", await pg.evaluate("()=>window.__t.ocrBeginner()"))
+    sc=await pg.evaluate("""async()=>{ const L=await window.__t.scoreOcrWords("la ventana\\nel árbol\\ncumpleaños\\nlápiz\\njugar\\ndormir\\npinguino\\nla llave"); return L.map(w=>w.word); }""")
+    ok("P3 한 줄 한 단어 목록 8개 모두(pinguino→pingüino)", all(w in sc for w in ["ventana","árbol","cumpleaños","lápiz","jugar","dormir","pingüino","llave"]), sc)
+    sc2=await pg.evaluate("""async()=>{ const L=await window.__t.scoreOcrWords("No sé si podré llegar a tiempo, pero lo intentaré.\\nMañana iremos a la montaña con mi abuela.\\nAyer comimos paella y bebimos zumo de naranja."); return L.map(w=>[w.word,w.lv,w.line]); }""")
+    ws=[w[0] for w in sc2]; lv={w[0]:w[1] for w in sc2}
+    ok("P2 사진 속 활용형 → 원형(intentar·poder·ir·comer)", all(w in ws for w in ["intentar","poder","ir","comer"]) and "intentaré" not in ws, ws)
+    ok("P5 난이도는 단어장 레벨(naranja·abuela = A)", lv.get("naranja")=="A" and lv.get("abuela")=="A", lv)
+    sc3=await pg.evaluate("""async()=>{ const L=await window.__t.scoreOcrWords("¿Dónde está la estación? —preguntó el niño.\\nMañana iremos a la montaña."); const w=L.find(x=>x.word==='estación'); return w&&w.line; }""")
+    ok("P7 예문에 ¿ 가 남음", (sc3 or "").startswith("¿Dónde"), sc3)
+    # 동사 뿌수기 「내 단어장」 묶음(12-05 사용자 요청): 단어장에 넣은 동사(활용형·재귀형 포함)만 모임, 활용 데이터 없는 동사는 안내
+    await pg.evaluate("""()=>{ const t=window.__t, S=t.S(); const mk=(id,w)=>S.cards[id]={id,lang:'es',word:w,meaning:'',deck:'default',isNew:true,log:[]};
+      mk('v1','tener'); mk('v2','hablo'); mk('v3','levantarse'); mk('v4','intentar'); mk('v5','la casa'); t.save(); }""")
+    await pg.evaluate("()=>window.__t.vbOpen()"); await pg.wait_for_timeout(1500)
+    await pg.click('[data-g="mine"]'); await pg.wait_for_timeout(400)
+    vb=await pg.evaluate("()=>({v:[...document.querySelectorAll('#vbGrid [data-v]')].map(b=>b.dataset.v).filter(v=>v!=='*'), note:(document.querySelector('#vbGrid .vb-sub')||{}).textContent||''})")
+    ok("동사 뿌수기 「내 단어장」: tener·hablar(hablo)만", sorted(vb["v"])==["hablar","tener"], vb)
+    ok("동사 뿌수기 「내 단어장」: 데이터 없는 동사 안내(intentar·levantarse)", "intentar" in vb["note"] and "levantarse" in vb["note"], vb["note"])
+    await pg.click('#vbGrid [data-v="*"]'); await pg.wait_for_timeout(300); await pg.click('[data-a="battle"]'); await pg.wait_for_timeout(1500)
+    qv=await pg.evaluate("()=>document.querySelector('#vbQ')?.innerText||''")
+    ok("「내 단어장」 섞어서 격투는 내 동사로 출제", ("tener" in qv or "hablar" in qv), qv[:120])
+    await pg.evaluate("()=>{ const c=document.querySelector('.vb-top [data-a]'); if(c) c.click(); const x=document.querySelector('.vb-top [data-a=\"close\"]'); if(x) x.click(); }"); await pg.wait_for_timeout(300)
+    await pg.evaluate("()=>{ const S=window.__t.S(); ['v1','v2','v3','v4','v5'].forEach(k=>delete S.cards[k]); S.meta.vb.grp='irr'; window.__t.save(); }")
+    # 사진 끝까지(글자 인식 엔진을 인터넷에서 받음)
+    async def photo(img):
+      await pg.evaluate("()=>{ window.__t.showView('add'); const p=document.querySelector('button.am[data-panel=\"photo\"]'); if(p) p.click(); document.querySelectorAll('#ocrQueue .oq-x').forEach(x=>x.click()); const c=document.querySelector('#oqClear'); if(c) c.click(); }")
+      await pg.wait_for_timeout(300); await pg.set_input_files("#ocrFile", os.path.join(IMG,img))
+      for _ in range(90):
+        await pg.wait_for_timeout(1000)
+        r=await pg.evaluate("()=>({chips:[...document.querySelectorAll('#oChips [data-ow]')].map(b=>b.textContent.trim()), pairs:[...document.querySelectorAll('#ocrPairs [data-pr]')].map(b=>b.textContent.trim()), q:(document.querySelector('#ocrQueue')||{}).innerText||''})")
+        if (r["chips"] or r["pairs"]) and ("모두 읽었어요" in r["q"]): await pg.wait_for_timeout(1200); return await pg.evaluate("()=>({chips:[...document.querySelectorAll('#oChips [data-ow]')].map(b=>b.textContent.trim()), pairs:[...document.querySelectorAll('#ocrPairs [data-pr]')].map(b=>b.textContent.trim())})")
+      return r
+    r=await photo("7_lista_sola.png"); ok("사진 P3: 단어만 적힌 목록 8개 중 7개 이상", len(r["chips"])>=7, r)
+    r=await photo("5_lista_coreana.png"); ok("사진 P4: 한국어 뜻 단어장 → 쌍 5개 이상", len(r["pairs"])>=5, r)
+    r=await photo("2_chat.png"); ok("사진 P5: 채팅 캡처에서 쉬운 단어도 보임(6개 이상)", len(r["chips"])>=6, r)
+    ok("페이지 오류 없음", not errs, errs[:3])
+    await b.close()
+  print(f"{sum(R)}/{len(R)} 통과"); sys.exit(0 if all(R) else 1)
+asyncio.run(main())

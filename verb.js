@@ -19,7 +19,7 @@ const FUT = ["é","ás","á","emos","éis","án"], COND = ["ía","ías","ía","�
 
 const TX = {
   ko: { title: "동사 뿌수기", sub: "동사 하나를 골라 활용을 끝까지 뿌수자냥", battle: "격투", battleD: "냥이 vs 동사 괴물", ta: "타임어택", taD: "60초 동안 몇 개?", table: "활용표", tableD: "먼저 훑어보기",
-    pickVerb: "동사 고르기", search: "동사·뜻 검색", mix: "섞어서", mixD: "고른 묶음에서 아무거나", grp: { all: "전체", irr: "불규칙", stem: "어간변화", spell: "철자·분사", reg: "규칙" },
+    pickVerb: "동사 고르기", search: "동사·뜻 검색", mix: "섞어서", mixD: "고른 묶음에서 아무거나", grp: { mine: "내 단어장", all: "전체", irr: "불규칙", stem: "어간변화", spell: "철자·분사", reg: "규칙" },
     range: "출제 범위", vos: "vosotros 포함 (스페인식)", ansPick: "보기 고르기", ansType: "직접 쓰기", timer: "제한 시간", tOn: "켬", tOff: "끔(느긋하게)",
     tn: { pres: "현재", pret: "점과거", impf: "선과거", perf: "현재완료", plus: "대과거", fut: "미래", cond: "가능법", subj: "접속법 현재", part: "과거분사", ger: "현재분사" },
     tnD: { pret: "단순과거", impf: "불완료과거", perf: "haber 현재 + 과거분사", plus: "haber 선과거 + 과거분사", cond: "조건법", part: "인칭 없음", ger: "인칭 없음" },
@@ -27,9 +27,9 @@ const TX = {
     ok: ["좋았어!", "뿌셨다냥!", "정확해!", "냥펀치!"], ng: "정답은", accent: "악센트까지 맞혀야 해", timeout: "시간 초과!", next: "다음", send: "확인", back: "뒤로", close: "닫기",
     win: v => `${v} 격파!`, lose: "냥이가 쓰러졌다…", again: "다시 하기", other: "다른 동사", acc: "정답률", combo: "최고 콤보", score: "점수", best: "최고", newBest: "최고 기록!",
     misses: "틀린 활용", noMiss: "하나도 안 틀렸다냥. 완벽해!", enemy: { irr: "불규칙 대마왕", stem: "어간 바꾸미", spell: "철자 꼬리", reg: "규칙 슬라임", mix: "뒤섞인 괴물" },
-    ready: "준비…", go: "시작!", timeLeft: "남은 시간", wins: n => `${n}승`, irrMark: "노란 칸 = 규칙에서 벗어난 형태", tapSay: "줄을 누르면 읽어 줘요", vsHint: "맞히면 냥이 공격, 틀리거나 시간이 다 되면 괴물 공격" },
+    mineNone: "단어장에 넣은 스페인어 동사가 아직 없어요. 동사를 단어장에 넣으면 여기 모여요.", mineOut: (n, l) => `단어장 동사 중 ${n}개는 아직 활용 데이터가 없어서 연습할 수 없어요 (${l})`, ready: "준비…", go: "시작!", timeLeft: "남은 시간", wins: n => `${n}승`, irrMark: "노란 칸 = 규칙에서 벗어난 형태", tapSay: "줄을 누르면 읽어 줘요", vsHint: "맞히면 냥이 공격, 틀리거나 시간이 다 되면 괴물 공격" },
   ja: { title: "動詞つぶし", sub: "動詞をひとつ選んで、活用を全部つぶすニャ", battle: "バトル", battleD: "ネコ vs 動詞モンスター", ta: "タイムアタック", taD: "60秒でいくつ？", table: "活用表", tableD: "先にざっと見る",
-    pickVerb: "動詞をえらぶ", search: "動詞・意味で検索", mix: "まぜる", mixD: "選んだグループからランダム", grp: { all: "全部", irr: "不規則", stem: "語幹変化", spell: "つづり・分詞", reg: "規則" },
+    pickVerb: "動詞をえらぶ", search: "動詞・意味で検索", mix: "まぜる", mixD: "選んだグループからランダム", grp: { mine: "単語帳", all: "全部", irr: "不規則", stem: "語幹変化", spell: "つづり・分詞", reg: "規則" },
     range: "出題範囲", vos: "vosotros を含める（スペイン式）", ansPick: "選択肢", ansType: "自分で書く", timer: "制限時間", tOn: "あり", tOff: "なし（のんびり）",
     tn: { pres: "直説法現在", pret: "点過去", impf: "線過去", perf: "現在完了", plus: "過去完了", fut: "未来", cond: "過去未来", subj: "接続法現在", part: "過去分詞", ger: "現在分詞" },
     tnD: { pret: "完了過去", impf: "不完了過去", perf: "haber 現在 + 過去分詞", plus: "haber 線過去 + 過去分詞", cond: "条件法", part: "人称なし", ger: "人称なし" },
@@ -37,9 +37,9 @@ const TX = {
     ok: ["いいね！", "つぶしたニャ！", "正解！", "ネコパンチ！"], ng: "正解は", accent: "アクセント記号まで正確に", timeout: "時間切れ！", next: "次へ", send: "OK", back: "もどる", close: "閉じる",
     win: v => `${v} 撃破！`, lose: "ネコがやられた…", again: "もう一回", other: "ほかの動詞", acc: "正答率", combo: "最高コンボ", score: "スコア", best: "ベスト", newBest: "ベスト更新！",
     misses: "まちがえた活用", noMiss: "ミスなし。完璧ニャ！", enemy: { irr: "不規則大魔王", stem: "語幹かえ太", spell: "つづりしっぽ", reg: "規則スライム", mix: "ごちゃまぜ怪物" },
-    ready: "よーい…", go: "スタート！", timeLeft: "残り時間", wins: n => `${n}勝`, irrMark: "黄色 = 規則どおりでない形", tapSay: "行をタップで読み上げ", vsHint: "正解でネコの攻撃、ミスか時間切れでモンスターの攻撃" },
+    mineNone: "単語帳にスペイン語の動詞がまだありません。動詞を単語帳に入れるとここに集まります。", mineOut: (n, l) => `単語帳の動詞のうち${n}個は活用データがまだないので練習できません（${l}）`, ready: "よーい…", go: "スタート！", timeLeft: "残り時間", wins: n => `${n}勝`, irrMark: "黄色 = 規則どおりでない形", tapSay: "行をタップで読み上げ", vsHint: "正解でネコの攻撃、ミスか時間切れでモンスターの攻撃" },
   en: { title: "Verb Smash", sub: "Pick one verb and smash every form of it", battle: "Battle", battleD: "Cat vs verb monster", ta: "Time attack", taD: "How many in 60 s?", table: "Table", tableD: "Look it over first",
-    pickVerb: "Choose a verb", search: "Search verb or meaning", mix: "Mix", mixD: "Random verbs from this group", grp: { all: "All", irr: "Irregular", stem: "Stem-change", spell: "Spelling / participle", reg: "Regular" },
+    pickVerb: "Choose a verb", search: "Search verb or meaning", mix: "Mix", mixD: "Random verbs from this group", grp: { mine: "My words", all: "All", irr: "Irregular", stem: "Stem-change", spell: "Spelling / participle", reg: "Regular" },
     range: "What to practice", vos: "Include vosotros (Spain)", ansPick: "Multiple choice", ansType: "Type it", timer: "Timer", tOn: "On", tOff: "Off (relaxed)",
     tn: { pres: "Present", pret: "Preterite", impf: "Imperfect", perf: "Present perfect", plus: "Pluperfect", fut: "Future", cond: "Conditional", subj: "Present subjunctive", part: "Past participle", ger: "Gerund" },
     tnD: { perf: "haber (present) + participle", plus: "haber (imperfect) + participle", part: "no person", ger: "no person" },
@@ -47,7 +47,7 @@ const TX = {
     ok: ["Nice!", "Smashed!", "Correct!", "Cat punch!"], ng: "Answer:", accent: "Accents count too", timeout: "Time's up!", next: "Next", send: "Check", back: "Back", close: "Close",
     win: v => `${v} defeated!`, lose: "The cat is down…", again: "Play again", other: "Other verb", acc: "Accuracy", combo: "Best combo", score: "Score", best: "Best", newBest: "New best!",
     misses: "Forms you missed", noMiss: "No misses. Purrfect!", enemy: { irr: "Irregular Overlord", stem: "Stem Shifter", spell: "Spelling Tail", reg: "Regular Slime", mix: "Mixed Monster" },
-    ready: "Ready…", go: "Go!", timeLeft: "Time left", wins: n => `${n} win${n === 1 ? "" : "s"}`, irrMark: "Yellow = breaks the regular pattern", tapSay: "Tap a row to hear it", vsHint: "Right answer: the cat attacks. Wrong or too slow: the monster attacks" } };
+    mineNone: "No Spanish verbs in your word list yet. Add verbs and they gather here.", mineOut: (n, l) => `${n} verbs in your list have no conjugation data yet, so they can't be practiced (${l})`, ready: "Ready…", go: "Go!", timeLeft: "Time left", wins: n => `${n} win${n === 1 ? "" : "s"}`, irrMark: "Yellow = breaks the regular pattern", tapSay: "Tap a row to hear it", vsHint: "Right answer: the cat attacks. Wrong or too slow: the monster attacks" } };
 const X = () => TX[LT()];
 
 let D = null, BY = {}, ROOT = null, G = null;
@@ -223,8 +223,16 @@ function onKey(e){ if(!ROOT) return; if(e.key === "Escape"){ if(G) home(); else 
   else if(G && G.locked && G.waitNext && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); G.waitNext(); } }
 
 function curVerb(){ const z = st(); return z.v === "*" ? null : (BY[z.v] || BY.tener); }
-function inGroup(o, g){ return g === "all" || o.g === g; }
-function mixList(){ const g = st().grp; const L = D.filter(o => inGroup(o, g)); return L.length ? L : D; }
+/* 내 단어장(12-05 사용자 요청): 단어장의 스페인어 카드 중 활용 데이터가 있는 동사. 활용형·재귀형(levantarse)으로 넣은 것도 원형으로 */
+let FORM = null;
+function mine(){ const out = new Set(), miss = new Set(); let cards = []; try{ cards = Object.values(C.S().cards || {}); }catch(_){}
+  if(!FORM){ FORM = {}; D.forEach(o => Object.values(o.f || {}).forEach(fs => (Array.isArray(fs) ? fs : [fs]).forEach(f => { f = String(f || "").toLowerCase(); if(f && !FORM[f]) FORM[f] = o.v; }))); }
+  cards.forEach(c => { if((c.lang || "es") !== "es" || c.slang || c.script) return; const w = String(c.word || "").toLowerCase().trim().replace(/^(el|la|los|las|un|una)\s+/, "");
+    const v = BY[w] ? w : (/se$/.test(w) && BY[w.slice(0, -2)]) ? w.slice(0, -2) : FORM[w] || null;
+    if(v) out.add(v); else if(/^[a-záéíóúñü]+(ar|er|ir|ír)(se)?$/.test(w) && w.length > 4) miss.add(w); });
+  return { set: out, miss: [...miss] }; }
+function inGroup(o, g){ return g === "all" || (g === "mine" ? mine().set.has(o.v) : o.g === g); }
+function mixList(){ const g = st().grp, my = g === "mine" ? mine().set : null; const L = D.filter(o => my ? my.has(o.v) : inGroup(o, g)); return L.length ? L : D; }
 
 /* ── 홈(고르기) ── */
 function top(title, backFn){ return `<div class="vb-top"><button type="button" class="vb-ib" data-a="${backFn}" aria-label="${esc(backFn === "close" ? X().close : X().back)}">${backFn === "close" ? "✕" : "←"}</button><h1>${esc(title)}</h1></div>`; }
@@ -242,7 +250,7 @@ function home(){ stopGame(); const x = X(), z = st(), o = curVerb(), lt = LT(), 
       <div class="vb-chips"><button type="button" class="vb-chip" data-o="pick" aria-pressed="${z.ty === "pick"}">${esc(x.ansPick)}</button><button type="button" class="vb-chip" data-o="type" aria-pressed="${z.ty === "type"}">${esc(x.ansType)}</button>
         <button type="button" class="vb-chip" data-o="tm" aria-pressed="${z.tm}">⏳ ${esc(x.timer)}: ${esc(z.tm ? x.tOn : x.tOff)}</button></div></details>
     <div class="vb-sec">${esc(x.pickVerb)}</div>
-    <div class="vb-chips" role="group">${["irr", "stem", "spell", "reg", "all"].map(g => `<button type="button" class="vb-chip" data-g="${g}" aria-pressed="${z.grp === g}">${esc(x.grp[g])}</button>`).join("")}</div>
+    <div class="vb-chips" role="group">${["mine", "irr", "stem", "spell", "reg", "all"].map(g => `<button type="button" class="vb-chip" data-g="${g}" aria-pressed="${z.grp === g}">${esc(x.grp[g])}</button>`).join("")}</div>
     <input class="vb-search" type="search" placeholder="${esc(x.search)}" value="${esc(q)}" aria-label="${esc(x.search)}" autocomplete="off" autocapitalize="off" spellcheck="false">
     <div class="vb-grid" id="vbGrid"></div></div>`;
   fillGrid(); bindCommon();
@@ -253,8 +261,10 @@ function home(){ stopGame(); const x = X(), z = st(), o = curVerb(), lt = LT(), 
   ROOT.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { z.grp = b.dataset.g; persist(); home(); });
   ROOT.scrollTop = home._sc || 0; }
 function fillGrid(){ const x = X(), z = st(), lt = LT(), q = bare(home._q || ""), g = ROOT.querySelector("#vbGrid"); if(!g) return;
-  const L = D.filter(o => (q ? (bare(o.v).includes(q) || bare(o.m[lt] || "").includes(q) || bare(o.m.en).includes(q)) : inGroup(o, z.grp)));
-  g.innerHTML = (q ? "" : `<button type="button" class="vb-verb mix" data-v="*" aria-current="${z.v === "*"}"><b>🎲 ${esc(x.mix)}</b><small>${esc(x.grp[z.grp])}</small></button>`) +
+  const my = z.grp === "mine" ? mine() : null;
+  const L = D.filter(o => (q ? (bare(o.v).includes(q) || bare(o.m[lt] || "").includes(q) || bare(o.m.en).includes(q)) : my ? my.set.has(o.v) : inGroup(o, z.grp)));
+  if(my && !q && !L.length){ g.innerHTML = `<p class="vb-sub" style="grid-column:1/-1">${esc(x.mineNone)}</p>` + (my.miss.length ? `<p class="vb-sub" style="grid-column:1/-1">${esc(x.mineOut(my.miss.length, my.miss.slice(0, 5).join(", ")))}</p>` : ""); return; }
+  g.innerHTML = (my && !q && my.miss.length ? `<p class="vb-sub" style="grid-column:1/-1">${esc(x.mineOut(my.miss.length, my.miss.slice(0, 5).join(", ")))}</p>` : "") + (q ? "" : `<button type="button" class="vb-verb mix" data-v="*" aria-current="${z.v === "*"}"><b>🎲 ${esc(x.mix)}</b><small>${esc(x.grp[z.grp])}</small></button>`) +
     L.map(o => `<button type="button" class="vb-verb" data-v="${esc(o.v)}" aria-current="${z.v === o.v}"><b lang="es">${esc(o.v)}${z.win[o.v] ? `<span class="w">⚔️${z.win[o.v]}</span>` : ""}</b><small>${esc(o.m[lt] || o.m.ko)}</small></button>`).join("");
   g.querySelectorAll("[data-v]").forEach(b => b.onclick = () => { z.v = b.dataset.v; persist(); home._sc = 0; home(); ROOT.scrollTo({ top: 0, behavior: RM() ? "auto" : "smooth" }); }); }
 function bindCommon(){ ROOT.querySelectorAll("[data-a]").forEach(b => b.onclick = () => { const a = b.dataset.a; home._sc = ROOT.scrollTop;
