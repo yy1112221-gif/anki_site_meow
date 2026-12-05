@@ -45,6 +45,8 @@ async def main():
     await seed(dict(base, by=2016))
     ok("만 14세 미만은 메일 카드 없음", await pg.evaluate("()=>window.__t.mailFinHTML()")=="")
     ctxm=await pg.evaluate("()=>window.__t.mailCtx()"); ok("메일 서버로 가는 건 날짜·숫자뿐(단어 없음)", set(ctxm)=={"last","streak","days","next_d","next_name"} and "casa" not in json.dumps(ctxm), ctxm)
+    pc=await pg.evaluate("()=>[window.__t.pushCan(), window.__t.pushWant()]"); ok("iPhone 브라우저(홈 화면 앱 아님)에선 푸시 권유 안 함", pc==[False,False], pc)
+    ok("푸시 카드 문구", "알림 받기" in await pg.evaluate("()=>window.__t.pushCardHTML('home')"))
     ok("오류 없음", not errs, errs)
     await b.close()
   print("통과" if all(R) else "실패", f"{sum(R)}/{len(R)}"); raise SystemExit(0 if all(R) else 1)
