@@ -1101,6 +1101,17 @@ button,a,[role=button],label,summary{-webkit-tap-highlight-color:transparent}
 /* 화면 자판이 떠 있으면: 문제 칸이 남는 높이를 갖고, 입력칸+자판은 진짜 키보드처럼 화면 아래에 붙음 */
 body.focus #sessionBox:has(.vk-host .vk) .stage{flex:1 1 auto;height:auto;max-height:none}
 body.focus #sessionBox:has(.vk-host .vk) .dock{flex:0 0 auto;overflow:visible}
+/* 냥이 화면 분홍 버튼(#f2708f)은 흰 글씨 대비가 2.8로 낮아 한 단계 진한 분홍으로(라이트·다크 공통) */
+.s7-opts .btn.no,.brag-a button,.bg-ft button,.cos-tabs button[aria-pressed="true"],.cos-want{background:#D4436F;border-color:#D4436F}
+/* 출석 주황 글씨(#e8743c)는 밝은 노랑 위에서 대비 2.7 → 라이트 모드만 진한 주황 */
+.att-n b,.att-t b,.att-cell .att-rd,.hv2-rwt b{color:#B4501C}
+@media (prefers-color-scheme:dark){.att-n b,.att-t b,.att-cell .att-rd,.hv2-rwt b{color:#e8743c}}
+/* 다크 모드 대비(12-05 「흰 버튼에 흰 글씨」): 다크 모드의 강조색은 밝은 분홍이라 그 위 글씨는 흰색이 아니라 진한 색(--on-accent) */
+@media (prefers-color-scheme:dark){
+.btn.primary,.btn.good,#hfToggle.primary,.addmenu .am-rec,.fb-m.me,.onb-n,.sup-hot,.mic-in.on,.kk-tg.on,.kk-fn button.on,.hv2-n,.hv2-fgo em,.hv2-day.on i,.brag-capr button{color:var(--on-accent,#1E1A16)}
+#chk.primary,#chk.good{color:#fff}   /* #chk는 진한 분홍(#C23B6E)이라 흰 글씨 유지 */
+#pet.pf .pet-top,#pet.pf .pw-layer{--ink:#1E1A16;--muted:#6b6259}   /* 자랑하기 액자(밝은 분홍 배경) 위 글씨 */
+}
 </style>
 </head>
 <body>
@@ -1251,6 +1262,7 @@ body.focus #sessionBox:has(.vk-host .vk) .dock{flex:0 0 auto;overflow:visible}
       <div class="sg-blk"><h3 class="sg-h3" data-i18n="syncTitle"></h3>
       <div id="authBox"></div>
       <div id="mailBox"></div>
+      <div id="pushBox"></div>
       <div id="syncBody"></div>
       </div>
       <div class="ms-row hidden" id="frRow"><button type="button" class="linkbtn" id="frOpenBtn"></button></div>
@@ -2731,7 +2743,7 @@ function stepSettle(c, ok, asked){ const d = today(); asked = Math.max(0, Math.m
 const DAY_GOAL = 10;
 function secureDay(){ setTimeout(() => { if(!SES || !SES.queue || !SES.queue.length) maybeLoginAsk(); else maybeLoginAsk._pending = 1; }, 2600);   // 今日のノルマ達成: 連続日数・肉球スタンプ・おやつ。まだ問題が残っていれば続けられる
   const first = !S.meta.days[today()] || S.meta.days[today()] === "freeze"; if(!first){ saveSession(); updateStats(); nextItem(); return; }
-  S.meta.days[today()] = true; save(); attCheck(); mailPing(); saveSession(); updateStats();
+  S.meta.days[today()] = true; save(); attCheck(); mailPing(); pushPing(); saveSession(); updateStats();
   const ok = SES.finished.filter(f => f.ok).length, ng = SES.finished.length - ok, PG = petGrant(ok, ng);
   const go = () => { toast(t().goalHit(streak(), PG ? PG.n : 0)); if(PG) sfxFanfare(); nextItem(); if(petCount()) petNudge(); };
   pawStamp().then(go);
@@ -2762,7 +2774,7 @@ function finishSession(){
   const x = t(), firstToday = !S.meta.days[today()] || S.meta.days[today()] === "freeze";
   S.meta.days[today()] = true; delete S.meta.session;
   const keys = Object.keys(S.meta.days).sort(); if(keys.length > 400) keys.slice(0, keys.length-400).forEach(k => delete S.meta.days[k]);
-  save(); if(firstToday){ attCheck(); mailPing(); } MAIL_ASK = 1;
+  save(); if(firstToday){ attCheck(); mailPing(); pushPing(); } MAIL_ASK = 1;
   const ok = SES.finished.filter(f => f.ok).length, ng = SES.finished.length - ok;
   const CE = SES.course ? courseEnd(SES.course) : null; if(CE) sulkCalm("course");
   const PG = petGrant(ok, ng); topUpPresets(); if(CE && CE.ret){ try{ const p = petState(), cheap = PET_ITEMS.filter(i => i.t === 0); for(let k = 0; k < 2 && cheap.length; k++){ const it = cheap[Math.floor(Math.random() * cheap.length)]; p.inv[it.id] = (p.inv[it.id] || 0) + 1; } p.u = Date.now(); save(); }catch(_){} }
@@ -4292,7 +4304,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v226";
+const APP_VER = "v229";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -7182,7 +7194,7 @@ window.addEventListener("appinstalled", () => { A2HS_EVT = null; try{ a2hsState(
 function a2hsState(){ return S.meta.a2hs || (S.meta.a2hs = {}); }
 function a2hsPlat(){ if(isStandalone()) return "pwa"; const ua = navigator.userAgent || "";
   if(/Instagram|FBAN|FBAV|FB_IAB|FBIOS|FB4A|KAKAOTALK|Line\/|NAVER|DaumApps|Threads/i.test(ua)) return "iab";
-  if(A2HS_EVT) return "prompt"; if(isIOS()) return /CriOS|FxiOS|EdgiOS/.test(ua) ? "ios_other" : "ios"; if(/Android/i.test(ua)) return "android"; return ""; }
+  if(A2HS_EVT) return "prompt"; if(isIOS()) return "ios"; /* iOS 16.4+: Safari뿐 아니라 Chrome·Edge·Firefox도 공유 메뉴에 「홈 화면에 추가」가 있음 */ if(/Android/i.test(ua)) return "android"; return ""; }
 function a2hsWant(){ if(REC || !S.meta.setup || isStandalone()) return ""; const h = a2hsState(), pl = a2hsPlat();
   if(!pl || h.inst || (h.no || 0) >= 3 || Date.now() - (h.lastNo || 0) < 2 * 864e5 || attDays() < 1) return ""; return pl; }
 function a2hsBarHTML(){ if(EN()) return ""; const pl = a2hsWant(); if(!pl) return ""; const ja = S.meta.settings.ui === "ja";
@@ -7196,26 +7208,38 @@ async function a2hsGo(){ const pl = a2hsPlat(), ja = S.meta.settings.ui === "ja"
   if(pl === "prompt" && A2HS_EVT){ const ev = A2HS_EVT; A2HS_EVT = null; try{ ev.prompt(); const r = await ev.userChoice; track("a2hs_prompt", { o: r && r.outcome }); if(r && r.outcome === "accepted"){ a2hsState().inst = Date.now(); save(); const b = $("#a2hsBar"); if(b) b.remove(); } }catch(_){} return; }
   const share = `<svg width="18" height="22" viewBox="0 0 18 22" aria-hidden="true" style="vertical-align:-4px"><path d="M9 1v13M4.5 5.5 9 1l4.5 4.5" fill="none" stroke="#2f7cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 9H3.5A1.5 1.5 0 0 0 2 10.5v9A1.5 1.5 0 0 0 3.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 9H12" fill="none" stroke="#2f7cf6" stroke-width="2" stroke-linecap="round"/></svg>`;
   let body = "";
-  if(pl === "ios") body = `<ol class="a2hs-steps"><li>${ja ? `画面下（または上）の 共有ボタン ${share} をタップ` : `화면 아래(또는 위)의 공유 버튼 ${share} 누르기`}<small>${ja ? "見えなければ「…」→「共有」" : "안 보이면 「⋯」 → 「공유」"}</small></li><li>${ja ? "下にスクロールして <b>「ホーム画面に追加」</b>" : "아래로 내려서 <b>「홈 화면에 추가」</b>"}</li><li>${ja ? "右上の <b>「追加」</b>" : "오른쪽 위 <b>「추가」</b>"}</li></ol>
-    <div class="a2hs-keep" id="a2hsKeep"><p>${ja ? "⚠️ iPhoneのホーム画面アプリは Safari と保存場所が別。追加する前に記録を預けておけば、ホーム画面アプリで番号を入れるだけでそのまま続きから。" : "⚠️ iPhone 홈 화면 앱은 Safari와 저장 공간이 따로야. 추가하기 전에 기록을 맡겨 두면, 홈 화면 앱에서 번호만 넣으면 그대로 이어서 할 수 있다냥."}</p><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預ける（同期コードをオン）" : "기록 맡기기 (동기화 코드 켜기)"}</button></div>`;
-  else if(pl === "ios_other") body = `<p>${ja ? "iPhone では <b>Safari</b> で開くとホーム画面に追加できるニャ。下の番号をコピーして、Safari で meowca.app を開いたら「記録を取り込む」に入れてね。" : "iPhone에서는 <b>Safari</b>로 열어야 홈 화면에 추가할 수 있다냥. 아래 번호를 맡겨 두고, Safari에서 meowca.app을 연 뒤 번호를 넣으면 기록이 그대로 와."}</p><div class="a2hs-keep" id="a2hsKeep"><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預ける" : "기록 맡기기"}</button></div>`;
+  if(pl === "ios") body = `<ol class="a2hs-steps"><li>${ja ? `共有ボタン ${share} をタップ` : `공유 버튼 ${share} 누르기`}<small>${ja ? "Safari は画面下、Chrome はアドレスバーの右。見えなければ「…」→「共有」" : "Safari는 화면 아래, Chrome은 주소창 오른쪽. 안 보이면 「⋯」 → 「공유」"}</small></li><li>${ja ? "下にスクロールして <b>「ホーム画面に追加」</b>" : "아래로 내려서 <b>「홈 화면에 추가」</b>"}</li><li>${ja ? "右上の <b>「追加」</b>" : "오른쪽 위 <b>「추가」</b>"}</li></ol>
+    <div class="a2hs-keep" id="a2hsKeep"></div>`;
   else if(pl === "android") body = `<ol class="a2hs-steps"><li>${ja ? "右上の <b>⋮</b> メニュー" : "오른쪽 위 <b>⋮</b> 메뉴"}</li><li>${ja ? "<b>「ホーム画面に追加」</b> または <b>「アプリをインストール」</b>" : "<b>「홈 화면에 추가」</b> 또는 <b>「앱 설치」</b>"}</li></ol><p class="muted">${ja ? "記録はそのまま使えるニャ。" : "기록은 그대로 이어진다냥."}</p>`;
   else if(pl === "iab") body = `<p>${ja ? "Instagram・LINE などのアプリ内ブラウザではホーム画面に追加できないニャ。記録を預けてから、右上の <b>⋯</b> →「ブラウザで開く」で開いてね。" : "인스타·카톡 같은 앱 안 브라우저에서는 홈 화면 추가가 안 된다냥. 기록을 맡긴 다음, 오른쪽 위 <b>⋯</b> → 「외부 브라우저로 열기」(Safari·Chrome)로 열어 줘."}</p><div class="a2hs-keep" id="a2hsKeep"><button type="button" class="btn primary" id="a2hsKeepGo">📦 ${ja ? "記録を預けてリンクをコピー" : "기록 맡기고 링크 복사"}</button></div>`;
   const bg = openSheet(`<div class="a2hs-sheet"><h2>📲 ${ja ? "ホーム画面に追加" : "홈 화면에 추가"}</h2>${body}<p class="muted tiny">${ja ? "ホーム画面から初めて開くと おやつ +10 🎁" : "홈 화면에서 처음 열면 간식 +10 🎁"}</p></div>`);
-  const kg = bg.querySelector("#a2hsKeepGo"); if(kg) kg.onclick = async () => { kg.disabled = true; kg.textContent = "…";
+  const keepGo = async kg => { kg.disabled = true; kg.textContent = "…";
     try{ const code = await a2hsCode(), link = `https://meowca.app/#a2=${encodeURIComponent(code)}`;
       if(pl === "iab"){ try{ history.replaceState(null, "", location.pathname + location.search + "#a2=" + encodeURIComponent(code)); }catch(_){} }   // 「브라우저로 열기」가 지금 주소를 그대로 넘김 → 번호도 같이 감
       try{ await navigator.clipboard.writeText(pl === "iab" ? link : code); }catch(_){}
       $("#a2hsKeep").innerHTML = `<p>${ja ? "預けたニャ！ 番号（コピー済み）:" : "맡겼다냥! 번호 (복사됨):"}</p><div class="a2hs-code">${esc(code)}</div><p class="muted tiny">${pl === "iab" ? (ja ? "リンクもコピーしたニャ。ブラウザのアドレス欄に貼り付けてもOK。" : "링크도 복사했다냥. 브라우저 주소창에 붙여 넣어도 돼.") : (ja ? "ホーム画面アプリを開くと番号を聞くので、貼り付けてね。番号は他の人に教えないでね。" : "홈 화면 앱을 열면 번호를 물어보니까 붙여 넣어 줘. 번호는 남한테 알려 주지 마.")}</p>`; }
-    catch(_){ kg.disabled = false; kg.textContent = ja ? "もう一度" : "다시 시도"; toast(ja ? "ネットにつながらないニャ。もう一度ためしてね" : "인터넷 연결을 확인하고 다시 해 줘"); } }; }
+    catch(_){ kg.disabled = false; kg.textContent = ja ? "もう一度" : "다시 시도"; toast(ja ? "ネットにつながらないニャ。もう一度ためしてね" : "인터넷 연결을 확인하고 다시 해 줘"); } };
+  bg.addEventListener("click", e => { const kg = e.target.closest("#a2hsKeepGo"); if(kg && !kg.disabled) keepGo(kg); });
+  if(pl === "ios") a2hsKeepFill(ja); }
+// iPhone 홈 화면 앱은 브라우저와 저장 공간이 따로 → 기록 옮기기: 로그인이 기본(홈 화면 앱에서 같은 계정으로 로그인하면 끝), 로그인 못 쓰면(14세 미만 등) 번호
+async function a2hsKeepFill(ja){ const box = $("#a2hsKeep"); if(!box) return; const noteHead = ja ? "⚠️ iPhoneのホーム画面アプリはブラウザと保存場所が別。" : "⚠️ iPhone 홈 화면 앱은 브라우저와 저장 공간이 따로야.";
+  if(AUTH_USER || S.meta.acct){ box.innerHTML = `<p>${noteHead}${ja ? " ログイン済みだから、ホーム画面アプリで<b>同じアカウントでログイン</b>すればそのまま続きからできるニャ。" : " 로그인해 뒀으니까 홈 화면 앱에서 <b>같은 계정으로 로그인</b>하면 그대로 이어진다냥."}</p>`; return; }
+  const list = await authProviders(); if(!$("#a2hsKeep")) return;
+  const codeBtn = `<button type="button" class="${list.length ? "linkbtn" : "btn primary"}" id="a2hsKeepGo">${list.length ? (ja ? "ログインせずに番号で移す" : "로그인 없이 번호로 옮기기") : "📦 " + (ja ? "記録を預ける（同期コードをオン）" : "기록 맡기기 (동기화 코드 켜기)")}</button>`;
+  box.innerHTML = list.length ? `<p>${noteHead}${ja ? " 先にログインしておけば、ホーム画面アプリで同じアカウントでログインするだけで続きから。" : " 먼저 로그인해 두면, 홈 화면 앱에서 같은 계정으로 로그인만 하면 그대로 이어진다냥."}</p><div class="provs">${provButtons(list)}</div>${codeBtn}`
+    : `<p>${noteHead}${ja ? " 追加する前に記録を預けておけば、ホーム画面アプリで番号を入れるだけで続きから。" : " 추가하기 전에 기록을 맡겨 두면, 홈 화면 앱에서 번호만 넣으면 그대로 이어진다냥."}</p>${codeBtn}`;
+  box.querySelectorAll("[data-prov]").forEach(b => b.onclick = () => { track("a2hs_login", { p: b.dataset.prov, w: "keep" }); authStart(b.dataset.prov); }); }
 // 맡긴 번호로 기록 가져오기(홈 화면 앱 첫 실행 · #a2= 링크). moveIn(#move=)을 그대로 씀
 async function a2hsIn(code){ code = normCode(code); if(code.length !== 8) return false; code = code.slice(0, 4) + "-" + code.slice(4);
   try{ history.replaceState(null, "", location.pathname + location.search + "#move=" + encodeURIComponent(code)); }catch(_){}
   const ok = await moveIn(); try{ history.replaceState(null, "", location.pathname + location.search); }catch(_){} track("a2hs_in", { ok: !!ok }); if(ok) setTimeout(() => location.reload(), 900); return ok; }
 function a2hsAsk(){ const ja = S.meta.settings.ui === "ja" || /^ja/i.test(navigator.language || ""); a2hsState().asked = 1; save();
   const el = document.createElement("div"); el.className = "a2hs-in"; el.id = "a2hsIn";
-  el.innerHTML = `<div class="a2hs-in-c">${nm("st_love", 64)}<h2>${ja ? "Safari の記録を取り込む？" : "Safari에서 쓰던 기록 가져올래?"}</h2><p>${ja ? "預けた番号（XXXX-XXXX）を入れてね" : "맡겨 둔 번호(XXXX-XXXX)를 넣어 줘"}</p><input id="a2hsCodeIn" inputmode="text" autocapitalize="characters" autocomplete="off" maxlength="12" placeholder="ABCD-EFGH"><div class="row"><button type="button" class="btn" id="a2hsPaste">📋 ${ja ? "貼り付け" : "붙여넣기"}</button><button type="button" class="btn primary" id="a2hsInGo">${ja ? "取り込む" : "가져오기"}</button></div><button type="button" class="linkbtn" id="a2hsNew">${ja ? "はじめて使う / あとで" : "처음 써요 / 나중에"}</button></div>`;
+  el.innerHTML = `<div class="a2hs-in-c">${nm("st_love", 64)}<h2>${ja ? "ブラウザの記録を取り込む？" : "브라우저에서 쓰던 기록 가져올래?"}</h2><div id="a2hsInProv"></div><p id="a2hsInCodeP">${ja ? "預けた番号（XXXX-XXXX）を入れてね" : "맡겨 둔 번호(XXXX-XXXX)를 넣어 줘"}</p><input id="a2hsCodeIn" inputmode="text" autocapitalize="characters" autocomplete="off" maxlength="12" placeholder="ABCD-EFGH"><div class="row"><button type="button" class="btn" id="a2hsPaste">📋 ${ja ? "貼り付け" : "붙여넣기"}</button><button type="button" class="btn primary" id="a2hsInGo">${ja ? "取り込む" : "가져오기"}</button></div><button type="button" class="linkbtn" id="a2hsNew">${ja ? "はじめて使う / あとで" : "처음 써요 / 나중에"}</button></div>`;
   document.body.appendChild(el); const inp = el.querySelector("#a2hsCodeIn");
+  authProviders().then(list => { const pv = el.querySelector("#a2hsInProv"); if(!list.length || !pv) return;
+    pv.innerHTML = `<p>${ja ? "ログインしていたら、同じアカウントでログインするだけ" : "로그인해 뒀다면 같은 계정으로 로그인만 하면 돼"}</p><div class="provs">${provButtons(list)}</div><p class="muted tiny">${ja ? "番号で預けた人は下に入力" : "번호로 맡긴 사람은 아래에 입력"}</p>`;
+    pv.querySelectorAll("[data-prov]").forEach(b => b.onclick = () => { track("a2hs_login", { p: b.dataset.prov, w: "pwa" }); authStart(b.dataset.prov); }); });
   el.querySelector("#a2hsPaste").onclick = async () => { try{ const v = await navigator.clipboard.readText(); const m = String(v || "").toUpperCase().match(/[0-9A-Z]{4}-?[0-9A-Z]{4}/); if(m) inp.value = m[0]; }catch(_){ inp.focus(); } };
   el.querySelector("#a2hsInGo").onclick = async () => { const b = el.querySelector("#a2hsInGo"); b.disabled = true; const ok = await a2hsIn(inp.value); if(!ok){ b.disabled = false; inp.focus(); } else el.remove(); };
   el.querySelector("#a2hsNew").onclick = () => { track("a2hs_in", { ok: false, skip: 1 }); el.remove(); }; }
@@ -7252,9 +7276,35 @@ function mailBind(root){ (root || document).querySelectorAll(".mail-card").forEa
 // 공부한 날: 서버에 마지막 공부일·연속·출석만 알림(메일 문구를 맞추고 공부한 날엔 안 보내려고)
 function mailPing(){ const m = mailState(); if(!m.tok || !m.on || !MAIL_ON) return; const c = mailCtx();
   sbRpc("mail_ping", { p_tok: m.tok, p_last: c.last, p_streak: c.streak, p_days: c.days, p_next_d: c.next_d, p_next_name: c.next_name }).catch(() => {}); }
+
+// ④ 웹 푸시 알림(12-05) — 안드로이드 브라우저·iPhone 홈 화면 앱(iOS 16.4+)에서. 버튼을 눌러 허락한 사람만, 메일과 같은 규칙(쉬는 날 저녁 19시, 1·2·3·5·7·14·30일째)
+const VAPID_PUB = "BMHfu4f8MI6HT7Ih_0D18sVkt9CC-HKQEv5D8klhICq0WVieNpZor9ef0aSB4061jrRkiSg2QmW1vq7fz0uIovs";
+function pushState(){ return S.meta.push || (S.meta.push = {}); }
+const pushCan = () => !REC && !EN() && "serviceWorker" in navigator && "PushManager" in window && "Notification" in window && location.protocol === "https:" && (!isIOS() || isStandalone());
+const pushOn = () => !!(pushState().tok && typeof Notification !== "undefined" && Notification.permission === "granted");
+function pushCardHTML(w){ const ja = S.meta.settings.ui === "ja";
+  return `<div class="mail-card push-card" data-w="${w}"><b>🔔 ${ja ? "勉強を休んだ日の夜、ネコが通知で起こそうか？" : "공부 쉰 날 저녁, 냥이가 알림으로 깨워 줄까?"}</b><small>${ja ? "1日1回まで・メールアドレス不要・いつでも停止OK" : "하루 한 번까지 · 이메일 필요 없음 · 언제든 끌 수 있어"}</small><div class="row"><button type="button" class="btn primary sm push-go">${ja ? "通知を受け取る" : "알림 받기"}</button>${w !== "set" ? `<button type="button" class="linkbtn push-no">${ja ? "いらない" : "괜찮아"}</button>` : ""}</div></div>`; }
+function u8(b64){ const s = atob(b64.replace(/-/g, "+").replace(/_/g, "/") + "===".slice((b64.length + 3) % 4)); return Uint8Array.from(s, c => c.charCodeAt(0)); }
+async function pushSub(w){ const ja = S.meta.settings.ui === "ja"; track("push_try", { w });
+  try{ const perm = await Notification.requestPermission(); track("push_perm", { r: perm, w }); if(perm !== "granted"){ toast(ja ? "通知がオフのままだニャ。設定アプリでオンにできるニャ" : "알림이 꺼져 있다냥. 휴대폰 설정에서 켤 수 있어"); return false; }
+    const reg = await navigator.serviceWorker.ready; let sub = await reg.pushManager.getSubscription(); if(!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: u8(VAPID_PUB) });
+    const r = await fetch(MAIL_FN, { method: "POST", headers: { apikey: SB_KEY, "content-type": "application/json" }, body: JSON.stringify(Object.assign({ act: "psub", sub: sub.toJSON(), lang: S.meta.settings.ui, tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || "") }, mailCtx())) });
+    const j = await r.json().catch(() => ({})); if(!r.ok || !j.ok) throw new Error(j.code || "http" + r.status);
+    const ps = pushState(); ps.tok = j.tok; ps.at = Date.now(); save(); track("push_ok", { w }); toast(ja ? "🔔 通知オン！休んだ日の夜だけ鳴らすニャ" : "🔔 알림 켰다냥! 쉰 날 저녁에만 울릴게"); return true; }
+  catch(e){ track("push_err", { w, e: String(e.message || e).slice(0, 30) }); toast(ja ? "通知をオンにできなかったニャ。もう一度ためしてね" : "알림을 못 켰다냥. 다시 해 줘"); return false; } }
+function pushBind(root){ (root || document).querySelectorAll(".push-card").forEach(c => { const w = c.dataset.w, go = c.querySelector(".push-go"), no = c.querySelector(".push-no");
+  if(!pushBind["_" + w]){ pushBind["_" + w] = 1; track("push_show", { w }); }
+  go.onclick = async () => { go.disabled = true; const ok = await pushSub(w); if(ok){ c.remove(); pushRender(); if(w !== "set") closePop(); } else go.disabled = false; };
+  if(no) no.onclick = () => { const ps = pushState(); ps.no = (ps.no || 0) + 1; ps.lastNo = Date.now(); save(); track("push_no"); c.remove(); }; }); }
+function pushPing(){ const ps = pushState(); if(!ps.tok) return; const c = mailCtx(); sbRpc("push_ping", { p_tok: ps.tok, p_last: c.last, p_streak: c.streak, p_days: c.days, p_next_d: c.next_d, p_next_name: c.next_name }).catch(() => {}); }
+function pushWant(){ if(!pushCan() || pushOn() || KID()) return false; const ps = pushState(); return (ps.no || 0) < 2 && Date.now() - (ps.lastNo || 0) >= 3 * 864e5 && !(typeof Notification !== "undefined" && Notification.permission === "denied"); }
+function pushRender(){ const box = $("#pushBox"); if(!box) return; if(!pushCan() || KID()){ box.innerHTML = ""; return; } const ja = S.meta.settings.ui === "ja";
+  if(pushOn()){ box.innerHTML = `<div class="mail-set"><span>🔔 ${ja ? "学習リマインド通知: オン" : "학습 알림(푸시): 켜짐"}</span><button type="button" class="btn sm" id="pushOff">${ja ? "停止" : "끄기"}</button></div>`;
+    $("#pushOff").onclick = async () => { const ps = pushState(); try{ await sbRpc("push_unsub", { p_tok: ps.tok }); }catch(_){} try{ const reg = await navigator.serviceWorker.ready, sub = await reg.pushManager.getSubscription(); if(sub) await sub.unsubscribe(); }catch(_){} ps.tok = null; save(); track("push_off"); toast(ja ? "通知を止めたニャ" : "알림을 껐다냥"); pushRender(); }; return; }
+  box.innerHTML = pushCardHTML("set"); pushBind(box); }
 // 판을 끝내고 홈으로 돌아왔을 때 한 번(MAIL_ASK는 finishSession이 켬). 판 끝·홈 화면 높이 규칙 때문에 화면 안이 아니라 아래에서 올라오는 창
 let MAIL_ASK = 0;
-function mailAsk(){ if(!MAIL_ASK || SES || POP || S.meta.days[today()] !== true) return false; const h = mailFinHTML(); if(!h) { MAIL_ASK = 0; return false; } MAIL_ASK = 0;
+function mailAsk(){ if(!MAIL_ASK || SES || POP || S.meta.days[today()] !== true) return false; if(pushWant()){ MAIL_ASK = 0; const bg = openSheet(`<div class="mail-sheet">${pushCardHTML("home")}</div>`); pushBind(bg); const no = bg.querySelector(".push-no"); if(no) no.addEventListener("click", () => closePop()); return true; } const h = mailFinHTML(); if(!h) { MAIL_ASK = 0; return false; } MAIL_ASK = 0;
   const bg = openSheet(`<div class="mail-sheet">${h}</div>`); mailBind(bg); const no = bg.querySelector(".mail-no"); if(no) no.addEventListener("click", () => closePop()); return true; }
 function mailFinHTML(){ if(!mailOk()) return ""; const m = mailState(); if(m.tok || (m.no || 0) >= 2 || Date.now() - (m.lastNo || 0) < 3 * 864e5) return ""; return mailFormHTML("home"); }
 // 설정 「👤 내 계정」 안: 받는 중이면 주소·끄기, 아니면 신청
@@ -7262,8 +7312,8 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
   if(m.tok && m.on){ box.innerHTML = `<div class="mail-set"><span>📬 ${ja ? "学習リマインドメール" : "학습 알림 메일"}: <b>${esc(m.e || "")}</b></span><button type="button" class="btn sm" id="mailOff">${ja ? "停止" : "그만 받기"}</button></div>`;
     $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
   box.innerHTML = mailFormHTML("set"); mailBind(box); }
-{ const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); }catch(_){} return r; }; }
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
+{ const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);

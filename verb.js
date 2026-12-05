@@ -190,6 +190,13 @@ details.vb-range summary small{color:var(--muted,#7A6E5F);font-weight:400;margin
 .vb-tbl button:first-of-type{border-top:0} .vb-tbl button span{color:var(--muted,#7A6E5F);font-size:13px} .vb-tbl button b{font-size:16px}
 .vb-tbl b.x{background:#FFE14D;border-radius:6px;padding:0 6px}
 @media (prefers-reduced-motion: reduce){ .vb-cat,.vb-mon,.vb-hp i u{transition:none} .vb-cat.hurt,.vb-mon.hurt{animation:none} .vb-dmg{animation:none;opacity:0} }
+/* 다크 모드(12-05 「흰 버튼에 흰 글씨」): 흰 바탕 칸은 어두운 칸으로, 노란 형광펜·밝은 경기장 위 글씨는 늘 진한 색 */
+.vb-tbl b.x,.vb-ml li b,.vb-arena{color:#1E1A16}
+@media (prefers-color-scheme:dark){
+.vb-chip,.vb-search,.vb-opt,.vb-type input,.vb-acc button{background:#262a35;border-color:rgba(236,238,242,.16);color:var(--ink,#eceef2)}
+.vb-opt.ok{background:rgba(47,160,100,.22)} .vb-opt.ng{background:rgba(220,110,80,.2)}
+.vb-tag.p{color:var(--ink,#eceef2)} .vb-verb.mix{background:rgba(244,233,210,.1)}
+}
 `;
 const CAT = n => `cat/melt/cat_${n}.svg`;
 function monSVG(grp, label){ const C = { irr: ["#6B3FA0", "#9C6BD6"], stem: ["#2F6F4F", "#5FA880"], spell: ["#B4532A", "#E08A5C"], reg: ["#3E6FB0", "#7DA6DA"], mix: ["#1E1A16", "#5A5048"] }[grp] || ["#1E1A16", "#5A5048"];
