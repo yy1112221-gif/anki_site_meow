@@ -30,8 +30,11 @@ async def main():
     ok("홈 화면 추가 배너", await pg.evaluate("()=>!!document.querySelector('#a2hsBar')"))
     await pg.click("#a2hsGo"); await pg.wait_for_selector("#a2hsKeep button, #a2hsKeep .provs", timeout=8000)
     ok("iPhone 안내: 공유→홈 화면에 추가 + 기록 맡기기", await pg.evaluate("()=>{const s=document.querySelector('.a2hs-sheet'); return !!s && /홈 화면에 추가/.test(s.textContent) && !!s.querySelector('#a2hsKeepGo')}"))
+    await pg.wait_for_selector(".a2hs-sheet", timeout=8000)
     ok("iPhone Chrome도 같은 안내(공유→홈 화면에 추가, Safari로 보내지 않음)", await pg.evaluate("()=>{const s=document.querySelector('.a2hs-sheet').textContent; return /Chrome은 주소창/.test(s) && !/Safari로 열어야/.test(s)}"))
-    await pg.evaluate("()=>{ window.__t.S().meta.acct='google'; document.querySelector('.sheet-bg .x').click(); }"); await pg.click("#a2hsGo"); await pg.wait_for_timeout(300)
+    await pg.evaluate("()=>{ window.__t.S().meta.acct='google'; document.querySelector('.sheet-bg .x').click(); }"); await pg.wait_for_selector("#a2hsGo", timeout=8000); await pg.click("#a2hsGo")
+    try: await pg.wait_for_function("()=>{const s=document.querySelector('.a2hs-sheet'); return s && /같은 계정으로 로그인/.test(s.textContent)}", timeout=8000)
+    except Exception: pass
     ok("로그인한 사람은 번호 없이 '같은 계정으로 로그인' 안내", await pg.evaluate("()=>{const s=document.querySelector('.a2hs-sheet'); return /같은 계정으로 로그인/.test(s.textContent) && !s.querySelector('#a2hsKeepGo')}"))
     await pg.evaluate("()=>{ window.__t.S().meta.acct=null; document.querySelector('.sheet-bg .x').click(); }")
     await pg.click("#a2hsX"); ok("닫으면 2일 동안 안 보임", await pg.evaluate("()=>!window.__t.a2hsWant() && !document.querySelector('#a2hsBar')"))
