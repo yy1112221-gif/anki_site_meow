@@ -4196,7 +4196,7 @@ function renderHow(){ try{ bindCorner(); renderAuthBox(); }catch(e){}
   $("#setUi").value = st.ui; $("#setNew").value = st.newLimit; $("#setWrite").checked = st.writing; $("#setOrder").value = st.newOrder || "added"; $("#setSign").value = String(st.signCat == null ? 60 : st.signCat); $("#setHf").checked = !!st.handsFree; $("#setSpeak").checked = st.speaking; $("#setAccent").checked = st.strictAccent; $("#accentRow").style.display = /^(es|fr|de|it|pt)$/.test(st.lang || "es") ? "" : "none";   // 악센트 기호가 있는 라틴 글자 언어에서만 $("#setEmail").value = st.email || ""; $("#setRate").value = st.rate || 0.8; $("#rateOut").textContent = "×" + Number(st.rate || 0.8).toFixed(2); fillVoices();
 }
 function setUiLang(v){
-  S.meta.settings.ui = v; save(); applyUi();
+  S.meta.settings.ui = v; save(); applyUi(); try{ snFrSync(); }catch(_){}   // 12-05 화면 말을 바꿔도 아래 「友だち」가 남던 것
   if(SES){ const it = SES.queue[0]; const c = it && S.cards[it.id]; if(c && !SES.state.answered) renderItem(c, it.mode); }
 }
 $("#setUi").onchange = e => setUiLang(e.target.value);

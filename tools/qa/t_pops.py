@@ -50,6 +50,12 @@ async def main():
             if k in seen or "btn.prov" in r["sel"] or r["cr"] >= MIN: continue
             seen.add(k); BAD.append(f"[{scheme}/{ui}] {name}: {r['cr']} {r['sel'][:50]} 「{r['t']}」 {r['fg']} on {r['bg']}")
         await ctx.close()
+    # 화면 말을 일본어 → 한국어로 바꾸면 아래 친구 버튼도 바뀌어야 함(12-05 한국어 화면에 「友だち」)
+    pg = await b.new_page(); await pg.goto("http://localhost:8765/index.html")
+    await pg.evaluate("s=>localStorage.setItem('focus-vocab-v1', s)", json.dumps(state("ja", "es"))); await pg.reload(); await pg.wait_for_timeout(1500)
+    await pg.evaluate(CLEAN, OV); await pg.evaluate("()=>{ document.querySelector('#uiBtn').click(); document.querySelector('[data-ui=ko]').click(); }"); await pg.wait_for_timeout(500)
+    fr = await pg.evaluate("()=>document.querySelector('#snFr small').textContent")
+    if fr != "친구": BAD.append(f"한국어로 바꾼 뒤 친구 버튼이 「{fr}」")
     await b.close()
   for x in BAD: print("❌", x)
   miss = [p for p, _ in POPS if p not in opened]
