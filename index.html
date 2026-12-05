@@ -1183,6 +1183,29 @@ body:is(:not([data-view]),[data-view="today"]):not(.focus):has(#sessionStart:not
 .rm-re{position:absolute;z-index:6;left:50%;transform:translateX(-50%);bottom:calc(14px + min(62px,9cqh) + 6px + env(safe-area-inset-bottom));background:var(--rtag)!important;border-radius:12px;padding:3px 10px!important;font-size:12px}
 @container (max-height:700px){ .rm .rm-tag{height:21px;font-size:10.5px;padding:0 7px} .rm-say .bubble{font-size:13px;padding:6px 12px!important} .rm-hud .rm-pill{height:28px;font-size:12px} }
 @media (prefers-reduced-motion:reduce){.rm-catimg{transition:none}}
+/* ══════════ 냥이 방 세계관: 모든 화면이 방 안 (12-05). 바탕 = 방 벽(낮: 분홍 줄무늬 / 밤: 남보라), 팝업·쪽지 = 먹선 테두리 종이 ══════════ */
+:root{--wall1:#FFE6EE;--wall2:#FFF1E6;--wstripe:rgba(217,74,126,.05);--inkline:#2E1F27;--floorc:#E9C7A5;--bg:#FFEFEA;--pop:#FFFDF9}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){--wall1:#2A2140;--wall2:#33274A;--wstripe:rgba(255,255,255,.025);--inkline:#120C18;--floorc:#3B2C3A;--bg:#2B2242;--pop:#2B2440} }
+:root[data-theme="dark"]{--wall1:#2A2140;--wall2:#33274A;--wstripe:rgba(255,255,255,.025);--inkline:#120C18;--floorc:#3B2C3A;--bg:#2B2242;--pop:#2B2440}
+#rain{display:none!important}
+html,body{background:var(--wall2)}
+body{background:repeating-linear-gradient(90deg,transparent 0 34px,var(--wstripe) 34px 68px),linear-gradient(180deg,var(--wall1),var(--wall2)) fixed;min-height:100vh;min-height:100dvh}
+/* 학습 판: 문제는 냥이가 내민 쪽지, 아래는 방 바닥 */
+body.focus #sessionBox .stage{position:relative}
+body.focus #sessionBox .stage > div:has(> .word){background:var(--pop);border:2.6px solid var(--inkline);border-radius:6px 22px 22px 22px;padding:12px 16px;box-shadow:0 6px 0 rgba(46,31,39,.08);transform:rotate(-.6deg);max-width:100%}
+/* 팝업: 먹선 테두리 종이 + 위에서 빼꼼 내다보는 냥이 */
+.santa-card{border:2.6px solid var(--inkline)!important;border-radius:28px!important;position:relative;margin-top:54px}
+.santa-card::before{content:"";position:absolute;left:50%;top:-63px;width:124px;height:76px;margin-left:-62px;background:url(cat/card/cat_a_love.png) center top/124px auto no-repeat;pointer-events:none}
+.sheet{border-top:2.6px solid var(--inkline)!important}
+#riskPop .rp-card{border:2.6px solid var(--inkline)}
+/* 설정 맨 위: 내 냥이 방 한 줄 */
+.how-room{position:relative;height:150px;border-radius:26px;overflow:hidden;border:2.6px solid var(--inkline);background:repeating-linear-gradient(90deg,transparent 0 34px,var(--wstripe) 34px 68px),linear-gradient(180deg,var(--wall1),var(--wall2));flex:none}
+.how-room::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38px;background:var(--floorc);border-top:2.6px solid var(--inkline)}
+.how-room img{position:absolute;z-index:1;left:14px;bottom:14px;width:128px}
+.how-room .hr-t{position:absolute;z-index:1;left:156px;right:12px;top:22px;display:flex;flex-direction:column;gap:6px}
+.how-room .hr-t b{font-size:1.25rem;font-weight:900;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.how-room .hr-s{display:flex;gap:6px;flex-wrap:wrap}
+.how-room .hr-s span,.how-room .hr-s button{display:inline-flex;align-items:center;gap:3px;height:26px;padding:0 9px;border-radius:13px;background:var(--pop);border:0;color:var(--ink);font:inherit;font-size:.74rem;font-weight:800;box-shadow:0 2px 6px rgba(0,0,0,.1);cursor:pointer}
 </style>
 </head>
 <body>
@@ -4304,6 +4327,10 @@ document.querySelectorAll("#filters button").forEach(b => b.onclick = () => { FI
 
 /* ───────── しくみ・設定 ───────── */
 function renderHow(){ try{ bindCorner(); renderAuthBox(); }catch(e){}
+  try{ const v = $("#view-how"); let hr = $("#howRoom"); if(!hr){ hr = document.createElement("div"); hr.id = "howRoom"; hr.className = "how-room"; v.prepend(hr); }   // 12-05 냥이 방: 설정 맨 위에 내 냥이·기록 한 줄
+    const ja = S.meta.settings.ui === "ja", en = EN(), nd = Object.values(S.meta.days || {}).filter(x => x === true || (x && typeof x === "object")).length;
+    hr.innerHTML = `<img src="${NM_BASE}card/cat_b_happy.png" alt=""><div class="hr-t"><b>${esc(myNick() || (en ? "My cat room" : ja ? "わたしのネコ部屋" : "내 냥이 방"))}</b><div class="hr-s"><span>🔥 ${streak()}${en ? "d" : ja ? "日" : "일"}</span><span>🐾 ${nd}${en ? " days" : ja ? "日出席" : "일 출석"}</span><span>📚 ${cardsHere().length}</span><button type="button" id="howBrag">📸 ${en ? "Show off" : ja ? "自慢する" : "자랑하기"}</button></div></div>`;
+    $("#howBrag").onclick = () => { showView("today"); openPet(); setTimeout(() => { const pb = $("#petBrag"); if(pb) pb.click(); }, 450); }; }catch(e){}
   const x = t(), counts = [0,0,0,0,0,0]; let mastered = 0;
   cardsHere().forEach(c => { if(c.mastered) mastered++; else counts[Math.min(c.level, 5)]++; });
   $("#ladder").innerHTML = x.levels.map((n,i) => `<div class="rung${counts[i] ? " hi" : ""}"><b>${counts[i]}</b><span>${n}</span></div>`).join("") + `<div class="rung${mastered ? " hi" : ""}"><b>${mastered}</b><span>${x.chipDone}</span></div>`;
