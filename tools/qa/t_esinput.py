@@ -52,6 +52,19 @@ async def main():
     ok("P5 난이도는 단어장 레벨(naranja·abuela = A)", lv.get("naranja")=="A" and lv.get("abuela")=="A", lv)
     sc3=await pg.evaluate("""async()=>{ const L=await window.__t.scoreOcrWords("¿Dónde está la estación? —preguntó el niño.\\nMañana iremos a la montaña."); const w=L.find(x=>x.word==='estación'); return w&&w.line; }""")
     ok("P7 예문에 ¿ 가 남음", (sc3 or "").startswith("¿Dónde"), sc3)
+    # 동사 뿌수기 「내 단어장」 묶음(12-05 사용자 요청): 단어장에 넣은 동사(활용형·재귀형 포함)만 모임, 활용 데이터 없는 동사는 안내
+    await pg.evaluate("""()=>{ const t=window.__t, S=t.S(); const mk=(id,w)=>S.cards[id]={id,lang:'es',word:w,meaning:'',deck:'default',isNew:true,log:[]};
+      mk('v1','tener'); mk('v2','hablo'); mk('v3','levantarse'); mk('v4','intentar'); mk('v5','la casa'); t.save(); }""")
+    await pg.evaluate("()=>window.__t.vbOpen()"); await pg.wait_for_timeout(1500)
+    await pg.click('[data-g="mine"]'); await pg.wait_for_timeout(400)
+    vb=await pg.evaluate("()=>({v:[...document.querySelectorAll('#vbGrid [data-v]')].map(b=>b.dataset.v).filter(v=>v!=='*'), note:(document.querySelector('#vbGrid .vb-sub')||{}).textContent||''})")
+    ok("동사 뿌수기 「내 단어장」: tener·hablar(hablo)만", sorted(vb["v"])==["hablar","tener"], vb)
+    ok("동사 뿌수기 「내 단어장」: 데이터 없는 동사 안내(intentar·levantarse)", "intentar" in vb["note"] and "levantarse" in vb["note"], vb["note"])
+    await pg.click('#vbGrid [data-v="*"]'); await pg.wait_for_timeout(300); await pg.click('[data-a="battle"]'); await pg.wait_for_timeout(1500)
+    qv=await pg.evaluate("()=>document.querySelector('#vbQ')?.innerText||''")
+    ok("「내 단어장」 섞어서 격투는 내 동사로 출제", ("tener" in qv or "hablar" in qv), qv[:120])
+    await pg.evaluate("()=>{ const c=document.querySelector('.vb-top [data-a]'); if(c) c.click(); const x=document.querySelector('.vb-top [data-a=\"close\"]'); if(x) x.click(); }"); await pg.wait_for_timeout(300)
+    await pg.evaluate("()=>{ const S=window.__t.S(); ['v1','v2','v3','v4','v5'].forEach(k=>delete S.cards[k]); S.meta.vb.grp='irr'; window.__t.save(); }")
     # 사진 끝까지(글자 인식 엔진을 인터넷에서 받음)
     async def photo(img):
       await pg.evaluate("()=>{ window.__t.showView('add'); const p=document.querySelector('button.am[data-panel=\"photo\"]'); if(p) p.click(); document.querySelectorAll('#ocrQueue .oq-x').forEach(x=>x.click()); const c=document.querySelector('#oqClear'); if(c) c.click(); }")
