@@ -12,7 +12,18 @@
    "ex": [
     "올해는 진짜 갓생 살 거야.",
     "아침 6시 기상이라니, 갓생이네."
-   ]
+   ],
+   "en": "productive, well-lived life",
+   "tr": {
+    "ja": [
+     "今年こそ、ちゃんとした毎日を送るんだ。",
+     "朝6時起き？めっちゃ充実してるじゃん。"
+    ],
+    "en": [
+     "This year I'm really going to get my life together.",
+     "Up at 6 a.m.? Look at you living your best life."
+    ]
+   }
   },
   {
    "t": "킹받네",
@@ -24,7 +35,18 @@
    "ex": [
     "아 진짜 킹받네.",
     "그 표정 너무 킹받네ㅋㅋ"
-   ]
+   ],
+   "en": "so annoying (jokingly)",
+   "tr": {
+    "ja": [
+     "あー、マジでムカつく。",
+     "その顔、めっちゃイラッとするw"
+    ],
+    "en": [
+     "Ugh, that's so annoying.",
+     "That face is so annoying lol"
+    ]
+   }
   },
   {
    "t": "중꺾마",
@@ -36,7 +58,18 @@
    "ex": [
     "시험 망쳐도 중꺾마야.",
     "결국 중꺾마지."
-   ]
+   ],
+   "en": "what matters is not giving up",
+   "tr": {
+    "ja": [
+     "テストがダメでも、大事なのは折れない心だよ。",
+     "結局、折れない心が大事なんだよ。"
+    ],
+    "en": [
+     "Even if you bomb the test, what matters is not giving up.",
+     "In the end, it's all about not giving up."
+    ]
+   }
   },
   {
    "t": "오운완",
@@ -48,7 +81,18 @@
    "ex": [
     "헬스장 다녀왔다, 오운완!",
     "오운완 인증샷 올렸어."
-   ]
+   ],
+   "en": "today's workout done",
+   "tr": {
+    "ja": [
+     "ジム行ってきた、今日の運動完了！",
+     "今日の運動完了の写真上げたよ。"
+    ],
+    "en": [
+     "Hit the gym. Workout done for today!",
+     "Posted my workout-done pic."
+    ]
+   }
   },
   {
    "t": "점메추",
@@ -60,7 +104,18 @@
    "ex": [
     "점메추 좀 해 줘.",
     "오늘 점메추 받아요."
-   ]
+   ],
+   "en": "lunch suggestions, please",
+   "tr": {
+    "ja": [
+     "お昼のおすすめ教えて。",
+     "今日のお昼、おすすめ募集中。"
+    ],
+    "en": [
+     "Got any lunch ideas for me?",
+     "Taking lunch suggestions today."
+    ]
+   }
   },
   {
    "t": "저메추",
@@ -72,7 +127,18 @@
    "ex": [
     "배고파, 저메추 부탁해.",
     "저메추 해 주면 사 줄게."
-   ]
+   ],
+   "en": "dinner suggestions, please",
+   "tr": {
+    "ja": [
+     "お腹すいた、晩ごはんのおすすめ教えて。",
+     "晩ごはん決めてくれたらおごるよ。"
+    ],
+    "en": [
+     "I'm hungry. Tell me what to eat for dinner.",
+     "Pick dinner for me and I'll treat you."
+    ]
+   }
   },
   {
    "t": "스불재",
@@ -84,7 +150,18 @@
    "ex": [
     "밤샘 공부는 완전 스불재야.",
     "마감 미룬 건 스불재지 뭐."
-   ]
+   ],
+   "en": "self-inflicted disaster",
+   "tr": {
+    "ja": [
+     "徹夜で勉強とか、完全に自業自得だよ。",
+     "締め切りまで後回しにしたのは自業自得だよね。"
+    ],
+    "en": [
+     "Pulling an all-nighter? Totally self-inflicted.",
+     "Putting things off until the deadline was my own fault."
+    ]
+   }
   },
   {
    "t": "꾸안꾸",
@@ -96,7 +173,18 @@
    "ex": [
     "오늘 패션 꾸안꾸 느낌이다.",
     "꾸안꾸가 제일 어려워."
-   ]
+   ],
+   "en": "effortlessly stylish",
+   "tr": {
+    "ja": [
+     "今日の服、頑張ってない感じのおしゃれだね。",
+     "頑張ってないように見せるのが一番難しい。"
+    ],
+    "en": [
+     "Your outfit today has that effortless vibe.",
+     "Looking effortless is the hardest part."
+    ]
+   }
   },
   {
    "t": "내돈내산",
@@ -108,7 +196,18 @@
    "ex": [
     "이 리뷰는 내돈내산이야.",
     "내돈내산 후기라 믿을 만해."
-   ]
+   ],
+   "en": "bought with my own money (not sponsored)",
+   "tr": {
+    "ja": [
+     "このレビュー、自腹で買ったやつだよ。",
+     "自腹レビューだから信用できる。"
+    ],
+    "en": [
+     "I bought this with my own money. Not sponsored.",
+     "It's a self-paid review, so you can trust it."
+    ]
+   }
   },
   {
    "t": "얼죽아",
@@ -120,7 +219,18 @@
    "ex": [
     "한겨울에도 난 얼죽아야.",
     "얼죽아라서 따뜻한 건 안 마셔."
-   ]
+   ],
+   "en": "iced Americano, even in winter",
+   "tr": {
+    "ja": [
+     "真冬でも私はアイスアメリカーノ派。",
+     "アイス派だから、温かいのは飲まない。"
+    ],
+    "en": [
+     "Even in the dead of winter, I'm iced Americano all the way.",
+     "I'm iced-only, so I don't drink hot coffee."
+    ]
+   }
   },
   {
    "t": "소확행",
@@ -132,7 +242,18 @@
    "ex": [
     "퇴근길 붕어빵이 내 소확행이야.",
     "소확행을 찾자."
-   ]
+   ],
+   "en": "small but certain happiness",
+   "tr": {
+    "ja": [
+     "帰り道のたい焼きが、私の小さな幸せ。",
+     "小さな幸せを見つけよう。"
+    ],
+    "en": [
+     "A fish-shaped pastry on the way home is my little joy.",
+     "Let's find the little joys."
+    ]
+   }
   },
   {
    "t": "갑분싸",
@@ -144,7 +265,18 @@
    "ex": [
     "그 말 하자마자 갑분싸 됐어.",
     "갑분싸 만들지 마."
-   ]
+   ],
+   "en": "mood suddenly dies",
+   "tr": {
+    "ja": [
+     "その一言で、一気に場がシラけた。",
+     "場をシラけさせないで。"
+    ],
+    "en": [
+     "The mood died the second that was said.",
+     "Don't kill the mood."
+    ]
+   }
   },
   {
    "t": "TMI",
@@ -156,7 +288,18 @@
    "ex": [
     "TMI인데 나 오늘 양말 짝짝이야.",
     "그건 좀 TMI다."
-   ]
+   ],
+   "en": "too much information",
+   "tr": {
+    "ja": [
+     "どうでもいい話だけど、今日靴下が左右バラバラなんだ。",
+     "それはちょっと言わなくていい情報だね。"
+    ],
+    "en": [
+     "TMI, but I'm wearing mismatched socks today.",
+     "That's a bit TMI."
+    ]
+   }
   },
   {
    "t": "찐",
@@ -168,7 +311,18 @@
    "ex": [
     "이거 찐 맛집이야.",
     "너 찐친이다."
-   ]
+   ],
+   "en": "real, legit",
+   "tr": {
+    "ja": [
+     "ここ、ガチでおいしい店だよ。",
+     "お前、本物の親友だな。"
+    ],
+    "en": [
+     "This place is legit good.",
+     "You're a true friend."
+    ]
+   }
   },
   {
    "t": "찐친",
@@ -180,7 +334,18 @@
    "ex": [
     "우린 십 년 된 찐친이야.",
     "찐친이라 막말도 괜찮아."
-   ]
+   ],
+   "en": "true friend",
+   "tr": {
+    "ja": [
+     "私たち、10年来の親友なんだ。",
+     "親友だから、何言っても大丈夫。"
+    ],
+    "en": [
+     "We've been real friends for ten years.",
+     "We're that close, so we can say anything."
+    ]
+   }
   },
   {
    "t": "존맛",
@@ -192,7 +357,18 @@
    "ex": [
     "이 떡볶이 존맛이다.",
     "여기 진짜 존맛."
-   ]
+   ],
+   "en": "super delicious",
+   "tr": {
+    "ja": [
+     "このトッポッキ、めっちゃうまい。",
+     "ここマジでうまい。"
+    ],
+    "en": [
+     "This tteokbokki is crazy good.",
+     "This place is seriously delicious."
+    ]
+   }
   },
   {
    "t": "꿀잼",
@@ -204,7 +380,18 @@
    "ex": [
     "이 드라마 꿀잼이야.",
     "어제 모임 꿀잼이었어."
-   ]
+   ],
+   "en": "super fun",
+   "tr": {
+    "ja": [
+     "このドラマ、めっちゃ面白い。",
+     "昨日の集まり、めっちゃ楽しかった。"
+    ],
+    "en": [
+     "This drama is so good.",
+     "Yesterday's hangout was a blast."
+    ]
+   }
   },
   {
    "t": "노잼",
@@ -216,7 +403,18 @@
    "ex": [
     "그 영화 완전 노잼.",
     "노잼이라 졸았어."
-   ]
+   ],
+   "en": "boring",
+   "tr": {
+    "ja": [
+     "あの映画、全然面白くない。",
+     "つまらなすぎて寝ちゃった。"
+    ],
+    "en": [
+     "That movie was so boring.",
+     "It was so boring I dozed off."
+    ]
+   }
   },
   {
    "t": "핵",
@@ -228,7 +426,18 @@
    "ex": [
     "오늘 핵피곤해.",
     "이거 핵귀엽다."
-   ]
+   ],
+   "en": "super, extremely",
+   "tr": {
+    "ja": [
+     "今日、超疲れた。",
+     "これ超かわいい。"
+    ],
+    "en": [
+     "I'm super tired today.",
+     "This is super cute."
+    ]
+   }
   },
   {
    "t": "인싸",
@@ -240,7 +449,18 @@
    "ex": [
     "걔는 학과 인싸야.",
     "인싸 따라잡기 힘들다."
-   ]
+   ],
+   "en": "popular, outgoing person",
+   "tr": {
+    "ja": [
+     "あの子は学科の人気者だよ。",
+     "陽キャについていくのは大変。"
+    ],
+    "en": [
+     "They're the most popular person in our department.",
+     "It's hard to keep up with the popular crowd."
+    ]
+   }
   },
   {
    "t": "아싸",
@@ -252,7 +472,18 @@
    "ex": [
     "난 자발적 아싸야.",
     "아싸라서 점심 혼자 먹어."
-   ]
+   ],
+   "en": "outsider, loner",
+   "tr": {
+    "ja": [
+     "私は自分から好きでぼっちなの。",
+     "ぼっちだから、お昼は一人で食べる。"
+    ],
+    "en": [
+     "I'm a loner by choice.",
+     "I'm a loner, so I eat lunch alone."
+    ]
+   }
   },
   {
    "t": "혼밥",
@@ -264,7 +495,18 @@
    "ex": [
     "오늘도 혼밥이다.",
     "혼밥하기 좋은 식당이야."
-   ]
+   ],
+   "en": "eating alone",
+   "tr": {
+    "ja": [
+     "今日もぼっち飯だ。",
+     "一人ごはんにいい店だよ。"
+    ],
+    "en": [
+     "Eating alone again today.",
+     "It's a good place to eat alone."
+    ]
+   }
   },
   {
    "t": "멘붕",
@@ -276,7 +518,18 @@
    "ex": [
     "시험 범위 보고 멘붕 왔어.",
     "완전 멘붕이야."
-   ]
+   ],
+   "en": "panic, mind goes blank",
+   "tr": {
+    "ja": [
+     "試験範囲を見て頭が真っ白になった。",
+     "完全にパニック。"
+    ],
+    "en": [
+     "I freaked out when I saw what's on the exam.",
+     "I'm totally losing it."
+    ]
+   }
   },
   {
    "t": "현타",
@@ -288,7 +541,18 @@
    "ex": [
     "새벽에 쇼핑하다 현타 왔어.",
     "현타 오네."
-   ]
+   ],
+   "en": "sudden reality check",
+   "tr": {
+    "ja": [
+     "夜中に買い物してたら、急に虚しくなった。",
+     "なんか虚しくなってきた。"
+    ],
+    "en": [
+     "Online shopping at 3 a.m., I suddenly hit a reality check.",
+     "Reality's hitting me."
+    ]
+   }
   },
   {
    "t": "국룰",
@@ -300,7 +564,18 @@
    "ex": [
     "치킨엔 콜라가 국룰이지.",
     "생일엔 미역국이 국룰."
-   ]
+   ],
+   "en": "unwritten rule, the norm",
+   "tr": {
+    "ja": [
+     "チキンにはコーラがお決まりでしょ。",
+     "誕生日にはわかめスープが定番。"
+    ],
+    "en": [
+     "Chicken with cola, that's the rule.",
+     "Seaweed soup on your birthday is a must."
+    ]
+   }
   },
   {
    "t": "가성비",
@@ -312,7 +587,18 @@
    "ex": [
     "이 노트북 가성비 좋다.",
     "가성비 맛집 찾았어."
-   ]
+   ],
+   "en": "value for money",
+   "tr": {
+    "ja": [
+     "このノートパソコン、コスパいい。",
+     "コスパのいいおいしい店見つけた。"
+    ],
+    "en": [
+     "This laptop is great value.",
+     "Found a great-value restaurant."
+    ]
+   }
   },
   {
    "t": "추구미",
@@ -324,7 +610,18 @@
    "ex": [
     "내 추구미는 차분한 느낌이야.",
     "추구미랑 현실이 너무 달라."
-   ]
+   ],
+   "en": "the vibe you aim for",
+   "tr": {
+    "ja": [
+     "私が目指してるのは落ち着いた雰囲気。",
+     "理想と現実が違いすぎる。"
+    ],
+    "en": [
+     "The vibe I'm going for is calm.",
+     "My ideal and reality are way too different."
+    ]
+   }
   },
   {
    "t": "알잘딱깔센",
@@ -336,7 +633,18 @@
    "ex": [
     "발표 준비 알잘딱깔센으로 부탁해.",
     "역시 알잘딱깔센이야."
-   ]
+   ],
+   "en": "handle it smartly and neatly",
+   "tr": {
+    "ja": [
+     "発表の準備、いい感じにうまくやっといて。",
+     "さすが、言わなくてもうまくやるね。"
+    ],
+    "en": [
+     "Handle the presentation prep however you think is best.",
+     "You nailed it without being told, as always."
+    ]
+   }
   },
   {
    "t": "어쩔티비",
@@ -348,7 +656,19 @@
    "ex": [
     "숙제 안 했다고? 어쩔티비.",
     "어쩔티비 저쩔티비ㅋㅋ"
-   ]
+   ],
+   "en": "so what? (teasing)",
+   "tr": {
+    "ja": [
+     "宿題やってない？だから何？",
+     "だから何？知らんしw"
+    ],
+    "en": [
+     "Didn't do your homework? So what?",
+     "So what? Whatever lol"
+    ]
+   }
   }
- ]
+ ],
+ "_trNote": "tr = 예문(ex)과 같은 순서의 사람이 쓴 번역(화면 언어별). 있으면 자동 번역(MyMemory)을 안 씀 — 유행어를 글자 그대로 옮기는 문제(それは草→그건 풀이에요) 때문"
 }
