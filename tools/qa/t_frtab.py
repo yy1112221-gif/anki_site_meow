@@ -30,7 +30,7 @@ async def main():
       g=await pg.evaluate("()=>window.__t.giftState()"); ok(f"{vw} 받은 카드 선물함에 저장(새 표시)", len(g["recv"])==1 and g["recv"][0].get("nw")==1 and g["recv"][0]["o"]["n"]=="ミカ", g)
       ok(f"{vw} 새 선물 점", await pg.evaluate("()=>document.querySelector('#snFr').classList.contains('dot')"))
       await pg.evaluate("()=>{ const p=document.querySelector('.sheet-bg'); p && p.remove(); }")
-      await pg.click("#snFr"); await pg.wait_for_timeout(500)
+      await pg.click(".rm-win[data-rmv=fr]"); await pg.wait_for_timeout(500)   # 12-05 냥이 방 홈: 친구 = 방 창문(아래 메뉴는 홈에서 숨김)
       ok(f"{vw} 친구 탭: 친구 목록", "ミカ" in await pg.evaluate("()=>document.querySelector('#frView').textContent"))
       await pg.click("#frView [data-cat]"); await pg.wait_for_timeout(400)
       ok(f"{vw} 친구 냥이 보기(치즈 털 그림)", "cheese.webp" in await pg.evaluate("()=>(document.querySelector('#frCatImg img')||{}).src||''"))
