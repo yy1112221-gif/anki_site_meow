@@ -2038,7 +2038,9 @@ function esDict(){
 const ES_TN = { pres: ["현재형", "現在形", "present"], pret: ["점과거형", "点過去形", "preterite"], impf: ["선과거형", "線過去形", "imperfect"], fut: ["미래형", "未来形", "future"],
   cond: ["가능법", "過去未来形", "conditional"], subj: ["접속법 현재형", "接続法現在形", "present subjunctive"], part: ["과거분사", "過去分詞", "past participle"], ger: ["현재분사", "現在分詞", "gerund"], pl: ["복수형", "複数形", "plural"], fem: ["여성형", "女性形", "feminine"], cl: ["대명사가 붙은 형태", "代名詞つきの形", "form with a pronoun"] };
 const ES_PN = ["yo", "tú", "él/ella/usted", "nosotros", "vosotros", "ellos/ustedes"];
-const esTenseTxt = h => { if(!h) return ""; const i = EN() ? 2 : S.meta.settings.ui === "ko" ? 0 : 1; const tn = (ES_TN[h.t] || [])[i] || ""; return tn + (h.p >= 0 && h.p < 6 ? ` (${ES_PN[h.p]})` : ""); };
+const ES_PN_M = [["나", "私", "I"], ["너", "君", "you"], ["그·그녀·당신", "彼・彼女・あなた", "he/she/you"], ["우리", "私たち", "we"], ["너희", "君たち", "you all"], ["그들·당신들", "彼ら・あなたたち", "they/you all"]];
+const esTenseTxt = (h, short) => { if(!h) return ""; const i = EN() ? 2 : S.meta.settings.ui === "ko" ? 0 : 1; const tn = (ES_TN[h.t] || [])[i] || ""; if(!(h.p >= 0 && h.p < 6)) return tn; if(short) return `${tn} ${ES_PN[h.p]}`;
+  const pn = ES_PN[h.p], pm = ES_PN_M[h.p][i]; return i === 1 ? `${tn}（${pn}＝${pm}）` : i === 0 ? `${tn}(${pn}=${pm})` : `${tn} (${pn} = ${pm})`; };   // 12-05 J5: 「未来形 (yo)です」→「未来形（yo＝私）です」
 /* 규칙으로 원형 찾기: [어미, 붙일 것들, 시제, 인칭]. 단어장에 있는 원형만 받는다 */
 const ES_RULES = [
   ...[["é", 0], ["ás", 1], ["á", 2], ["emos", 3], ["éis", 4], ["án", 5]].map(([e, p]) => [e, [""], "fut", p, /(ar|er|ir)$/]),
@@ -2895,6 +2897,7 @@ function renderStartInner(){
   $("#startBtn").onclick = startSession;
 }
 function startSession(){
+  if(S.meta.settings.ui === "ja" && S.meta.settings.lang !== "ja") jaYomiLoad();   // 12-05 J1: 일본어 뜻 채점용 읽기 표
   { const ta = $("#tutAsk"); if(ta) ta.remove(); }
   if(S.meta.hfTip === 1 && S.meta.settings.handsFree){ S.meta.hfTip = 2; save(); setTimeout(() => toast((EN() ? "No-typing mode is on. If you have a keyboard for this language, tap the button above to type" : S.meta.settings.ui === "ko" ? "지금은 '입력 없이' 모드예요. 일본어 키보드가 있으면 위 버튼을 눌러 직접 써 보세요" : "いまは「入力なし」モード。キーボードがあれば上のボタンで書く練習もできます")), 900); }
   SES = buildCourse(); if(SES.course && SES.course.first){ S.meta.first1 = 2; track("first_course", { n: SES.queue.length }); }
@@ -3440,6 +3443,8 @@ function askTyped(c, mode, promptHTML, target, isGuess){
   function submit(){
     if(phase === "answer" && SES.state.answered){ const nb = $("#nx"); if(nb) nb.click(); return; }
     if(!input.value.trim()){ input.focus({ preventScroll: true }); return; }
+    if(phase === "answer" && !SES.state.answered && !["ko", "ja"].includes(c.lang || S.meta.settings.lang) && /[\u3040-\u30ff\uac00-\ud7a3]/.test(input.value) && !/[\u3040-\u30ff\uac00-\ud7a3\u4e00-\u9fff]/.test(String(target || ""))){   // 12-05 J6: 폰 자판이 가나·한글이면 채점하지 않고 자판 바꾸라고만
+      toast(EN() ? "Your keyboard is typing Japanese or Korean. Switch it to the English (Latin) keyboard." : S.meta.settings.ui === "ja" ? "かな入力になっています。キーボードをローマ字（英字）に切り替えてね" : "한글 자판으로 쓰고 있어요. 영문 자판으로 바꿔서 써 주세요"); buzz(12); input.focus({ preventScroll: true }); return; }
     if(phase === "answer"){ if(SES.state.answered) return; let r = ansOk(c, input.value, target);
       if(r === "no" && !SES.state.dictNudge && dictFormHit(c, input.value, target)){ SES.state.dictNudge = 1; const fb = $("#fb"), ja = S.meta.settings.ui === "ja"; if(fb) fb.innerHTML = `<div class="feedback meh">${say("st_surprised", esc((EN() ? "The meaning is right! Now put it in sentence form" : ja ? "意味は合ってる！ 文の形にしてみて" : "뜻은 맞았어! 문장 모양으로 바꿔 봐")))}</div>`; buzz(12); track("dict_form", { l: c.lang || "" }); return; }
       if(r === "no" && norm(target) === norm(c.word) && sameMeanSyn(c, input.value)){ r = "ok"; SES.state.synOk = 1; const q0 = SES.queue && SES.queue[0]; if(q0 && q0.id === c.id) q0.near = 1; track("near_syn", { k: "same", ok: 1 }); }   // 뜻 칸이 완전히 같은 다른 단어(팔십/여든)는 정답(R1-20-6)
@@ -3457,6 +3462,40 @@ function askTyped(c, mode, promptHTML, target, isGuess){
 /* 入力なしモード（歩きながら・電車用）：考える → 答えを聞く → 自己採点 */
 /* 뜻 말하기(외국어 → 내 언어): 뜻은 표현이 여러 가지라, 비슷하면 자동 정답 / 아니면 정답을 보여주고 스스로 판정 */
 /* 뜻 맞히기: 뜻 전체·쉼표로 나뉜 뜻 하나는 정답. 끝 어절('피곤하게 하다'→'하다')이나 '하다'·'이다'·'한'·'이' 같은 기능 조각은 대체 정답이 아님(검수단 R1-7-1) */
+/* 12-05 J1: 일본어로 뜻을 답할 때 한자·가나·ます형·て형을 같은 답으로 본다(掴む=つかむ, 乗ります=乗る, たべる=食べる) */
+let JY = null, JY_P = null;
+function jaYomiLoad(){ if(JY) return Promise.resolve(JY); if(JY_P) return JY_P;
+  JY_P = fetch("data/ja_yomi.json").then(r => r.ok ? r.json() : {}).then(d => { JY = d || {}; return JY; }).catch(() => { JY_P = null; return {}; }); return JY_P; }
+const JA_GO = { う: "いわっ", く: "きかい", ぐ: "ぎがい", す: "しさし", つ: "ちたっ", ぬ: "になん", ぶ: "びばん", む: "みまん", る: "りらっ" };
+function jaDeconj(s){ const out = new Set([s]), add = v => { if(v && v.length >= 2) out.add(v); };
+  const masu = st => { if(!st) return; add(st + "る"); const c = st.slice(-1), b = st.slice(0, -1);
+    Object.entries(JA_GO).forEach(([u, r]) => { if(r[0] === c) add(b + u); }); if(c === "し") add(b + "する"); if(st === "き" || st === "来") add("くる"), add("来る"); };
+  const nai = st => { if(!st) return; add(st + "る"); const c = st.slice(-1), b = st.slice(0, -1);
+    Object.entries(JA_GO).forEach(([u, r]) => { if(r[1] === c) add(b + u); }); if(c === "し") add(b + "する"); if(st === "こ" || st === "来") add("くる"), add("来る"); };
+  const te = (st, voiced) => { if(!st) return; const c = st.slice(-1), b = st.slice(0, -1);
+    if(c === "っ") ["う", "つ", "る", "く"].forEach(u => add(b + u));
+    else if(c === "ん") ["ぬ", "ぶ", "む"].forEach(u => add(b + u));
+    else if(c === "い") add(b + (voiced ? "ぐ" : "く"));
+    else if(c === "し") { add(b + "す"); add(b + "する"); }
+    if(!voiced) add(st + "る"); };
+  let m;
+  if((m = s.match(/^(.+?)(?:ませんでした|ましょう|ました|ません|ます)$/))) masu(m[1]);
+  if((m = s.match(/^(.+?)(?:たかった|たくない|たい)$/))) masu(m[1]);
+  if((m = s.match(/^(.+?)(?:なかった|ない)$/))) nai(m[1]);
+  if((m = s.match(/^(.+?)(?:ていました|ています|ている|ていた|てる|て|た)$/))) te(m[1], false);
+  if((m = s.match(/^(.+?)(?:でいました|でいます|でいる|でいた|でる|で|だ)$/))) te(m[1], true);
+  if((m = s.match(/^(.+?)(?:かったです|かった|くないです|くない|くて)$/))) add(m[1] + "い");
+  if((m = s.match(/^(.+?)(?:でした|です|だった|だ|な)$/))) add(m[1]);
+  [...out].forEach(v => { const k = v.match(/^(.{2,})する$/); if(k) out.add(k[1]); });
+  return out; }
+function jaKeys(v, deconj){ const s = toHira(norm(v)).replace(/[\s。！？!?～〜…]/g, ""); if(!s) return new Set();
+  const forms = deconj ? jaDeconj(s) : new Set([s]), out = new Set();
+  forms.forEach(f => { out.add(f); const raw = [norm(v).replace(/\s+/g, "")].concat(f !== s ? [f] : []);
+    raw.forEach(w => { const r = [(JY && JY[w]) || "", (JA_YOMI[w] || []).join(";")].join(";"); String(r).split(/[;；,、]/).map(x => toHira(x.trim())).filter(Boolean).forEach(x => { out.add(x); const k = x.match(/^(.{2,})する$/); if(k) out.add(k[1]); }); }); });
+  return out; }
+function jaMeanMatch(input, alts){ if(!/[぀-ヿ㐀-鿿]/.test(input)) return false;
+  const a = jaKeys(input, true); if(!a.size) return false;
+  return alts.some(m => [...jaKeys(m, false)].some(k => a.has(k) && (k.length >= 2 || /[\u3400-\u9fff]/.test(k)))); }
 const MM_FN = /^(하다|되다|이다|하기|한|하는|하게|해|된|되는|이|가|을|를|의|은|는|에|다|하여|시키다|する|すること|な|の|い|に|を|が|だ|です)$/;
 function meaningMatch(input, meaning){ const nn = v => norm(v).replace(/[~〜…]/g, "").replace(/\s+/g, ""); const a = nn(input); if(a.length < 1) return false;
   const stem = v => v.replace(/(하다|되다|하기|한|하는|이다|다|する|すること|な|の|い)$/, "");
@@ -3465,6 +3504,7 @@ function meaningMatch(input, meaning){ const nn = v => norm(v).replace(/[~〜…
   const fn = m => MM_FN.test(m) || !stem(m);   // 기능 조각만인 것
   const tails = raw.map(r => nn(String(r).trim().split(/\s+/).pop() || "")).filter(m => m.length >= 2 && !fn(m));
   const alts = full.filter(m => !fn(m)).concat(tails); if(!alts.length || fn(a)) return false;
+  if(jaMeanMatch(input, alts)) return true;
   /* 조각 정답은 입력 어간이 2글자 이상일 때만('시다'←드시다·'쌓'←쌓이다 막기), 뜻 앞부분 조각은 남는 게 접미·어미일 때만('지평'←지평선·'컴퓨'←컴퓨터 막기, 선생←선생님 그대로), 뒷부분 조각(름답다←아름답다)은 정답 아님, 오타 1글자는 바꾸기·더하기만(빼기는 조각과 구별이 안 돼 「뜻이 같아요」 자가 채점으로) — R1-9-1·R1-15-1 */
   const sa = stem(a), sOk = sa.length >= 2 || (sa.length >= 1 && sa !== a), ks = kStem(a);
   return alts.some(m => m === a || (sOk && stem(m) === sa) || (ks.length >= 2 && kStem(m) === ks)
@@ -3831,11 +3871,11 @@ $("#btnSave").onclick = () => {
 };
 /* 붙여넣기 한 줄 = 「단어 = 뜻 | 예문 | 번역」. 12-05 P9·P10: 번호·글머리표 떼기, 「ventana 창문」처럼 띄어쓰기만 있어도 한글·가나가 시작되는 곳에서 나누기,
    뜻 없이 쉼표로 늘어놓은 줄은 단어 여러 개, 「tener que + inf」의 문법 표시는 뜻 칸으로 */
-const NATIVE_CH = /[\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
+const NATIVE_CH = /[\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff\uff5e\u301c]/;   // 12-05 J3: ～〜로 시작하는 일본어 뜻(～するつもり)
 function parseBulk(text){
   const out = [], latin = !["ko", "ja"].includes(S.meta.settings.lang);
   text.split(/\n+/).map(l => l.trim()).filter(Boolean).forEach(line0 => {
-    const line = line0.replace(/^(?:\(?\d{1,3}[.)]|[-–•*·・▪●○◦]|\d{1,3}\s*[-–])\s*/, "");
+    const line = line0.replace(/\uff0f/g, "/").replace(/^(?:\(?\d{1,3}[.)]|[-–•*·・▪●○◦]|\d{1,3}\s*[-–])\s*/, "");
     const [h, ex, tr] = line.split("|").map(s => (s||"").trim());
     let word = h, meaning = ""; const m = h.match(/^(.+?)\s*(?:=|＝|\t|\s-\s|:|：)\s*(.+)$/);
     if(m){ word = m[1].trim(); meaning = m[2].trim(); }
@@ -3860,7 +3900,7 @@ async function addMany(rows, note, b, fill){
     try{
       const r = await lookup(c.word, c.meaning);
       if(r.es && r.es.fix && !findDup(r.es.fix)) c.word = r.es.fix;   // 악센트 빠진 입력(lapiz → lápiz)
-      if(!c.meaning && r.meaning) c.meaning = r.meaning + (r.own && r.es && r.es.base ? ` (${r.es.base} ${esTenseTxt(r.es.how)})` : "");
+      if(!c.meaning && r.meaning) c.meaning = r.meaning + (r.own && r.es && r.es.base ? ` (${r.es.base} ${esTenseTxt(r.es.how, true)})` : "");
       if(r.own && c.meaning) c.mOk = 1;
       if(!c.meaning) c.lazy = 1;   // 오프라인·번역 한도: 학습을 시작할 때 다시 채운다
       if(r.es && r.es.verb && !verbs.includes(r.es.verb)) verbs.push(r.es.verb);
@@ -4243,6 +4283,8 @@ async function scoreOcrWords(text){
   const known1 = w => (m && (m.has(w) || accFix(w) !== w)) || (D && D.W.has(w));
   // 写真の背景が読み取りゴミになった行を捨てる: 行の中で「ちゃんとした単語」の割合が低い行は使わない
   const okTok = w => /^[\p{L}][\p{L}\p{M}'’\-]*[.,;:!?»”"]?$/u.test(w);
+  /* 12-05 J2: 단어장 사진 줄 끝의 대문자 찌꺼기(NEL·ENZ — 일본어·한국어 뜻이 깨진 것)는 단어 후보에서 뺀다(짧은 줄만, 문장은 그대로) */
+  text = text.split(/\n/).map(line => { const tk = line.trim().split(/\s+/).filter(Boolean); if(tk.length > 8 || !tk.some(w => /\p{Ll}/u.test(w))) return line; return tk.filter((w, i) => !(i > 0 && /^[A-ZÑ]{1,4}[?.,!»:;]*$/.test(w))).join(" "); }).join("\n");
   text = text.split(/\n/).filter(line => { const tk = line.trim().split(/\s+/).filter(Boolean); if(!tk.length) return true;
     const good = tk.filter(w => okTok(w) && w.replace(/[^\p{L}]/gu, "").length >= 2), known = (m || D) ? good.filter(w => known1(w.replace(/[^\p{L}\p{M}'’\-]/gu, "").toLowerCase())).length : good.length;
     const q = good.length / tk.length, kq = good.length ? known / good.length : 0;
@@ -4304,15 +4346,21 @@ function ocrBeginner(){ const lang = S.meta.settings.lang, dg = (S.meta.diag || 
 /* 12-05 P4: 「단어 뜻」이 같이 적힌 단어장 사진 — 줄마다 앞쪽 외국어 단어와 뒤쪽 한국어·일본어 뜻을 쌍으로 */
 const CJK_RE = /[\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/;
 function ocrPairs(text){
-  const pairs = [], rest = [], lang = S.meta.settings.lang;
+  const pairs = [], rest = [], trs = [], lang = S.meta.settings.lang; let prev = "";
+  const wOk = w => { const toks = w.split(" ").filter(Boolean); return w && toks.length <= 4 && /^[¿¡]?[\p{L}][\p{L}\p{M}'’ ?!¿¡-]*$/u.test(w) && !CJK_RE.test(w); };
+  const meanOf = v => v.replace(/[^\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff\s,~·.?!()（）、ー〜]+/g, " ").replace(/\s+/g, " ").replace(/([\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc]) (?=[\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc])/g, "$1").replace(/[\s,]+$/, "").trim();
   String(text || "").split(/\n/).forEach(line => { const ln = line.replace(/\s+/g, " ").trim();
-    if(["ko", "ja"].includes(lang) || !ln || !CJK_RE.test(ln)){ rest.push(line); return; }
+    if(["ko", "ja"].includes(lang) || !ln || !CJK_RE.test(ln)){ rest.push(line); if(ln) prev = !CJK_RE.test(ln) && ln.split(" ").length >= 3 ? ln : ""; return; }
+    /* 12-05 J4: 교과서처럼 외국어 문장 바로 아래에 번역 줄이 있으면 그 문장의 번역으로 */
+    if(prev && !/[A-Za-zÀ-ÿ]/.test(ln)){ trs.push({ src: prev, tr: ln.replace(/([\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc]) (?=[\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc、。？！?!])/g, "$1") }); prev = ""; return; }
+    prev = "";
     const i = ln.search(CJK_RE); let w = ln.slice(0, i).replace(/^(?:\d{1,3}[.)]|[-–•*·])\s*/, "").replace(/[\s,;:\-–=(（|]+$/, "").trim();
-    let mean = ln.slice(i).replace(/[^\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff\s,~·.?!()（）、ー〜]+/g, " ").replace(/\s+/g, " ").replace(/[\s,]+$/, "").trim();
-    const toks = w.split(" ").filter(Boolean);
-    if(w && toks.length <= 4 && /^[¿¡]?[\p{L}][\p{L}\p{M}'’ ?!¿¡-]*$/u.test(w) && !CJK_RE.test(w) && /[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(mean)) pairs.push({ word: w, meaning: mean });
+    let mean = meanOf(ln.slice(i));
+    /* 12-05 J2: 일본식 단어장처럼 뜻이 먼저 오는 줄(話す hablar) */
+    if(!i){ const tail = ln.match(/[\s:：=＝\-–]+([¿¡]?[A-Za-zÀ-ÿ][^\u3131-\u318e\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]*)$/); if(tail){ const w2 = tail[1].replace(/[\s,;:.]+$/, "").trim(); const m2 = meanOf(ln.slice(0, ln.length - tail[0].length)); if(wOk(w2) && /[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(m2)){ pairs.push({ word: w2, meaning: m2 }); return; } } }
+    if(wOk(w) && /[\uac00-\ud7a3\u3040-\u30ff\u4e00-\u9fff]/.test(mean)) pairs.push({ word: w, meaning: mean });
     else rest.push(line); });
-  return { pairs, rest: rest.join("\n") };
+  return { pairs, rest: rest.join("\n"), trs };
 }
 function renderOcrPairs(text){
   const box = $("#ocrBox"), host = box && box.querySelector("#ocrPairs"); if(!host) return;
@@ -4379,7 +4427,8 @@ async function renderOcrWords(text){
   draw();
   btn.onclick = async () => {
     const useLine = area.querySelector("#ocrLine").checked;
-    const rows = sel().map(i => list[i]).map(w => ({ word: w.word, meaning: "", example: useLine && w.line && w.line.split(" ").length >= 4 ? w.line : "", exampleKo: "" }));
+    const trFor = l => { const h = l && PR.trs.find(p => p.src.includes(l) || l.includes(p.src)); return h ? h.tr : ""; };   // 12-05 J4: 사진 속 번역 줄
+    const rows = sel().map(i => list[i]).map(w => { const ex = useLine && w.line && w.line.split(" ").length >= 4 ? w.line : ""; return { word: w.word, meaning: "", example: ex, exampleKo: ex ? trFor(ex) : "" }; });
     await addMany(rows, area.querySelector("#ocrNote"), btn, true);
     renderOcrWords(box.querySelector("#ocrText").value);
   };
@@ -4403,9 +4452,22 @@ const ocrMixLang = () => { const lg = S.meta.settings.lang, ui = S.meta.settings
 async function ocrLooksMixed(text){   // 줄 앞은 아는 외국어 단어인데 뒤가 알 수 없는 글자 → 한글·일본어가 깨진 것으로 본다
   const m = await freqMap(S.meta.settings.lang).catch(() => null), D = S.meta.settings.lang === "es" ? await esDict().catch(() => null) : null; if(!m && !D) return false;
   const kn = w => { w = w.toLowerCase().replace(/[^\p{L}\p{M}]/gu, ""); return !!w && ((m && m.has(w)) || (D && D.W.has(w))); };
-  const lines = text.split(/\n/).map(l => l.trim()).filter(Boolean); let n = 0;
-  lines.forEach(l => { const tk = l.split(/\s+/); if(tk.length >= 2 && tk.length <= 7 && kn(tk[0].replace(/^[¿¡]/, "")) && tk.slice(1).some(w => !kn(w))) n++; });
-  return n >= 2 && n >= lines.length * .4;
+  /* 12-05 J2: 일본어가 깨진 찌꺼기(E·ER·NEL·MZ)는 대문자 짧은 토막이라 「아는 단어」로 잡혀 판별이 실패했다 → 대문자 토막·짧은 모르는 토막·기호 섞인 토막을 깨진 글자로 본다 */
+  const caps = (w, i) => (/^[A-ZÑ]{1,4}[?.,!»:;]*$/.test(w) && (i > 0 || w.replace(/[^A-ZÑ]/g, "").length >= 2)) || (/^[A-ZÑ]{5,}[?.,!»:;]*$/.test(w) && !kn(w));
+  const junk = (w, i) => !/^\(?\d{1,4}[.,)]?$/.test(w) && (caps(w, i) || /[^\p{L}\p{M}¿¡?!.,;:'’»«"\-]/u.test(w) || (!kn(w) && w.replace(/[^\p{L}]/gu, "").length <= 3));   // 번호(1.·12)는 깨진 글자 아님
+  const lines = text.split(/\n/).map(l => l.trim()).filter(Boolean); let n = 0, lat = 0;
+  lines.forEach(l => { const tk = l.split(/\s+/).filter(Boolean); if(tk.length > 8) return;
+    const low = tk.filter(w => /^[¿¡]?\p{Ll}/u.test(w) && kn(w.replace(/^[¿¡]/, ""))).length, bad = tk.filter((w, i) => junk(w, i)).length;
+    const anyKn = tk.some((w, i) => !junk(w, i) && kn(w)); if(low) lat++; if(bad && (low || bad === tk.length || !anyKn)) n++; });
+  return lat >= 1 && n >= 2 && n >= lines.length * .4;
+}
+/* 12-05 J2: 두 언어 엔진 결과 다듬기 — 일본어 글자 사이 띄어쓰기(食べ る) 지우기, 빠진 ñ·악센트 되살리기(ensenar → enseñar, 우리 단어장에 하나뿐일 때) */
+let ESD_N = null;
+function ocrTidy(text){
+  text = String(text || "").replace(/([\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc、。])[ \t]+(?=[\u3040-\u30ff\u4e00-\u9fff\u3005\u30fc、。？！?!])/g, "$1");
+  if(S.meta.settings.lang !== "es" || !ESD) return text;
+  if(!ESD_N){ ESD_N = new Map(); ESD.W.forEach((e, k) => { if(/\s/.test(k)) return; const b = stripAcc(k).replace(/ñ/g, "n").normalize("NFD").replace(/[\u0300-\u036f]/g, ""); if(b !== k) ESD_N.set(b, ESD_N.has(b) && ESD_N.get(b) !== e.w ? null : e.w); }); }
+  return text.replace(/[A-Za-zÀ-ÿ]+/g, t => { const k = t.toLowerCase(); if(ESD.W.has(k) || ESD.A.has(k)) return t; const f = ESD_N.get(k); if(!f) return t; return /^[A-ZÀ-Þ]/.test(t) ? f[0].toUpperCase() + f.slice(1) : f; });
 }
 let OCR_OFF = false;
 function ocrOfflineWait(){ if(OCR_OFF) return; OCR_OFF = true; const ko = S.meta.settings.ui === "ko";
@@ -4420,7 +4482,7 @@ async function ocrPump(){
       let canvas = null;
       try{ canvas = (await prepImage(it.file)).canvas; }catch(e){ it.st = "err"; it.why = /hei[cf]/i.test((it.file.type || "") + (it.file.name || "")) ? "heic" : "img"; }
       if(canvas) try{ let w = await ocrWorker(); let r = await w.recognize(canvas); it.text = (r && r.data && r.data.text || "").trim();
-        const mix = ocrMixLang(); if(it.text && mix && await ocrLooksMixed(it.text)){ w = await ocrWorker(mix); r = await w.recognize(canvas); const t2 = (r && r.data && r.data.text || "").trim(); if(t2) it.text = t2; }   // 12-05 P4: 한국어·일본어 뜻이 섞인 사진은 두 언어 엔진으로 한 번 더
+        const mix = ocrMixLang(); if(it.text && mix && await ocrLooksMixed(it.text)){ w = await ocrWorker(mix); r = await w.recognize(canvas); const t2 = (r && r.data && r.data.text || "").trim(); if(t2 && CJK_RE.test(t2)) it.text = ocrTidy(t2); }   // 12-05 P4: 한국어·일본어 뜻이 섞인 사진은 두 언어 엔진으로 한 번 더
         it.st = it.text ? "ok" : "empty"; }
       catch(e){ it.st = "err"; it.why = navigator.onLine ? "img" : "net"; if(!navigator.onLine){ it.st = "wait"; OCRQ.cur = null; renderOcrQueue(); ocrOfflineWait(); break; } }
       OCRQ.cur = null; renderOcrQueue(); ocrMergeText(it);
@@ -4900,7 +4962,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v237";
+const APP_VER = "v238";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -7926,7 +7988,7 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
     $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
   box.innerHTML = mailFormHTML("set"); mailBind(box); }
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
