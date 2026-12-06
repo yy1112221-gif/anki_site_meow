@@ -24,22 +24,26 @@ async def main():
     # 새 카드
     await seed(pg, {})
     r=await pg.evaluate("""async()=>{ const t=window.__t; await t.topUpSlang(t.decks().find(x=>x.id==='dsl')); const c=Object.values(t.S().cards).find(c=>c.slang&&c.word==='草'); return [c.example, c.exampleKo]; }""")
-    ok("새 草 카드: 예문 번역이 처음부터 사람이 쓴 것", r==["それは草。","그거 완전 웃기다ㅋㅋㅋ"], r)
+    ok("새 草 카드: 예문 번역이 처음부터 사람이 쓴 것", r==["それは草。","그거 개웃기다ㅋㅋㅋ"], r)
     # 이미 있는 카드: 자동 번역 → 교체, 사용자 수정 → 유지, 다른 예문 → 그대로
     cards={"a":sl("a","草","ㅋㅋㅋ (웃김)","それは草。","그건 풀이에요"),"b":sl("b","ぴえん","힝","テスト落ちた、ぴえん。","내가 직접 고친 번역",slTrD={"ko":"시험 떨어졌어, 힝."}),
            "c":sl("c","神","갓","내가 쓴 예문 神。","내 번역"),"d":sl("d","ガチ","찐","ガチでおいしい。","")}
     await seed(pg, cards)
     r=await pg.evaluate("async()=>{ const t=window.__t, n=await t.slangTrSync(), C=t.S().cards; return [n, C.a.exampleKo, C.b.exampleKo, C.c.exampleKo, C.d.exampleKo, await t.slangTrSync()]; }")
-    ok("옛 카드: 그건 풀이에요 → 사람 번역", r[1]=="그거 완전 웃기다ㅋㅋㅋ", r)
+    ok("옛 카드: 그건 풀이에요 → 사람 번역", r[1]=="그거 개웃기다ㅋㅋㅋ", r)
     ok("사용자가 고친 번역은 그대로", r[2]=="내가 직접 고친 번역", r)
     ok("사용자가 바꾼 예문은 그대로", r[3]=="내 번역", r)
     ok("번역 비어 있던 카드도 채움", r[4]=="이거 찐으로 맛있어.", r)
     ok("두 번째 실행은 바꿀 것 0", r[0]==2 and r[5]==0, r)
+    # 우리가 넣었던 옛 번역(완전 웃기다)은 데이터가 바뀌면 따라 바뀜
+    await seed(pg, {"o":sl("o","草","ㅋㅋㅋ (웃김)","それは草。","그거 완전 웃기다ㅋㅋㅋ",slTrD={"ko":"그거 완전 웃기다ㅋㅋㅋ"})})
+    r=await pg.evaluate("async()=>{ await window.__t.slangTrSync(); return window.__t.S().cards.o.exampleKo; }")
+    ok("옛 사람 번역 → 새 번역(개웃기다)", r=="그거 개웃기다ㅋㅋㅋ", r)
     # 학습 화면에 실제로 보이는 번역
     await seed(pg, {"a":sl("a","草","ㅋㅋㅋ (웃김)","それは草。","그건 풀이에요")})
     await pg.evaluate("()=>window.__t.slangTrSync()")
     r=await pg.evaluate("()=>{ const c=window.__t.S().cards.a; return window.__t.trShow ? window.__t.trShow(c) : c.exampleKo; }")
-    ok("화면에 보일 번역", r=="그거 완전 웃기다ㅋㅋㅋ", r)
+    ok("화면에 보일 번역", r=="그거 개웃기다ㅋㅋㅋ", r)
     # 일본어 화면으로 한국어 유행어
     await seed(pg, {"k":sl("k","킹받네","めっちゃムカつく（冗談っぽく）","아 진짜 킹받네.","ああ本当に王が受けるね",lang="ko")}, ui="ja", lang="ko")
     r=await pg.evaluate("async()=>{ await window.__t.slangTrSync(); return window.__t.S().cards.k.exampleKo; }")
