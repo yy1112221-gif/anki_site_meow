@@ -1,15 +1,59 @@
 {
- "updated": "2026-12-05T22:05:16.863750Z",
+ "updated": "2026-12-06T22:07:35.211235Z",
  "lang": "en",
  "terms": [
   {
-   "t": "rizz",
+   "t": "mogging",
    "n": 12,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 16,
+   "first": "2026-11-18",
+   "def": [
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 22
+  },
+  {
+   "t": "aura farming",
+   "n": 11,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 15,
+   "first": "2026-11-24",
+   "def": [
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 19
+  },
+  {
+   "t": "rizz",
+   "n": 11,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 15,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -22,65 +66,42 @@
     "You got her number ? W rizz !",
     "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 19
-  },
-  {
-   "t": "mogging",
-   "n": 12,
-   "src": [
-    "google_news"
-   ],
-   "s": 14,
-   "first": "2026-11-18",
-   "def": [
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
-   ],
-   "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 22
   },
   {
-   "t": "aura farming",
-   "n": 10,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 14,
-   "first": "2026-11-24",
-   "def": [
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
-   ],
-   "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
-    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 18
-  },
-  {
-   "t": "grinding",
+   "t": "cringe",
    "n": 5,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 9,
+   "first": "2026-12-05",
+   "def": [
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk."
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 8
+  },
+  {
+   "t": "grinding",
+   "n": 4,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 8,
    "first": "2026-12-01",
    "def": [
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
     "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "The action of grinding together or crushing into small particles ; the sound of this action",
-    "The action of grinding a workpiece to change its size, shape, and surface finish"
+    "The action of grinding together or crushing into small particles ; the sound of this action"
    ],
    "ex": [
     "Production came grinding to a halt.",
@@ -88,8 +109,8 @@
     "Ominous creakings and grindings came from the innards of the machine.",
     "Grinding sometimes involves tight tolerances on the order of a few microns."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 4
   },
   {
    "t": "human",
@@ -107,61 +128,26 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 5
   },
   {
-   "t": "it",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-05",
-   "def": [
-    "ISO 639-1 language code for Italian",
-    "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity, or non-human living thing"
-   ],
-   "ex": [
-    "Take this book and put it on the shelf.",
-    "Take each day as it comes."
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 72
-  },
-  {
-   "t": "cringe",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-05",
-   "def": [
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk."
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 10
-  },
-  {
-   "t": "breadcrumber",
+   "t": "slopaganda",
    "n": 3,
    "src": [
     "google_news"
    ],
    "s": 5,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "first": "2026-12-05",
+   "def": [
+    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically.",
+    "Low-quality propaganda , often generated by artificial intelligence models"
+   ],
+   "ex": [
+    "Slopaganda is the new wave in the state-sponsored Internet propaganda war."
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 6
   },
   {
    "t": "code rot",
@@ -181,7 +167,7 @@
     "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
     "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 5
   },
   {
@@ -193,15 +179,15 @@
    "s": 4,
    "first": "2026-12-05",
    "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success"
+    "A congratulation of success",
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?"
    ],
    "ex": [
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 8
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 5
   },
   {
    "t": "gooner",
@@ -216,39 +202,21 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 2
   },
   {
-   "t": "future faker",
+   "t": "breadcrumber",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-01",
+   "first": "2026-11-30",
    "def": [],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 3
-  },
-  {
-   "t": "slopaganda",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically.",
-    "Low-quality propaganda , often generated by artificial intelligence models"
-   ],
-   "ex": [
-    "Slopaganda is the new wave in the state-sponsored Internet propaganda war."
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 2
   },
   {
    "t": "huss",
@@ -269,7 +237,7 @@
     "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
     "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\""
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 17
   },
   {
@@ -284,7 +252,7 @@
     "A wealthy American woman of the late 19th and early 20th centuries who married into a titled European family , exchanging wealth for prestige"
    ],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 2
   },
   {
@@ -303,8 +271,8 @@
     "He asked me what to do.",
     "I have places to go and people to see."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 97
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 95
   },
   {
    "t": "skibidi",
@@ -325,7 +293,7 @@
     "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
     "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 12
   },
   {
@@ -343,7 +311,7 @@
    "ex": [
     "Lord forgive me, I'm down bad for a white boy again."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 1
   },
   {
@@ -352,7 +320,15 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-06",
+   "def": [],
+   "ex": [
+    "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
+    "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 2
   },
   {
    "t": "tea",
@@ -360,7 +336,19 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-06",
+   "def": [
+    "ISO 639-3 language code for Temiar",
+    "The tea plant ( Camellia sinensis ); a variety of this plant"
+   ],
+   "ex": [
+    "Darjeeling tea is grown in India.",
+    "We put together definitions for each one and selected videos of teachers explaining how this inscrutable, secret language is used in schools.",
+    "Some teachers think slang is distracting, even going as far in some cases to ban it from the classroom ."
+   ],
+   "at": "2026-12-06T22:07:35.211235Z",
+   "cue": 8
   },
   {
    "t": "looksmaxxing",
@@ -419,6 +407,22 @@
    "s": 3
   },
   {
+   "t": "it",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "salty",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "anupamaa",
    "n": 1,
    "src": [
@@ -435,7 +439,15 @@
    "s": 3
   },
   {
-   "t": "firewave",
+   "t": "future faker",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "postliterate",
    "n": 1,
    "src": [
     "google_news"
@@ -459,7 +471,7 @@
    "s": 3
   },
   {
-   "t": "aura",
+   "t": "shrek",
    "n": 1,
    "src": [
     "bing_news"
@@ -508,14 +520,6 @@
   },
   {
    "t": "wyd",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bruh",
    "n": 1,
    "src": [
     "bing_news"
