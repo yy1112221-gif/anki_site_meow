@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MEOWCA</title>
+<style>
+  body{margin:0;width:330px;background:#FFFBF6;color:#2E1F27;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Noto Sans KR","Noto Sans JP",sans-serif}
+  header{display:flex;align-items:center;gap:8px;padding:12px 14px 4px}
+  header img{width:64px;height:47px}
+  header b{font-size:16px}
+  header small{display:block;color:#9B8790;font-size:12px}
+  #list{max-height:260px;overflow:auto;padding:4px 10px}
+  .it{display:flex;align-items:baseline;gap:8px;padding:7px 6px;border-bottom:1px solid #F3E4D8}
+  .it b{font-size:15px}
+  .it span{flex:1;min-width:0;color:#6E5A64;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .it button{border:0;background:none;color:#9B8790;cursor:pointer;font-size:13px}
+  .empty{padding:14px;color:#6E5A64}
+  #go{display:block;width:calc(100% - 28px);margin:10px 14px;border:0;border-radius:14px;padding:11px;font:800 15px inherit;color:#fff;background:#D94A7E;box-shadow:0 3px 0 #A8325D;cursor:pointer}
+  #go:active{transform:translateY(2px);box-shadow:0 1px 0 #A8325D}
+  details{border-top:1px solid #F3E4D8;padding:8px 14px 12px;font-size:13px}
+  summary{cursor:pointer;color:#6E5A64}
+  label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px}
+  select{font:13px inherit;border:1px solid #F1DCCB;border-radius:8px;background:#fff;color:inherit;padding:3px 6px}
+  #iKey{font:13px inherit;border:1px solid #F1DCCB;border-radius:8px;padding:6px 8px;background:#fff;color:#2E1F27;margin-top:4px}
+  #kn{font-size:11.5px;color:#9B8790;margin:6px 0 0}
+  #nb{padding:0 14px 12px;font-size:12px;color:#9B8790}
+  #nb a{color:#B23A68}
+  @media (prefers-color-scheme:dark){body{background:#2B2228;color:#F6EAF0}.it{border-color:#4A3A43}.it span,.empty,summary{color:#D8C6CE}details{border-color:#4A3A43}select{background:#3A2E35;border-color:#4A3A43}}
+</style></head>
+<body>
+<header><img src="icons/cat_happy.svg" alt=""><div><b id="hd"></b><small id="sub"></small></div></header>
+<div id="list"></div>
+<button id="go" type="button"></button>
+<details><summary>⚙︎</summary>
+  <label><span id="lMean"></span><select id="sMean"></select></label>
+  <label><span id="lLatin"></span><select id="sLatin"></select></label>
+  <label><span id="lPet"></span><input type="checkbox" id="cPet"></label>
+  <label><span id="lAuto"></span><input type="checkbox" id="cAuto"></label>
+  <label><span id="lBtn"></span><input type="checkbox" id="cBtn"></label>
+  <label style="flex-direction:column;align-items:stretch"><span id="lKey"></span><input type="password" id="iKey" autocomplete="off" spellcheck="false"></label>
+  <label><span id="lModel"></span><select id="sModel"></select></label>
+  <p id="kn"></p>
+</details>
+<p id="nb"></p>
+<script src="shared.js"></script><script src="popup.js"></script>
+</body></html>
