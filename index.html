@@ -234,6 +234,7 @@ h2{font-size:1.2rem}
 .hidden{display:none!important}
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 @media (max-width:400px){.word{font-size:1.8rem}}
+ruby rt{font-size:.45em;font-weight:600;opacity:.8;letter-spacing:.02em}.fb-answer ruby rt,.blank ruby rt{font-size:.5em}
 
 /* ══════════ MIMI 52 ポスターの世界観（ここから下が最終の見た目） ══════════
    一面のセージ色・斜めに降る深緑の線・深緑の円がひとつ・黒い文字だけ。
@@ -2914,7 +2915,7 @@ function renderStartInner(){
   $("#startBtn").onclick = startSession;
 }
 function startSession(){
-  if(S.meta.settings.ui === "ja" && S.meta.settings.lang !== "ja") jaYomiLoad();   // 12-05 J1: 일본어 뜻 채점용 읽기 표
+  if(S.meta.settings.ui === "ja" || S.meta.settings.lang === "ja") jaYomiLoad();   // 12-05 J1: 일본어 뜻 채점용 읽기 표 · 12-06: 일본어 학습이면 한자 단어의 가나 답 채점에도 씀
   { const ta = $("#tutAsk"); if(ta) ta.remove(); }
   if(S.meta.hfTip === 1 && S.meta.settings.handsFree){ S.meta.hfTip = 2; save(); setTimeout(() => toast((EN() ? "No-typing mode is on. If you have a keyboard for this language, tap the button above to type" : S.meta.settings.ui === "ko" ? "지금은 '입력 없이' 모드예요. 일본어 키보드가 있으면 위 버튼을 눌러 직접 써 보세요" : "いまは「入力なし」モード。キーボードがあれば上のボタンで書く練習もできます")), 900); }
   SES = buildCourse(); if(SES.course && SES.course.first){ S.meta.first1 = 2; track("first_course", { n: SES.queue.length }); }
@@ -3427,8 +3428,8 @@ function askTyped(c, mode, promptHTML, target, isGuess){
   let phase = "answer";
   const blank = box.querySelector(".stage .blank");
   // 答えは問題の空欄にそのまま入れる。フィードバックには「単語・意味」だけ（例文は上に出ているので繰り返さない）
-  const answerBlock = () => `<span class="fb-answer">${esc(target)}${norm(target) !== norm(c.word) ? ` <span class="fb-base">${x.baseForm} ${esc(c.word)}</span>` : ""}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${siblings(c)}${!blank && c.example ? `<span class="fb-ex">${highlight(c)}</span><span class="fb-mean">${esc(trShow(c))}</span>` : ""}${c.from ? `<span class="fb-from">${esc(frt().from(c.from))}</span>` : ""}${explHTML(c)}`;
-  const fillBlank = ok => { if(blank){ blankFill(blank, target); blank.classList.add("filled", ok ? "ok" : "no"); } };
+  const answerBlock = () => `<span class="fb-answer">${rubyHTML(c, target)}${norm(target) !== norm(c.word) ? ` <span class="fb-base">${x.baseForm} ${esc(c.word)}</span>` : ""}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${siblings(c)}${!blank && c.example ? `<span class="fb-ex">${highlight(c)}</span><span class="fb-mean">${esc(trShow(c))}</span>` : ""}${c.from ? `<span class="fb-from">${esc(frt().from(c.from))}</span>` : ""}${explHTML(c)}`;
+  const fillBlank = ok => { if(blank){ blankFill(blank, target); if(rubyRd(c, target)) blank.innerHTML = rubyHTML(c, target); blank.classList.add("filled", ok ? "ok" : "no"); } };
   const showFb = () => { const fb = $("#fb"), st = box.querySelector(".stage"); if(!fb || !st) return;   // 入りきるなら問題文が見える一番上のまま。入らないときだけ必要な分だけ動かす
     requestAnimationFrame(() => { if(st.scrollHeight - st.clientHeight <= 4) st.scrollTop = 0; else fb.scrollIntoView({ block: "nearest", behavior: "smooth" }); }); };
   const finish = ok => settleItem(isGuess ? true : ok);
@@ -3555,7 +3556,7 @@ function askMeaning(c, promptHTML){
   const input = $("#ans"); micAttach(input,(EN() ? "en-US" : S.meta.settings.ui === "ja" ? "ja-JP" : "ko-KR")); vkAttach(input,(EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko")); if(!vkFor((EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"))) input.focus({ preventScroll: true }); bindSay(box); speak(c.word);
   const keep = b => b.addEventListener("pointerdown", e => { if(document.activeElement === input) e.preventDefault(); });
   box.querySelectorAll(".dock button").forEach(keep);
-  const ansBlock = () => `<span class="fb-answer">${esc(c.meaning)}</span><span class="fb-mean">${esc(c.word)}</span>${c.example ? `<span class="fb-ex">${highlight(c)}</span>${trShow(c) ? `<span class="fb-mean">${esc(trShow(c))}</span>` : ""}` : ""}${explHTML(c)}`;
+  const ansBlock = () => `<span class="fb-answer">${esc(c.meaning)}</span><span class="fb-mean">${rubyHTML(c, c.word)}</span>${c.example ? `<span class="fb-ex">${highlight(c)}</span>${trShow(c) ? `<span class="fb-mean">${esc(trShow(c))}</span>` : ""}` : ""}${explHTML(c)}`;
   const show = () => { const fb = $("#fb"); if(fb) requestAnimationFrame(() => fb.scrollIntoView({ block: "nearest", behavior: "smooth" })); };
   let done = false;
   const reveal = res => { if(done) return; done = true; SES.state.answered = true;
@@ -3575,8 +3576,8 @@ function askHandsFree(c, mode, promptHTML, target, isGuess){
   if(mode === "meaning") speak(c.word);   // 뜻 문제: 예문 번역(화면 언어)을 읽으면 정답이 소리로 샘(검수단 R1-4-1) → 단어만
   else if(mode !== "recall" && trShow(c)) speak(trShow(c), { lang: S.meta.settings.ui, audio: null });
   $("#rv").onclick = () => {
-    const bl = box.querySelector(".stage .blank"); if(bl){ blankFill(bl, target); bl.classList.add("filled", "ok"); }
-    $("#fb").innerHTML = `<div class="feedback meh">${fbh("st_listening", x.answer)}<span class="fb-answer">${esc(target)}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${!bl && c.example ? `<span class="fb-ex">${highlight(c)}</span>` : ""}</div>`;
+    const bl = box.querySelector(".stage .blank"); if(bl){ blankFill(bl, target); if(rubyRd(c, target)) bl.innerHTML = rubyHTML(c, target); bl.classList.add("filled", "ok"); }
+    $("#fb").innerHTML = `<div class="feedback meh">${fbh("st_listening", x.answer)}<span class="fb-answer">${rubyHTML(c, target)}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${!bl && c.example ? `<span class="fb-ex">${highlight(c)}</span>` : ""}</div>`;
     const fbx = $("#fb"); if(fbx) requestAnimationFrame(() => fbx.scrollIntoView({ block: "nearest", behavior: "smooth" }));
     speak(c.example || c.word);
     $("#acts").innerHTML = `${listenBtn(c.example || c.word)}<span class="grow"></span>` + (isGuess
@@ -3650,7 +3651,12 @@ function kanjiSib(c){ try{ if(!KJX || (c.lang || "es") !== "ja") return ""; cons
     return `<span class="small kj-sib" lang="ja">${esc(ch)} ${(EN() ? " family" : ja ? "の仲間" : "형제")}: ${esc(sib.join("·"))}</span>`; } }catch(_){} return ""; }
 const jaxOf = c => (JAX && (c.lang || "es") === "ja" && c.word) ? (JAX[c.word] || null) : null;
 const isKanaWord = c => { const jx = jaxOf(c); return !!(jx && jx.kana && readingOf(c)); };
-const kanaFace = c => isKanaWord(c) ? `<div class="word" lang="ja">${esc(readingOf(c))}</div><p class="q-sub" lang="ja">${esc(c.word)}</p>` : `<div class="word">${esc(c.word)}</div>`;   // 가나 단어는 가나 크게, 한자 작게
+const kanaFace = c => isKanaWord(c) ? `<div class="word" lang="ja">${esc(readingOf(c))}</div><p class="q-sub" lang="ja">${esc(c.word)}</p>` : `<div class="word">${rubyHTML(c, c.word)}</div>`;
+/* 12-06 한자 단어엔 읽기(후리가나)를 위에 작게 — 읽기가 곧 답인 문제(빈칸·뜻 보고 쓰기·읽기 고르기)는 답한 뒤에만 */
+function rubyRd(c, txt){ if(!c || (c.lang || "") !== "ja" || !/[\u3400-\u9fff々〆]/.test(txt || "")) return "";
+  if(norm(txt) === norm(c.word)){ const r = readingOf(c) || String((JY && JY[c.word]) || "").split(/[;；,、]/)[0].trim(); return r; }
+  return c.formR && c.form && norm(txt) === norm(c.form) ? c.formR : ""; }
+function rubyHTML(c, txt){ const r = rubyRd(c, txt); return r && toHira(r) !== toHira(txt) ? `<ruby lang="ja">${esc(txt)}<rt>${esc(r)}</rt></ruby>` : esc(txt); }   // 가나 단어는 가나 크게, 한자 작게
 /* 고친 읽기(C7): ja-extra의 r로 카드 읽기와 뜻 앞 읽기를 한 번만 교체(S.meta.rfix). 사용자가 직접 바꾼 읽기는 그대로(옛 읽기가 고친 읽기를 품을 때만) */
 function fixReadings(){ if(LOAD_BAD || (S.meta.rfix || 0) >= 1 || !JAX) return 0; let n = 0;
   try{ Object.values(S.cards || {}).forEach(c => { if(!c || (c.lang || "es") !== "ja") return; const jx = JAX[c.word]; if(!jx || !jx.r) return; const old = String(c.reading || ""), r = jx.r; if(old === r) return;
@@ -3779,7 +3785,7 @@ function renderItem0(c, mode){
   }
   if(mode === "write"){
     box.innerHTML = head(c, mode) + `<div class="stage">
-      <div><div class="word">${esc(c.word)}</div><p class="q-sub">${esc(c.meaning)}</p></div>
+      <div><div class="word">${rubyHTML(c, c.word)}</div><p class="q-sub">${esc(c.meaning)}</p></div>
       <p class="q-hint">${x.writePrompt}</p><div id="fb" role="status" aria-live="polite"></div></div>
       <div class="dock"><textarea id="wr" spellcheck="false" aria-label="${x.myText}" placeholder="${x.myText}"></textarea>
       ${kbdHTML()}
@@ -5137,7 +5143,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v241";
+const APP_VER = "v242";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -6955,20 +6961,23 @@ const CORE_SL = ["es", "ko", "ja"];   // 사람이 고른 유행어 목록을 �
 const slMark = ui => ui === "ja" ? "（スラング）" : ui === "en" ? " (slang)" : " (유행어)";
 const slUi = () => ["ko", "ja", "en"].includes(S.meta.settings.ui) ? S.meta.settings.ui : "ko";
 /* 예문 번역은 사람이 쓴 tr(예문과 같은 순서)만 — 자동 번역은 유행어를 글자 그대로 옮김(それは草。→ 그건 풀이에요) */
+/* 12-06: 한자 유행어(草·推し…)는 읽기(r)를 카드에 넣음 — 화면 자판(かな)으로 くさ라고 써도 정답. r에 ;가 있으면 첫째가 읽기, 나머지는 다른 읽기 */
+const slRd = (c, x) => { if(!x || !x.r || (c.lang || "") !== "ja" || c.reading) return false; const a = String(x.r).split(/[;；]/).map(s => s.trim()).filter(Boolean); if(!a.length) return false; c.reading = a[0]; if(a.length > 1) c.rAlt = a.slice(1); return true; };
 const slTr = (x, ex, ui) => { const i = (x.ex || []).indexOf(ex), a = x.tr && x.tr[ui]; return i >= 0 && a && a[i] || ""; };
 function slStdHas(lang){ return new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && !c.slang).map(c => norm(c.word))); }
 function topUpCore(d, j, lang){ lang = lang || "es"; const ui = slUi(), have = new Set(Object.values(S.cards).filter(c => (c.lang || "es") === lang && c.slang).map(c => norm(c.word))), std = slStdHas(lang); let n = 0; const now = Date.now();
   (j.terms || []).forEach((x, i) => { if(have.has(norm(x.t)) || !x.ex || !x.ex.length) return;
-    const c = newCard({ word: x.t, deck: d.id, lang }); c.slang = 1; c.meaning = x[ui] || x.ko || ""; if(c.meaning && std.has(norm(x.t)) && !/유행어|スラング|slang/.test(c.meaning)) c.meaning += slMark(ui); c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; if(lang !== ui) c.exampleKo = slTr(x, c.example, ui); c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; c.created = now + i;
+    const c = newCard({ word: x.t, deck: d.id, lang }); c.slang = 1; c.meaning = x[ui] || x.ko || ""; if(c.meaning && std.has(norm(x.t)) && !/유행어|スラング|slang/.test(c.meaning)) c.meaning += slMark(ui); c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; if(lang !== ui) c.exampleKo = slTr(x, c.example, ui); slRd(c, x); c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; c.created = now + i;
     S.cards[c.id] = c; have.add(norm(x.t)); n++; });
   d.slangAt = Date.now(); return n; }
 async function esSlangClean(){ for(const lang of CORE_SL){ try{ await slangCleanLang(lang); }catch(_){} } try{ await slangTrSync(); }catch(_){} }
 /* 이미 만든 유행어 카드: 자동 번역으로 채워진 예문 번역(그건 풀이에요)·다른 언어 뜻(영어 화면에 한국어 뜻)을 사람이 쓴 것으로 바꿈. 사용자가 고친 건 안 건드림 */
 async function slangTrSync(){ const ui = slUi(), uiRaw = S.meta.settings.ui; let n = 0;
-  for(const lang of CORE_SL){ if(lang === uiRaw) continue; const cs = Object.values(S.cards).filter(c => c.slang && (c.lang || "es") === lang); if(!cs.length) continue;
+  for(const lang of CORE_SL){ const cs = Object.values(S.cards).filter(c => c.slang && (c.lang || "es") === lang); if(!cs.length) continue;
+    const trOn = lang !== uiRaw; if(!trOn && !(lang === "ja" && cs.some(c => !c.reading))) continue;   // 같은 언어 화면이면 번역은 건너뛰고, 일본어 유행어 읽기(12-06)만 채움
     let terms; try{ const r = await fetch(SLANG_BASE + lang + "_core.json", { cache: "no-cache" }); if(!r.ok) continue; terms = (await r.json()).terms || []; }catch(_){ continue; }
     const by = new Map(terms.map(x => [norm(x.t), x]));
-    cs.forEach(c => { const x = by.get(norm(c.word)); if(!x) return; let ch = false;
+    cs.forEach(c => { const x = by.get(norm(c.word)); if(!x) return; let ch = slRd(c, x); if(!trOn){ if(ch){ c.u = Date.now(); n++; } return; }
       const tr = slTr(x, c.example, ui), done = c.slTrD || {};
       if(tr && c.exampleKo !== tr && (!c.exampleKo || !done[ui] || done[ui] === c.exampleKo)){ c.exampleKo = tr; ch = true; }   // done[ui] = 지난번에 우리가 넣은 번역 — 그 뒤에 사용자가 고쳤으면 그대로 둠
       if(tr && done[ui] !== c.exampleKo && c.exampleKo === tr){ c.slTrD = Object.assign({}, done, { [ui]: tr }); ch = true; }
@@ -7083,10 +7092,12 @@ function hintTxt(x, c, target, m){ const a = Array.from(String(target || ""));
   let rd = ""; if((c.lang || "") === "ja" && /[\u3400-\u9fff\uf900-\ufaff々]/.test(target)){ rd = norm(target) === norm(c.word) ? readingOf(c) : (c.formR && c.form && norm(target) === norm(c.form) ? c.formR : ""); }
   const ra = Array.from(rd || "");
   return x.hintT(m, ra.length > 1 && !String(m || "").includes(rd) ? x.hintR(ra[0]) : x.hintOne); }
+/* 정답으로 받을 읽기 전부: 카드 읽기 + 다른 읽기(유행어 r의 ;) + 기본 읽기표(data/ja_yomi.json). 읽기 없는 카드(직접 입력·유행어)도 가나 답을 받게 */
+function rdsOf(c){ const r0 = readingOf(c); if((c.lang || "es") !== "ja") return r0 ? [r0] : []; const out = new Set([r0, ...(c.rAlt || [])]); const jy = JY && JY[c.word]; if(jy) String(jy).split(/[;；,、]/).forEach(x => out.add(x.trim())); out.delete(""); return [...out]; }
 function readingOf(c){ const jx = jaxOf(c); if(jx && jx.r) return jx.r; if(c.reading) return c.reading; const m = String(c.meaning || "").match(/^\s*([ぁ-ゖァ-ヺー]+)\s*[·・]/); return m ? m[1] : ""; }
 function ansOk(c, v, target){ if(c && c.frame) v = String(v || "").replace(/^[\s〜~\-–]+/, ""); let r = check(v, target);
   if(r === "no" && S.meta.settings.strictKanji && isKanaWord(c) && norm(target) === norm(c.word)){ const rd = readingOf(c); if(rd && check(v, rd) !== "no") r = "ok"; }   // 보통 가나로 쓰는 단어: 「한자까지 정확히」여도 가나 답 정답
-  if(r === "no" && !S.meta.settings.strictKanji){ const rd = norm(target) === norm(c.word) ? readingOf(c) : (c.formR && c.form && norm(target) === norm(c.form) ? c.formR : ""); if(rd && check(v, rd) !== "no") r = "ok"; }
+  if(r === "no" && !S.meta.settings.strictKanji){ const rds = norm(target) === norm(c.word) ? rdsOf(c) : (c.formR && c.form && norm(target) === norm(c.form) ? [c.formR] : []); if(rds.some(rd => check(v, rd) !== "no")) r = "ok"; }   // 12-06: 화면 자판엔 한자가 없음 → 한자 단어는 읽기(가나)로 답해도 정답(草 → くさ)
   if(r === "no" && c && (c.lang || "es") === "ja" && jaVarOk(c, v, target)) r = "ok";   // 검수단 R1-18-2·R1-42-3·R1-18-3: 같은 뜻 겹읽기·가나 단어의 한자 표기·오쿠리가나 변이
   return r; }
 /* 일본어 읽기·표기 변이 (R1-30 읽기변이). 표에 있는 것만 넓게 받고, 오쿠리가나는 읽기와 맞아야 함 */
@@ -7340,7 +7351,7 @@ async function wlFind(w, rd){ const lang = wlLangOf(w); if(!lang) return null; c
 function wlDeck(lang){ let d = decks().find(z => z.wlink === lang); if(!d){ d = addDeck((EN() ? "🔗 Word from link" : S.meta.settings.ui === "ja" ? "🔗 リンクの単語" : "🔗 링크 단어")); d.wlink = lang; } return d; }
 /* 카드 하나 만들기(S.cards에 넣지 않음): 유행어는 topUpCore와, 레벨 세트는 materialize와 같은 규칙 */
 function wlMake(hit, deckId){ const ui = slUi(), lang = hit.lang;
-  if(hit.kind === "slang"){ const x = hit.x, c = newCard({ word: x.t, deck: deckId, lang }); c.meaning = x[ui] || x.ko || ""; c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; if(lang !== ui) c.exampleKo = slTr(x, c.example, ui); c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; return c; }
+  if(hit.kind === "slang"){ const x = hit.x, c = newCard({ word: x.t, deck: deckId, lang }); c.meaning = x[ui] || x.ko || ""; c.mOk = 1; c.gloss = (x.def || [])[0] || ""; c.example = x.ex[0]; if(lang !== ui) c.exampleKo = slTr(x, c.example, ui); slRd(c, x); c.exAlt = x.ex.slice(1, 3); c.form = findForm(c.example, c.word) || x.t; return c; }
   const before = new Set(Object.keys(S.cards)); materialize({ id: deckId, preset: lang + "-wl", cursor: 0 }, { items: [hit.it] }, 1);
   const id = Object.keys(S.cards).find(k => !before.has(k)); if(!id) return null; const c = S.cards[id]; delete S.cards[id]; return c; }
 const wlHave = (lang, w) => Object.values(S.cards).find(c => (c.lang || "es") === lang && norm(c.word) === norm(w));
@@ -8163,7 +8174,7 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
     $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
   box.innerHTML = mailFormHTML("set"); mailBind(box); }
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, rubyHTML, rubyRd, rdsOf, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
 if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ grabHello(); grabHash(); }catch(_){} try{ shareBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
