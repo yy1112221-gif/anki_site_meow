@@ -1313,7 +1313,7 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
     <button type="button" data-view="add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><small data-i18n="tabAdd"></small></button>
     <button type="button" data-view="fr" id="snFr" class="hidden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M3 10h18M12 10v10M12 10c-2-4-6-5-6-2s4 2 6 2c2 0 6 1 6-2s-4-2-6 2"/></svg><small>친구</small></button>
     <button type="button" data-view="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><small data-i18n="tabList"></small></button>
-    <button type="button" data-view="how"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><small data-i18n="tabHow"></small></button>
+    <button type="button" data-view="how"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3h3.4l.5 2.4a7 7 0 0 1 1.7 1l2.3-.8 1.7 2.9-1.8 1.6a7 7 0 0 1 0 1.8l1.8 1.6-1.7 2.9-2.3-.8a7 7 0 0 1-1.7 1l-.5 2.4h-3.4l-.5-2.4a7 7 0 0 1-1.7-1l-2.3.8-1.7-2.9 1.8-1.6a7 7 0 0 1 0-1.8L3.9 8.5l1.7-2.9 2.3.8a7 7 0 0 1 1.7-1z" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8"/></svg><small data-i18n="tabHow"></small></button>
   </nav>
 
   <section id="view-fr" class="view hidden"><div class="card" id="frView"></div></section>
@@ -4296,7 +4296,7 @@ function roomHTML(o){ const ja = S.meta.settings.ui === "ja", en = EN(), sk = st
   <button type="button" class="hv2-feed rm-cat" data-petopen aria-label="${L.feed}"><img class="rm-catimg" src="${NM_BASE}card/${cat}.png" alt=""><span class="hv2-fgo rm-tag">🍖 ${L.feed}${n ? ` <em>${n}</em>` : ""}</span></button>
   <button type="button" class="rm-bowl" data-rmk="bowl" aria-label="${L.bowl}">${bowl}<span class="rm-tag">🍚 ${L.bowl} <small>${o.done || 0}/${o.tot || 0}</small></span></button>
   ${toys ? `<div class="rm-toys">${toys}</div>` : ""}
-  <div class="rm-dock"><button type="button" class="rm-sq" data-rmv="add" aria-label="${L.add}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>${o.cta}<button type="button" class="rm-sq" data-rmv="how" aria-label="${L.set}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button></div>
+  <div class="rm-dock"><button type="button" class="rm-sq" data-rmv="add" aria-label="${L.add}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>${o.cta}<button type="button" class="rm-sq" data-rmv="how" aria-label="${L.set}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3h3.4l.5 2.4a7 7 0 0 1 1.7 1l2.3-.8 1.7 2.9-1.8 1.6a7 7 0 0 1 0 1.8l1.8 1.6-1.7 2.9-2.3-.8a7 7 0 0 1-1.7 1l-.5 2.4h-3.4l-.5-2.4a7 7 0 0 1-1.7-1l-2.3.8-1.7-2.9 1.8-1.6a7 7 0 0 1 0-1.8L3.9 8.5l1.7-2.9 2.3.8a7 7 0 0 1 1.7-1z" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8"/></svg></button></div>
   ${o.under || ""}</div>`; }
 /* 방 안 버튼: 화면 이동·언어·밥그릇(오늘 판 정보 시트). 알림 줄(홈 화면 추가·안내)은 방 위 한 칸에 하나씩 */
 function roomBind(box){ if(!box || !box.querySelector(".rm")) return;
