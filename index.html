@@ -1265,7 +1265,15 @@ body.wb-sel #view-list{padding-bottom:120px}
 body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
 .wb-dot{width:14px;height:20px;border-radius:3px;border:2px solid #2E1F27;flex:none}
 .wb-esheet{max-height:88vh}.wb-edit{display:flex;flex-direction:column;gap:10px}.wb-edit .modehead{padding-right:46px}.wb-edfoot{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));background:var(--pop,var(--bg));padding:8px 0 4px;margin-bottom:-4px}
-.wb-recv{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}.wb-recv h2{margin:4px 0 0}.wb-recv-n{margin:0;font-weight:700}.wb-recv .btn{width:100%}.wb-recv .chips{justify-content:center}
+.wb-recv{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.grab-cat{animation:grabHop .7s ease-out}.grab-cat .nm{display:block}
+@keyframes grabHop{0%{transform:translateY(14px) scale(.8);opacity:0}55%{transform:translateY(-8px) scale(1.05);opacity:1}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.grab-cat{animation:none}}
+.grab-list{width:100%;max-height:44vh;overflow:auto;text-align:left;display:flex;flex-direction:column;gap:6px}
+.ai-pr{white-space:pre-wrap;overflow-wrap:anywhere;max-height:180px;overflow:auto;font:inherit;font-size:.82rem;line-height:1.5;background:var(--accent-soft);color:var(--ink);border-radius:14px;padding:10px 12px;margin:8px 0;text-align:left}
+.grab-it{color:var(--ink);display:flex;flex-direction:row;align-items:flex-start;gap:10px;padding:9px 10px;border:1px solid var(--line);border-radius:14px;cursor:pointer}
+.grab-it input{margin-top:4px;flex:none;width:18px;height:18px;accent-color:var(--accent,#D94A7E)}
+.grab-w{display:flex;flex-direction:column;min-width:0;gap:1px}.grab-w b{font-size:16px;overflow-wrap:anywhere}.grab-w em{font-style:normal}.grab-w small{color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.grab-w i{font-style:normal;font-size:11px;color:var(--muted)}.wb-recv h2{margin:4px 0 0}.wb-recv-n{margin:0;font-weight:700}.wb-recv .btn{width:100%}.wb-recv .chips{justify-content:center}
 .wb-recv-book{width:74px;height:104px;border:2.6px solid var(--rl);border-radius:8px;background:var(--c);display:flex;align-items:center;justify-content:center;transform:rotate(-6deg);animation:wbDrop .6s cubic-bezier(.3,1.6,.5,1)}
 .wb-recv-book span{writing-mode:vertical-rl;font:900 .85rem var(--body);color:#2E1F27;max-height:88px;overflow:hidden}
 @keyframes wbDrop{from{transform:translateY(-40px) rotate(-20deg);opacity:0}}
@@ -1328,6 +1336,7 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
         <button type="button" class="am am-4" data-panel="bulk"><span class="am-ic">📝</span><b data-i18n="addBulk"></b></button>
       </div>
       <button type="button" class="am am-2 hidden" id="amChat" data-panel="chat"><span class="am-ic">💬</span><span class="am-tx"><b id="amChatT"></b><small id="amChatS"></small></span></button>
+      <button type="button" class="am am-2" id="amAi" data-panel="ai"><span class="am-ic">🤖</span><span class="am-tx"><b id="amAiT"></b><small id="amAiS"></small></span></button>
       <button type="button" class="am am-5" data-panel="one">✏️ <span data-i18n="addOne"></span></button>
     </nav>
     <div class="card" id="addDeckCard">
@@ -1371,6 +1380,7 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
       <div id="ocrBox" class="hidden"></div>
     </div>
     <div class="card addpanel" data-panel="chat" id="chatBox"></div>
+    <div class="card addpanel" data-panel="ai" id="aiBox"></div>
     <div class="card addpanel" data-panel="imp">
       <h2 data-i18n="impTitle"></h2>
       <p class="muted small" data-i18n="impHelp"></p>
@@ -2791,9 +2801,10 @@ function renderSupBox(){ const el = $("#supBox"); if(!el) return; const ko = S.m
     try{ if(navigator.share){ await navigator.share({ title: "MEOWCA!", text, url }); return; } await navigator.clipboard.writeText(text + " " + url); toast((EN() ? "Link copied" : ko ? "링크를 복사했어요" : "リンクをコピーしました")); }catch(e){} }; }
 function setAddPanel(k){   // 단어 추가: 스크롤 대신 메뉴에서 하나 고르기
   const v = $("#view-add"); if(!v) return; k = k || v.dataset.panel || "preset"; if(k === "chat" && !FR_OK()) k = "preset"; if(k === "chat") chatSync(); { const ct = $("#amChatT"); if(ct){ const ja = S.meta.settings.ui === "ja"; ct.textContent =(EN() ? "Add from a chat" : ja ? "トークから追加" : "대화로 추가"); $("#amChatS").textContent =(EN() ? "From KakaoTalk or LINE chats" : ja ? "カカオ・LINEのトークから" : "카톡·LINE 대화에서"); $("#amChat").classList.toggle("hidden", !FR_OK()); } } v.dataset.panel = k;
+  try{ const y = AIT(); $("#amAiT").textContent = y.t; $("#amAiS").textContent = y.s; if(k === "ai") aiPanel(); }catch(_){}
   v.querySelectorAll(".addpanel").forEach(el => el.classList.toggle("hidden", el.dataset.panel !== k));
   v.querySelectorAll(".addmenu .am").forEach(b => b.setAttribute("aria-pressed", b.dataset.panel === k ? "true" : "false"));
-  const dc = $("#addDeckCard"); if(dc) dc.classList.toggle("hidden", k === "preset" || k === "slang"); }
+  const dc = $("#addDeckCard"); if(dc) dc.classList.toggle("hidden", k === "preset" || k === "slang" || k === "ai"); }
 document.addEventListener("click", e => { const b = e.target.closest(".addmenu .am"); if(!b) return; setAddPanel(b.dataset.panel);
   const pn = document.querySelector(`.addpanel[data-panel="${b.dataset.panel}"]`); if(pn) setTimeout(() => pn.scrollIntoView({ behavior: "smooth", block: "start" }), 30); });
 /* 함락도: 공부한 날 +1, 빠진 날 -1 (최소 0, 레벨 디자인 v2에서 -1.5 → -1). 단계가 오를수록 근엄 → 흔들림 → 녹음 → 야옹 */
@@ -4070,6 +4081,129 @@ function deckRecv(o){ const fresh = needSetup(), x = wt(), fl = FLAGS[o.lang] ||
     toast(y.recvDone(n)); track("deck_recv", { n, fresh: fresh ? 1 : 0 }); DECK_FILTER = d.id; renderAll(); showView("list");
   };
 }
+/* 크롬 확장 「단어 줍기」(ext/meowca-grab): 다른 사이트에서 주운 단어를 확장이 이 페이지로 넘겨줌(window.postMessage, 서버·로그인 없음).
+   hello(n) → 판 중·팝업 중이 아니면 pull → items → 「주워 온 단어」 창 → 넣으면 ack(ids)로 확장 쪽 목록에서 지움 */
+const GRAB = { n: 0, ext: 0, snooze: 0 };
+const GT = () => EN() ? { t: n => `Your cat picked up ${n} word${n === 1 ? "" : "s"}!`, sub: "Uncheck any you don't want.", go: n => `Add ${n} to my word list`, no: "Maybe later", deck: "Picked-up words", done: (n, d) => `${n} word${n === 1 ? "" : "s"} added to “${d}”.`, dup: "You already have all of these words.", have: "Already added" }
+  : S.meta.settings.ui === "ja" ? { t: n => `ネコが単語を${n}個拾ってきました！`, sub: "いらない単語はチェックを外してください。", go: n => `${n}個を単語帳に入れる`, no: "あとで", deck: "拾った単語", done: (n, d) => `${n}個を「${d}」に入れました。`, dup: "全部もう単語帳にあります。", have: "登録済み" }
+  : { t: n => `냥이가 단어 ${n}개를 주워 왔어요!`, sub: "필요 없는 단어는 체크를 빼 주세요.", go: n => `${n}개를 단어장에 넣기`, no: "나중에 할게요", deck: "주운 단어", done: (n, d) => `단어 ${n}개를 ‘${d}’에 넣었어요.`, dup: "모두 이미 단어장에 있는 단어예요.", have: "이미 있음" };
+function grabPost(o){ try{ window.postMessage(Object.assign({ src: "meowca-app" }, o), location.origin); }catch(_){} }
+function grabHello(){ if(REC) return; grabPost({ type: "ready", ui: S.meta.settings.ui, lang: S.meta.settings.lang }); }
+function grabMaybe(force){ if(!GRAB.n || REC) return; if(POP && POP.dataset.grab) return; if(needSetup()) return;
+  if(!force && (SES || POP || document.hidden || Date.now() < GRAB.snooze)) return; grabPost({ type: "pull" }); }
+window.addEventListener("message", e => { if(e.source !== window || e.origin !== location.origin) return; const d = e.data; if(!d || d.src !== "meowca-ext") return;
+  if(d.type === "hello"){ if(!GRAB.ext){ GRAB.ext = 1; track("grab_ext", { n: +d.n || 0 }); } GRAB.n = +d.n || 0; grabMaybe(GRAB.force); }
+  if(d.type === "items" && Array.isArray(d.items)){ GRAB.force = 0; grabRecv(d.items); } });
+document.addEventListener("visibilitychange", () => { if(!document.hidden) setTimeout(grabMaybe, 500); });
+function grabHash(){ if(!/(?:^#|&)grab\b/.test(location.hash)) return; try{ history.replaceState(history.state, "", location.pathname + location.search); }catch(_){} GRAB.force = 1; GRAB.snooze = 0; grabMaybe(true); }
+window.addEventListener("hashchange", grabHash);
+function grabDeck(lang){ let d = decks().find(z => z.frk === "grab:" + lang); if(!d){ d = addDeck(GT().deck); d.frk = "grab:" + lang; save(); } return d; }
+function grabRecv(items){ if(POP && POP.dataset.grab) return; const x = GT(), cut = (v, n) => String(v == null ? "" : v).replace(/\s+/g, " ").trim().slice(0, n), ui = S.meta.settings.ui;
+  const seen = new Set(), has = (l, w) => Object.values(S.cards).some(c => (c.lang || "es") === l && dupKey(c.word) === dupKey(w));
+  const all = items.slice(0, 300).filter(r => r && typeof r === "object").map(r => { const same = !r.to || r.to === ui; let host = ""; try{ host = new URL(String(r.u)).hostname.replace(/^www\./, ""); }catch(_){}
+    return { id: cut(r.id, 40), lang: LANGS[r.l] ? r.l : "", word: cut(r.w, 60), meaning: same ? cut(r.m, 80) : "", example: cut(r.ex, 220), exampleKo: same ? cut(r.x, 220) : "", host: host.slice(0, 40) }; }).filter(r => r.id && r.lang && r.word);
+  const old = [], list = []; all.forEach(r => { const k = r.lang + "|" + dupKey(r.word); if(seen.has(k) || has(r.lang, r.word)) old.push(r); else { seen.add(k); list.push(r); } });
+  const bad = items.slice(0, 300).map(r => r && cut(r.id, 40)).filter(id => id && !all.some(r => r.id === id));
+  if(old.length || bad.length) grabPost({ type: "ack", ids: old.map(r => r.id).concat(bad) });   // 이미 있는 단어·못 쓰는 항목은 확장 목록에서 바로 지움
+  if(!list.length){ if(!all.some(r => /^ai/.test(r.id))) GRAB.n = 0; if(old.length) toast(x.dup); return; }
+  const bg = openSheet(`<div class="wb-recv grab"><div class="grab-cat">${nm("st_happy", 84)}</div><h2>${esc(x.t(list.length))}</h2><p class="muted small" style="margin:0">${esc(x.sub)}</p>
+    <div class="grab-list">${list.map((r, i) => `<label class="grab-it"><input type="checkbox" data-i="${i}" checked><span class="grab-w"><b>${FLAGS[r.lang] || ""} ${esc(r.word)}</b><em>${esc(r.meaning)}</em>${r.example ? `<small>${esc(r.example)}</small>` : ""}${r.host ? `<i>${esc(r.host)}</i>` : ""}</span></label>`).join("")}</div>
+    <button class="btn primary" type="button" id="grabGo"></button><button class="btn ghost" type="button" id="grabNo">${esc(x.no)}</button></div>`);
+  bg.dataset.grab = "1"; track("grab_open", { n: list.length });
+  const go = bg.querySelector("#grabGo"), on = () => [...bg.querySelectorAll("[data-i]:checked")].map(b => list[+b.dataset.i]);
+  const upd = () => { const n = on().length; go.textContent = "🐾 " + x.go(n); go.disabled = !n; }; upd(); bg.querySelectorAll("[data-i]").forEach(b => b.onchange = upd);
+  bg.querySelector("#grabNo").onclick = () => { GRAB.snooze = Date.now() + 30 * 6e4; closePop(); track("grab_recv", { n: 0 }); };
+  go.onclick = async () => { const pick = on(), st = S.meta.settings; if(!pick.length) return;
+    grabPost({ type: "ack", ids: list.map(r => r.id) }); GRAB.n = 0; closePop(); setTimeout(grabHello, 1500);   // 체크를 뺀 단어는 버린다
+    const by = {}; pick.forEach(r => (by[r.lang] = by[r.lang] || []).push(r)); const langs = Object.keys(by).sort((a, b) => by[a].length - by[b].length);   // 가장 많은 언어를 마지막에(그 언어 화면으로 끝남)
+    let n = 0, d = null;
+    for(let i = 0; i < langs.length; i++){ const lang = langs[i];
+      if(st.lang !== lang){ st.lang = lang; save(); try{ fillLangs(); fillVoices(); }catch(_){} }
+      d = grabDeck(lang); const rows = by[lang].map(r => ({ word: r.word, meaning: r.meaning, example: r.example, exampleKo: r.exampleKo, deck: d.id, lang }));
+      const note = document.createElement("p"), btn = document.createElement("button"), before = Object.keys(S.cards).length;
+      const p = addMany(rows, note, btn, rows.some(r => !r.meaning || !r.example));
+      if(i < langs.length - 1) await p; else await Promise.race([p, sleep(80)]);
+      n += Object.keys(S.cards).length - before; }
+    if(!n){ toast(x.dup); return; }
+    toast(x.done(n, deckName(d))); track("grab_recv", { n, langs: langs.join(",") }); DECK_FILTER = d.id; renderAll(); showView("list");
+  };
+}
+/* 「내 AI에 묘카 넣기」: 쓰는 AI(ChatGPT·Claude·Gemini 등)에 붙여 넣을 프롬프트를 복사 → AI가 대화에 나온 외국어를 「묘카 카드」(MEOWCA 1 | ja>ko 로 시작하는 코드 블록)로 정리
+   → 그 블록을 복사해 여기 붙여 넣으면 주워 온 단어 창으로 받는다(크롬 확장이 있으면 냥이가 AI 화면에서 바로 주움) */
+const AIT = () => EN() ? { t: "Put MEOWCA in your AI", s: "Save words from ChatGPT, Claude or Gemini chats", h: "Paste this prompt into the AI you use (custom instructions, a project or a skill). When a foreign word comes up in a chat, your AI will hand you a “MEOWCA card” you can drop in here.", copy: "Copy the prompt", copied: "Prompt copied. Paste it into your AI's instructions.", h2: "Copy the MEOWCA card your AI gave you, then paste it here.", paste: "Paste", ph: "MEOWCA 1 | ja>ko\n推し | fave | …", go: "Add to my word list", none: "I couldn't find a MEOWCA card. Copy the whole block that starts with “MEOWCA 1”.", ext: "With the Chrome extension, the cat picks cards up right on the AI page." }
+  : S.meta.settings.ui === "ja" ? { t: "自分のAIにMEOWCAを入れる", s: "ChatGPT・Claude・Geminiの会話から単語を入れる", h: "このプロンプトを、いつも使っているAI（カスタム指示・プロジェクト・スキルなど）に貼り付けてください。会話に外国語が出てきたら、AIが「MEOWCAカード」にまとめてくれます。", copy: "プロンプトをコピーする", copied: "コピーしました。AIの指示に貼り付けてください。", h2: "AIがくれたMEOWCAカードをコピーして、ここに貼り付けてください。", paste: "貼り付ける", ph: "MEOWCA 1 | en>ja\nfaint | かすかな | …", go: "単語帳に入れる", none: "MEOWCAカードが見つかりませんでした。「MEOWCA 1」で始まるブロックを丸ごとコピーしてください。", ext: "Chrome拡張機能があれば、AIの画面でネコがそのまま拾います。" }
+  : { t: "내 AI에 묘카 넣기", s: "ChatGPT·Claude·Gemini 대화에서 단어 담기", h: "이 프롬프트를 평소에 쓰는 AI(맞춤 지침·프로젝트·스킬 등)에 붙여 넣어 주세요. 대화에 외국어가 나오면 AI가 ‘묘카 카드’로 정리해 줘요.", copy: "프롬프트 복사하기", copied: "복사했어요. AI의 지침에 붙여 넣어 주세요.", h2: "AI가 준 묘카 카드를 복사해서 여기에 붙여 넣어 주세요.", paste: "붙여 넣기", ph: "MEOWCA 1 | ja>ko\n推し | 최애 | …", go: "단어장에 넣기", none: "묘카 카드를 찾지 못했어요. ‘MEOWCA 1’로 시작하는 블록을 통째로 복사해 주세요.", ext: "크롬 확장이 있으면 AI 화면에서 냥이가 바로 주워 가요." };
+function aiPrompt(){ const ui = S.meta.settings.ui, lang = S.meta.settings.lang, pair = `${lang}>${ui}`;
+  if(EN()) return `From now on, also act as my "MEOWCA word picker".
+MEOWCA (meowca.app) is the vocabulary app I use. When foreign words come up in our chats, put the ones worth remembering into a card I can drop into MEOWCA.
+
+[When]
+- Right away when I say "MEOWCA", "save this to MEOWCA" or "I want to memorize this".
+- At the end of your answer when I asked what a foreign word or phrase means.
+- When your answer used an important foreign expression I probably don't know, just ask in one line at the end, "Want this in MEOWCA?" (don't attach a card every time).
+
+[How] Give exactly one code block in this format, plus one line outside it.
+\`\`\`
+MEOWCA 1 | ${pair}
+word | meaning | example sentence | translation of the example
+\`\`\`
+- First line: language I'm learning > language of the meanings, as two-letter codes (en, ja, ko, es, fr, de, it, pt). My default is ${pair}; change it to match the word.
+- word: the dictionary form, one per line.
+- meaning: the sense used in this chat, short (about 20 characters). For slang and new words give the meaning people really use, not a literal one.
+- example sentence: the sentence from our chat as it was (if there is none, write one short natural sentence).
+- translation: what a native speaker would actually say. No word-for-word translation.
+- Never use | inside a field. At most 20 lines at a time.`;
+  if(ui === "ja") return `これからは「MEOWCA単語拾い」の役目も一緒にお願いします。
+MEOWCA（meowca.app）は私が使っている単語暗記アプリです。会話に出てきた外国語のうち、覚えておくとよいものを、MEOWCAに入れられる形にまとめてください。
+
+［いつ］
+- 私が「MEOWCA」「MEOWCAに入れて」「これ覚えたい」と言ったら、すぐに。
+- 私が外国語の単語や表現の意味を聞いたときは、答えの最後に。
+- あなたの答えに、私が知らなそうな大事な外国語の表現があったときは、最後に一行だけ「MEOWCAに入れますか？」と聞いてください（毎回カードを付けないでください）。
+
+［どうやって］次の形式のコードブロックを一つだけ出してください。説明はブロックの外に一行だけ。
+\`\`\`
+MEOWCA 1 | ${pair}
+単語 | 意味 | 例文 | 例文の訳
+\`\`\`
+- 一行目は「学ぶ言語>意味の言語」を二文字コードで（en, ja, ko, es, fr, de, it, pt）。私の基本は ${pair} です。単語に合わせて変えてください。
+- 単語：辞書に載っている基本形。一行に一つ。
+- 意味：この会話の文脈での意味を短く（20文字くらい）。流行語や新語は文字どおりではなく、実際に使われている意味で。
+- 例文：会話に出てきた文をそのまま（なければ自然で短い文を一つ作ってください）。
+- 例文の訳：ネイティブが実際に言いそうな自然な言い方で。直訳はしないでください。
+- 欄の中で | は使わないでください。一度に最大20行。`;
+  return `지금부터는 ‘묘카 단어 줍기’ 역할도 같이 해 줘.
+묘카(MEOWCA, meowca.app)는 내가 쓰는 단어 암기 앱이야. 대화에 나온 외국어 중에서 외워 두면 좋을 말을 묘카에 넣을 수 있는 모양으로 정리해 줘.
+
+[언제]
+- 내가 “묘카”, “묘카에 넣어 줘”, “이거 외울래”라고 하면 바로.
+- 내가 외국어 단어나 표현의 뜻을 물어봤을 때는 답 끝에.
+- 네 답에 내가 모를 만한 중요한 외국어 표현이 있었을 때는 답 끝에 한 줄로 “묘카에 넣을까요?”라고만 물어봐 줘(매번 카드를 붙이지는 마).
+
+[어떻게] 아래 형식의 코드 블록 하나로만 줘. 설명은 블록 밖에 한 줄만.
+\`\`\`
+MEOWCA 1 | ${pair}
+단어 | 뜻 | 예문 | 예문 번역
+\`\`\`
+- 첫 줄은 ‘배우는 언어>뜻 언어’를 두 글자 코드로 써 줘(en, ja, ko, es, fr, de, it, pt). 내 기본은 ${pair}이고, 단어에 맞게 바꿔 줘.
+- 단어: 사전에 실리는 기본형으로, 한 줄에 하나.
+- 뜻: 이 대화의 문맥에서 쓰인 뜻을 짧게(20자 안쪽). 유행어나 신조어는 글자 그대로가 아니라 실제로 쓰이는 뜻으로.
+- 예문: 대화에 나온 문장을 그대로(없으면 자연스럽고 짧은 문장을 하나 만들어 줘).
+- 예문 번역: 원어민이 실제로 말할 법한 자연스러운 말로. 직역은 하지 마.
+- 칸 안에는 | 를 쓰지 마. 한 번에 최대 20줄.`; }
+/* 묘카 카드 읽기: "MEOWCA 1 | ja>ko" 줄 뒤의 "단어 | 뜻 | 예문 | 번역" 줄들(여러 카드가 이어져도 됨) */
+function aiParse(text){ const out = []; let l = "", to = ""; String(text || "").split(/\r?\n/).forEach(line => { line = line.trim(); const h = line.match(/^MEOWCA\s*1\s*\|\s*([a-z]{2})\s*>\s*([a-z]{2})\b/i);
+    if(h){ l = h[1].toLowerCase(); to = h[2].toLowerCase(); return; } if(!l || !line || /^```/.test(line)) return; const f = line.split("|").map(v => v.trim()); if(!f[0] || f.length < 2 || !LANGS[l]) return;
+    if(out.length < 60) out.push({ id: "ai" + out.length + "_" + hashN(line), w: f[0], l, m: f[1] || "", ex: f[2] || "", x: f[3] || "", to, u: "" }); }); return out; }
+function aiPanel(){ const box = $("#aiBox"), x = AIT(); if(!box) return;
+  box.innerHTML = `<h2>🤖 ${esc(x.t)}</h2><p class="muted small">${esc(x.h)}</p><pre class="ai-pr" id="aiPr" tabindex="0">${esc(aiPrompt())}</pre><div class="row end"><button class="btn primary" type="button" id="aiCopy">${esc(x.copy)}</button></div>
+    <p class="muted small" style="margin-top:14px">${esc(x.h2)}</p><textarea id="aiIn" rows="4" placeholder="${esc(x.ph)}" spellcheck="false"></textarea>
+    <div class="row end"><button class="btn" type="button" id="aiPaste">${esc(x.paste)}</button><button class="btn primary" type="button" id="aiGo">${esc(x.go)}</button></div><p class="muted small" id="aiNote" aria-live="polite">${esc(x.ext)}</p>`;
+  box.querySelector("#aiCopy").onclick = async () => { const p = aiPrompt(); try{ await navigator.clipboard.writeText(p); toast(x.copied); }catch(_){ const r = document.createRange(); r.selectNodeContents(box.querySelector("#aiPr")); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(r); } track("ai_prompt_copy", { ui: S.meta.settings.ui, lang: S.meta.settings.lang }); };
+  const go = () => { const it = aiParse(box.querySelector("#aiIn").value); if(!it.length){ box.querySelector("#aiNote").textContent = x.none; return; } track("ai_card", { n: it.length }); box.querySelector("#aiIn").value = ""; grabRecv(it); };
+  box.querySelector("#aiGo").onclick = go;
+  box.querySelector("#aiPaste").onclick = async () => { try{ const tx = await navigator.clipboard.readText(); if(tx){ box.querySelector("#aiIn").value = tx; go(); } }catch(_){ box.querySelector("#aiIn").focus(); } };
+}
 /* 책장 자랑 이미지(1080×1350): 벽·나무 책장·책(두께=단어 수, 색 차오름=외운 비율)·냥이 */
 function wbImg(src){ return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; }); }
 async function shelfCanvas(){ const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d"), x = wt(), INK = "#2E1F27";
@@ -4962,7 +5096,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v238";
+const APP_VER = "v239";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -7990,7 +8124,7 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
 if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
-if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
+if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ grabHello(); grabHash(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
 if(syncReady() && S.meta.sync && S.meta.sync.code) setTimeout(() => syncNow(), 300);
 addEventListener("storage", e => { if(e.key !== LS_KEY || !e.newValue || LOAD_BAD || REC) return;   // 다른 탭에서 저장됨 → 이 탭 메모리에 합침(옛 탭이 새 기록을 덮지 않게)
