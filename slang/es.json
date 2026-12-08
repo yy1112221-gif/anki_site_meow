@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-06T22:07:35.211235Z",
+ "updated": "2026-12-08T07:09:24.175827Z",
  "lang": "es",
  "terms": [
   {
    "t": "mogging",
-   "n": 6,
+   "n": 5,
    "src": [
     "google_news"
    ],
-   "s": 8,
+   "s": 7,
    "first": "2026-11-18",
    "def": [],
    "ex": [],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 7
   },
   {
@@ -25,7 +25,7 @@
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 4
   },
   {
@@ -42,13 +42,13 @@
     "Pero, ¿qué significa 'demure' exactamente?"
    ],
    "ex": [
+    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Ahora el turno es para 'demure'.",
-    "La mejor traducción para \"demure\" al español podría ser 'recatado', 'modesto' o incluso 'discreto'.",
-    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo."
+    "Ahora el turno es para 'demure'."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 7
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 14
   },
   {
    "t": "a la",
@@ -65,8 +65,21 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 6
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 5
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 26
   },
   {
    "t": "divorciada",
@@ -77,17 +90,17 @@
    "s": 3,
    "first": "2026-11-25",
    "def": [
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
     "female equivalent of divorciado",
-    "feminine singular of divorciado",
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad ."
+    "feminine singular of divorciado"
    ],
    "ex": [
     "Para ellos, divorciada no se está, se es.",
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 1
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 2
   },
   {
    "t": "alv",
@@ -107,7 +120,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -129,7 +142,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -141,18 +154,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "¿Qué significa el término ‘farmear aura’?",
-    "Así que, llevado al lenguaje de internet, “farmear aura” significa hacer cosas que “te dan puntos de aura”.",
+    "\"Farmear aura\" combina un término propio de los videojuegos con una tendencia que se volvió viral en TikTok.",
+    "Detienen a “El Lagarto”, señalado como jefe de Los Zetas en Oaxaca Ruta de navegación Inicio / TRENDING / Virales / ¿Qué significa “farmear aura”?",
     "to aura farm"
    ],
    "ex": [
-    "Hablemos sobre una de las tendencias más populares del momento: farmear aura .",
-    "“Farmear aura” es una de las expresiones que más aparecen en redes sociales últimamente.",
+    "“Farmear aura” probablemente no sea una tendencia destinada a permanecer intacta durante años.",
+    "La expresión “farmear aura” toma prestado un concepto de los videojuegos.",
     "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
-    "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet."
+    "Hablemos sobre una de las tendencias más populares del momento: farmear aura ."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 5
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 4
   },
   {
    "t": "npc",
@@ -168,12 +181,12 @@
     "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador ."
    ],
    "ex": [
-    "¿ Por qué se dice que NPC es un insulto ?",
-    "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
-    "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo.",
-    "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales."
+    "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
+    "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
+    "Merriam-Webster documenta la abreviatura NPC desde esa misma década.",
+    "¿ Por qué se dice que NPC es un insulto ?"
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 6
   },
   {
@@ -195,7 +208,7 @@
     "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
     "- Shippear (querer que dos personas sean pareja)."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 4
   },
   {
@@ -216,7 +229,7 @@
     "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
     "- Delulu (persona que vive demasiado en su propia fantasía)."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -238,7 +251,7 @@
     "No es la primera vez que sucede algo así.",
     "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 4
   },
   {
@@ -251,8 +264,8 @@
    "first": "2026-11-18",
    "def": [
     "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear .",
-    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse.",
-    "Para sustituir \"ghosting\" o \"ghostear\" en español , podrías emplear el término \"fantasmear\" ."
+    "to ghost ( to perform an act of ghosting : to break up with someone without warning or explanation ; to ignore someone, especially on social media )",
+    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse."
    ],
    "ex": [
     "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
@@ -260,8 +273,88 @@
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
     "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 4
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 3
+  },
+  {
+   "t": "aura",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-30",
+   "def": [
+    "“Aura” se usa para hablar de la presencia, el carisma o la seguridad que transmite una persona.",
+    "Por eso, farmear aura significa hacer cosas que aumenten la percepción de carisma o presencia .",
+    "aura"
+   ],
+   "ex": [
+    "A Laura se le ve el aura.",
+    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
+    "En internet también existe la idea de ganar o perder “puntos de aura”.",
+    "Sin embargo, si tropieza después de presumirla, puede “perder aura” de inmediato."
+   ],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 9
+  },
+  {
+   "t": "no puedo más",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-02",
+   "def": [],
+   "ex": [
+    "No puedo más con ello."
+   ],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 1
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-02",
+   "def": [
+    "¿Qué significa FOMO y cómo usar la palabra?",
+    "FOMO",
+    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente."
+   ],
+   "ex": [
+    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
+    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
+    "El uso constante del móvil es un síntoma de tener FOMO.",
+    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas."
+   ],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 6
+  },
+  {
+   "t": "side quest",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-03",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 1
+  },
+  {
+   "t": "boomers",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "chats",
@@ -284,86 +377,6 @@
    ],
    "at": "2026-12-06T22:07:35.211235Z",
    "cue": 2
-  },
-  {
-   "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-30",
-   "def": [
-    "La palabra \" aura \" existe desde mucho antes de TikTok o los videojuegos y posee diferentes significados.",
-    "Así, “farmear aura” significa, en términos simples, realizar acciones que aumenten la percepción de carisma o prestigio frente a los demás .",
-    "Si últimamente te cruzaste con comentarios como “+1000 de aura”, “perdió aura” o “está farmeando aura”, probablemente te preguntaste qué significan."
-   ],
-   "ex": [
-    "A Laura se le ve el aura.",
-    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
-    "Pero para muchos adolescentes es una competencia perfectamente entendible: están “farmeando aura” .",
-    "“Está farmeando aura” → está realizando acciones para ganar reconocimiento."
-   ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 11
-  },
-  {
-   "t": "no puedo más",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [],
-   "ex": [
-    "No puedo más con ello."
-   ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 1
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [
-    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente.",
-    "FOMO",
-    "El FOMO (siglas en inglés de Fear Of Missing Out ) significa \"miedo a perderse algo\" ."
-   ],
-   "ex": [
-    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
-    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
-    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas.",
-    "FoMO, adicción a Facebook y soledad como determinantes del phubbing en universitarios de Lima ."
-   ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 6
-  },
-  {
-   "t": "side quest",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-03",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 1
-  },
-  {
-   "t": "boomers",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "romántico",
