@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:05:16.863750Z",
+ "updated": "2026-12-08T07:09:24.175827Z",
  "lang": "es",
  "terms": [
   {
@@ -12,21 +12,21 @@
    "first": "2026-11-18",
    "def": [],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 6
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 7
   },
   {
    "t": "slopaganda",
-   "n": 3,
+   "n": 4,
    "src": [
     "google_news"
    ],
-   "s": 5,
+   "s": 6,
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 4
   },
   {
    "t": "demure",
@@ -47,7 +47,7 @@
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
     "Ahora el turno es para 'demure'."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 14
   },
   {
@@ -65,8 +65,21 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 7
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 5
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 26
   },
   {
    "t": "divorciada",
@@ -77,17 +90,17 @@
    "s": 3,
    "first": "2026-11-25",
    "def": [
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
     "female equivalent of divorciado",
-    "feminine singular of divorciado",
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad ."
+    "feminine singular of divorciado"
    ],
    "ex": [
     "Para ellos, divorciada no se está, se es.",
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 1
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 2
   },
   {
    "t": "alv",
@@ -107,7 +120,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -129,7 +142,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -141,18 +154,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "Así que, llevado al lenguaje de internet, “farmear aura” significa hacer cosas que “te dan puntos de aura”.",
     "\"Farmear aura\" combina un término propio de los videojuegos con una tendencia que se volvió viral en TikTok.",
+    "Detienen a “El Lagarto”, señalado como jefe de Los Zetas en Oaxaca Ruta de navegación Inicio / TRENDING / Virales / ¿Qué significa “farmear aura”?",
     "to aura farm"
    ],
    "ex": [
-    "Hablemos sobre una de las tendencias más populares del momento: farmear aura .",
-    "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet.",
-    "“Farmear aura” es una de las expresiones que más aparecen en redes sociales últimamente.",
-    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo)."
+    "“Farmear aura” probablemente no sea una tendencia destinada a permanecer intacta durante años.",
+    "La expresión “farmear aura” toma prestado un concepto de los videojuegos.",
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
+    "Hablemos sobre una de las tendencias más populares del momento: farmear aura ."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 4
   },
   {
    "t": "npc",
@@ -163,17 +176,17 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "Ahora ya entiendes que significa NPC y sabrás de que hablan cuando veas un vídeo en redes sociales.",
     "Con el lanzamiento de GTA 6 , hay un término que se repite constantemente entre los jugadores: NPC.",
-    "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador .",
-    "Ahora ya entiendes que significa NPC y sabrás de que hablan cuando veas un vídeo en redes sociales."
+    "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador ."
    ],
    "ex": [
     "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
     "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
     "Merriam-Webster documenta la abreviatura NPC desde esa misma década.",
-    "- NPC (persona que actúa sin personalidad o de modo automático)."
+    "¿ Por qué se dice que NPC es un insulto ?"
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 6
   },
   {
@@ -195,7 +208,7 @@
     "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
     "- Shippear (querer que dos personas sean pareja)."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 4
   },
   {
@@ -216,7 +229,7 @@
     "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
     "- Delulu (persona que vive demasiado en su propia fantasía)."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 5
   },
   {
@@ -229,6 +242,7 @@
    "first": "2026-11-18",
    "def": [
     "prime ( the most active, thriving, or successful stage or period )",
+    "prime ( of a period (in someone's life, career, etc.) : in which one is most active, thriving or successful )",
     "second-person singular imperative"
    ],
    "ex": [
@@ -237,7 +251,7 @@
     "No es la primera vez que sucede algo así.",
     "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 4
   },
   {
@@ -250,17 +264,17 @@
    "first": "2026-11-18",
    "def": [
     "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear .",
-    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse.",
-    "Para sustituir \"ghosting\" o \"ghostear\" en español , podrías emplear el término \"fantasmear\" ."
+    "to ghost ( to perform an act of ghosting : to break up with someone without warning or explanation ; to ignore someone, especially on social media )",
+    "\"Ghosting\" o \"ghostear\" son términos en inglés que parecen haber llegado para quedarse."
    ],
    "ex": [
     "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
-    "Por supuesto que estamos hablando de ghostear sin motivo aparente.",
     "Esta acción tiene un nombre y se llama ghostear.",
-    "\"Ghosting\" y \"ghostear\" son anglicismos que hemos adoptado en el idioma español ."
+    "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
+    "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 4
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 3
   },
   {
    "t": "aura",
@@ -271,18 +285,18 @@
    "s": 3,
    "first": "2026-11-30",
    "def": [
-    "La palabra \" aura \" existe desde mucho antes de TikTok o los videojuegos y posee diferentes significados.",
-    "Si últimamente te cruzaste con comentarios como “+1000 de aura”, “perdió aura” o “está farmeando aura”, probablemente te preguntaste qué significan.",
+    "“Aura” se usa para hablar de la presencia, el carisma o la seguridad que transmite una persona.",
+    "Por eso, farmear aura significa hacer cosas que aumenten la percepción de carisma o presencia .",
     "aura"
    ],
    "ex": [
     "A Laura se le ve el aura.",
     "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
-    "Todo se plantea como si estuvieras acumulando puntos invisibles de “aura”.",
-    "En distintos países de América Latina aparecieron las llamadas \" batallas de aura \"."
+    "En internet también existe la idea de ganar o perder “puntos de aura”.",
+    "Sin embargo, si tropieza después de presumirla, puede “perder aura” de inmediato."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 10
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 9
   },
   {
    "t": "no puedo más",
@@ -296,7 +310,7 @@
    "ex": [
     "No puedo más con ello."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 1
   },
   {
@@ -308,18 +322,18 @@
    "s": 3,
    "first": "2026-12-02",
    "def": [
-    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente.",
+    "¿Qué significa FOMO y cómo usar la palabra?",
     "FOMO",
-    "El FOMO (siglas en inglés de Fear Of Missing Out ) significa \"miedo a perderse algo\" ."
+    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente."
    ],
    "ex": [
-    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas.",
-    "FoMO, adicción a Facebook y soledad como determinantes del phubbing en universitarios de Lima .",
-    "El FOMO puede provocar ansiedad, inquietud o una sensación de vacío cuando no es posible acceder a las redes sociales.",
-    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación."
+    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
+    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
+    "El uso constante del móvil es un síntoma de tener FOMO.",
+    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas."
    ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 5
+   "at": "2026-12-08T07:09:24.175827Z",
+   "cue": 6
   },
   {
    "t": "side quest",
@@ -331,7 +345,7 @@
    "first": "2026-12-03",
    "def": [],
    "ex": [],
-   "at": "2026-12-05T22:05:16.863750Z",
+   "at": "2026-12-08T07:09:24.175827Z",
    "cue": 1
   },
   {
@@ -340,36 +354,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [],
-   "ex": [
-    "Cuidarse es clave, y los boomers lo hacen.",
-    "Aquí va una guía básica con el argot que ya salpica las conversaciones de un grueso de boomers y da un nuevo nervio al habla.",
-    "Existe la idea -y se bromea sobre ello- de que los boomers no acaban de encajar en un mundo 100% tecnológico."
-   ],
-   "at": "2026-12-05T22:05:16.863750Z",
-   "cue": 3
-  },
-  {
-   "t": "romántico",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-04",
-   "def": [
-    "¿Qué significa realmente el sexo romántico?",
-    "Si bien el estilo romántico tiene una base clásica, eso no significa que no puedas modernizarlo."
-   ],
-   "ex": [
-    "Es importante hacer tiempo para tener sexo romántico en una relación, dice Aoife.",
-    "+ Estampados florales : las flores son un icono del estilo romántico.",
-    "Los vestidos largos o midi con estampado floral son un clásico del estilo romántico."
-   ],
-   "at": "2026-12-04T22:12:00.731058Z",
-   "cue": 5
+   "s": 3
   },
   {
    "t": "chats",
@@ -390,8 +375,28 @@
     "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
     "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
    ],
-   "at": "2026-12-03T22:58:34.786029Z",
+   "at": "2026-12-06T22:07:35.211235Z",
    "cue": 2
+  },
+  {
+   "t": "romántico",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-04",
+   "def": [
+    "¿Qué significa realmente el sexo romántico?",
+    "Si bien el estilo romántico tiene una base clásica, eso no significa que no puedas modernizarlo."
+   ],
+   "ex": [
+    "Es importante hacer tiempo para tener sexo romántico en una relación, dice Aoife.",
+    "+ Estampados florales : las flores son un icono del estilo romántico.",
+    "Los vestidos largos o midi con estampado floral son un clásico del estilo romántico."
+   ],
+   "at": "2026-12-04T22:12:00.731058Z",
+   "cue": 5
   },
   {
    "t": "padrear",
