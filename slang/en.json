@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-09T05:54:28.059225Z",
+ "updated": "2026-12-10T09:47:04.195871Z",
  "lang": "en",
  "terms": [
   {
    "t": "rizz",
-   "n": 11,
+   "n": 3,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 15,
+   "s": 5,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -20,19 +19,79 @@
     "My rizz is silent but deadly.",
     "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
     "You got her number ? W rizz !",
-    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
+    "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 31
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 11
+  },
+  {
+   "t": "anupamaa",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [
+    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
+    "This is not the first time Anupamaa has become meme material.",
+    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 24
+  },
+  {
+   "t": "unc",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-09",
+   "def": [
+    "The post What Does 'Unc' Mean on TikTok?",
+    "Curious about the meaning behind the TikTok slang term “unc” ?",
+    "Old; old-fashioned; out-of-touch; no longer versed in or relevant to current youth culture; or acting older than their age"
+   ],
+   "ex": [
+    "The use of \"unc\" on TikTok often conveys both humor and lighthearted criticism.",
+    "As for unc, well, an unc is someone who is perceived as old.",
+    "The use of “unc” on TikTok often conveys both humor and lighthearted criticism.",
+    "The video starts with Caroline and a man on a lunch date."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 15
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-19",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary.",
+    "A nonsense word , sometimes used to form noun adjuncts for humorous effect"
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome .",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?"
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 12
   },
   {
    "t": "aura farming",
-   "n": 10,
+   "n": 2,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 14,
+   "s": 4,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -44,8 +103,108 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 29
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
+  },
+  {
+   "t": "demure",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [
+    "The dictionary defines \"demure\" as reserved, modest, serious, and shy, while \"mindful\" means to be conscious or aware of something.",
+    "Modest , quiet , reserved , or serious",
+    "Affectedly modest, decorous , or serious; making a show of gravity"
+   ],
+   "ex": [
+    "Mary is wearing demure clothes.",
+    "Skura's style of dress was described as demure.",
+    "She is a demure young lady.",
+    "Wright, what is occurring with \"demure\" and her cousins is not particularly special."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 5
+  },
+  {
+   "t": "crashing out",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [],
+   "ex": [
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "Well, not literally — though, plenty of people actually are crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 2
+  },
+  {
+   "t": "bruh",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [
+    "The Meaning of 'Bruh': How Gen Z Uses This Popular Slang Term Key takeaways Powered by Yahoo Scout.",
+    "If you've ever heard your child use it and thought to yourself, \"What does 'bruh' mean?\" you're not alone.",
+    "Expressing amazement or shock"
+   ],
+   "ex": [
+    "It was such a bruh moment.",
+    "You're moving to Greenland ? Bruh !",
+    "Person 1 : I think the word partisan derives from how they parted their hair. Person 2 : Bruh .",
+    "Cohen says young watchers of TikTok are taking \"bruh\" and running with it."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
+  },
+  {
+   "t": "cringe",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 8
+  },
+  {
+   "t": "gyat",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [],
+   "ex": [
+    "Burke says GYAT is not an insult.",
+    "See more What's GYAT, how do you pronounce it ... and should you be saying it in the first place?",
+    "\"Specifically, a heightened way of saying it has always been 'GOT-damn!' which GYAT is based on.\""
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
   },
   {
    "t": "mogging",
@@ -67,40 +226,6 @@
    ],
    "at": "2026-12-09T05:54:28.059225Z",
    "cue": 18
-  },
-  {
-   "t": "anupamaa",
-   "n": 6,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 10,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 56
-  },
-  {
-   "t": "cringe",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-05",
-   "def": [
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk."
-   ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 7
   },
   {
    "t": "human",
@@ -178,32 +303,6 @@
    "cue": 2
   },
   {
-   "t": "no cap bro",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-09",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 4
-  },
-  {
-   "t": "breadcrumber",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 4
-  },
-  {
    "t": "slopaganda",
    "n": 2,
    "src": [
@@ -245,49 +344,6 @@
    ],
    "at": "2026-12-09T05:54:28.059225Z",
    "cue": 17
-  },
-  {
-   "t": "unc",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-09",
-   "def": [
-    "The post What Does 'Unc' Mean on TikTok?",
-    "So, what exactly does unc mean, and why has it taken TikTok by storm?",
-    "Old; old-fashioned; out-of-touch; no longer versed in or relevant to current youth culture; or acting older than their age"
-   ],
-   "ex": [
-    "The use of \"unc\" on TikTok often conveys both humor and lighthearted criticism.",
-    "The video starts with Caroline and a man on a lunch date.",
-    "TikToker pretends to be Gen Z on a lunch date."
-   ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 12
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-19",
-   "def": [
-    "A nonsense word , sometimes used to form noun adjuncts for humorous effect",
-    "A strong reaction or an exclamation, sometimes used to replace words in set phrases or other interjections for humorous effect",
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception."
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads.",
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?"
-   ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 2
   },
   {
    "t": "down bad",
@@ -343,182 +399,6 @@
    ],
    "at": "2026-12-09T05:54:28.059225Z",
    "cue": 5
-  },
-  {
-   "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ratioed",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "grinding",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "s viral",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "it",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "salty",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future-faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "postliterate",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "jawn",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tante-tante code",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "demure",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "crashing out",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "wyd",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bruh",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "banned",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "feel old",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "gyat",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "dollar princess",
