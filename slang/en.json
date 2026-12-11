@@ -1,37 +1,97 @@
 {
- "updated": "2026-12-08T07:09:24.175827Z",
+ "updated": "2026-12-10T09:47:04.195871Z",
  "lang": "en",
  "terms": [
   {
-   "t": "mogging",
-   "n": 10,
+   "t": "rizz",
+   "n": 3,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 14,
-   "first": "2026-11-18",
+   "s": 5,
+   "first": "2026-12-04",
    "def": [
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
+    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
+    "Often followed by up : to attract or seduce (a love interest )",
+    "To “rizz” someone means to charm or seduce them."
    ],
    "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+    "My rizz is silent but deadly.",
+    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
+    "You got her number ? W rizz !",
+    "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 20
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 11
+  },
+  {
+   "t": "anupamaa",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [
+    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
+    "This is not the first time Anupamaa has become meme material.",
+    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 24
+  },
+  {
+   "t": "unc",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-09",
+   "def": [
+    "The post What Does 'Unc' Mean on TikTok?",
+    "Curious about the meaning behind the TikTok slang term “unc” ?",
+    "Old; old-fashioned; out-of-touch; no longer versed in or relevant to current youth culture; or acting older than their age"
+   ],
+   "ex": [
+    "The use of \"unc\" on TikTok often conveys both humor and lighthearted criticism.",
+    "As for unc, well, an unc is someone who is perceived as old.",
+    "The use of “unc” on TikTok often conveys both humor and lighthearted criticism.",
+    "The video starts with Caroline and a man on a lunch date."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 15
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-19",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary.",
+    "A nonsense word , sometimes used to form noun adjuncts for humorous effect"
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome .",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?"
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 12
   },
   {
    "t": "aura farming",
-   "n": 10,
+   "n": 2,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 14,
+   "s": 4,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -43,51 +103,129 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 28
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
   },
   {
-   "t": "rizz",
-   "n": 10,
+   "t": "demure",
+   "n": 1,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 14,
-   "first": "2026-12-04",
+   "s": 3,
+   "first": "2026-12-10",
    "def": [
-    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
-    "Often followed by up : to attract or seduce (a love interest )",
-    "To “rizz” someone means to charm or seduce them."
+    "The dictionary defines \"demure\" as reserved, modest, serious, and shy, while \"mindful\" means to be conscious or aware of something.",
+    "Modest , quiet , reserved , or serious",
+    "Affectedly modest, decorous , or serious; making a show of gravity"
    ],
    "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "You got her number ? W rizz !",
-    "Merriam-Webster defines rizz as “romantic appeal or charm” when used as a noun."
+    "Mary is wearing demure clothes.",
+    "Skura's style of dress was described as demure.",
+    "She is a demure young lady.",
+    "Wright, what is occurring with \"demure\" and her cousins is not particularly special."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 29
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 5
+  },
+  {
+   "t": "crashing out",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [],
+   "ex": [
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "Well, not literally — though, plenty of people actually are crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 2
+  },
+  {
+   "t": "bruh",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [
+    "The Meaning of 'Bruh': How Gen Z Uses This Popular Slang Term Key takeaways Powered by Yahoo Scout.",
+    "If you've ever heard your child use it and thought to yourself, \"What does 'bruh' mean?\" you're not alone.",
+    "Expressing amazement or shock"
+   ],
+   "ex": [
+    "It was such a bruh moment.",
+    "You're moving to Greenland ? Bruh !",
+    "Person 1 : I think the word partisan derives from how they parted their hair. Person 2 : Bruh .",
+    "Cohen says young watchers of TikTok are taking \"bruh\" and running with it."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
   },
   {
    "t": "cringe",
-   "n": 4,
+   "n": 1,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 8,
+   "s": 3,
    "first": "2026-12-05",
    "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
     "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
     "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
    ],
    "ex": [
     "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk."
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 8
+  },
+  {
+   "t": "gyat",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [],
+   "ex": [
+    "Burke says GYAT is not an insult.",
+    "See more What's GYAT, how do you pronounce it ... and should you be saying it in the first place?",
+    "\"Specifically, a heightened way of saying it has always been 'GOT-damn!' which GYAT is based on.\""
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 10
+  },
+  {
+   "t": "mogging",
+   "n": 8,
+   "src": [
+    "google_news"
+   ],
+   "s": 10,
+   "first": "2026-11-18",
+   "def": [
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 18
   },
   {
    "t": "human",
@@ -105,29 +243,8 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-09T05:54:28.059225Z",
    "cue": 5
-  },
-  {
-   "t": "slopaganda",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-05",
-   "def": [
-    "Low-quality propaganda , often generated by artificial intelligence models",
-    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
-   ],
-   "ex": [
-    "Slopaganda is the new wave in the state-sponsored Internet propaganda war.",
-    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
-    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
-    "Slopaganda is not a brand new invention."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 4
   },
   {
    "t": "code rot",
@@ -147,7 +264,7 @@
     "By October, a Despicable Me 4 TikTok filter had brought the \"code rot\" joke beyond Roblox.",
     "\"Code rot\" is the latest gaming term to make its way into Gen Z slang."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-09T05:54:28.059225Z",
    "cue": 5
   },
   {
@@ -166,7 +283,7 @@
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-09T05:54:28.059225Z",
    "cue": 6
   },
   {
@@ -182,34 +299,29 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-09T05:54:28.059225Z",
    "cue": 2
   },
   {
-   "t": "anupamaa",
+   "t": "slopaganda",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 43
-  },
-  {
-   "t": "breadcrumber",
-   "n": 2,
-   "src": [
-    "google_news"
+   "first": "2026-12-05",
+   "def": [
+    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically.",
+    "Low-quality propaganda , often generated by artificial intelligence models"
    ],
-   "s": 4,
-   "first": "2026-11-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 4
+   "ex": [
+    "Slopaganda is the new wave in the state-sponsored Internet propaganda war.",
+    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
+    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
+    "Slopaganda is not a brand new invention."
+   ],
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 6
   },
   {
    "t": "huss",
@@ -230,8 +342,63 @@
     "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
     "While telling the story, he is occasionally shown dribbling the ball while saying, \"Huss, huss, huss.\""
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 18
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 17
+  },
+  {
+   "t": "down bad",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-05",
+   "def": [
+    "In a difficult situation, despondent",
+    "Romantically or sexually attracted to someone at the expense of one's dignity"
+   ],
+   "ex": [
+    "Lord forgive me, I'm down bad for a white boy again."
+   ],
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 1
+  },
+  {
+   "t": "zebi",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-06",
+   "def": [],
+   "ex": [
+    "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
+    "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
+   ],
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 2
+  },
+  {
+   "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "Take \"looksmaxxing,\" a term used to describe the often extreme measures young men pursue to optimize their appearance.",
+    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
+   ],
+   "ex": [
+    "European beauty standards are central to the beliefs of inceldom and extreme looksmaxxing.",
+    "The concept of looksmaxxing emerged from the incel — or \"involuntary celibate\" — community.",
+    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
+    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says."
+   ],
+   "at": "2026-12-09T05:54:28.059225Z",
+   "cue": 5
   },
   {
    "t": "dollar princess",
@@ -268,59 +435,6 @@
    "cue": 97
   },
   {
-   "t": "down bad",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-05",
-   "def": [
-    "In a difficult situation, despondent",
-    "Romantically or sexually attracted to someone at the expense of one's dignity"
-   ],
-   "ex": [
-    "Lord forgive me, I'm down bad for a white boy again."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 1
-  },
-  {
-   "t": "zebi",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-06",
-   "def": [],
-   "ex": [
-    "It's doubtful that Hokit saying \"zebi\" actually landed as a psychological blow.",
-    "In contemporary French youth slang, \"zebi\" functions less as a targeted insult and more as a crude exclamation."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 2
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
-   ],
-   "ex": [
-    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says.",
-    "What Cyrus calls \"looksmaxxing\" is a sprawling online movement devoted to maximising physical attractiveness.",
-    "One of looksmaxxing's best-known creators, Clavicular, has turned that extremity into spectacle."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 10
-  },
-  {
    "t": "chicken",
    "n": 1,
    "src": [
@@ -339,204 +453,6 @@
    ],
    "at": "2026-12-08T07:09:24.175827Z",
    "cue": 3
-  },
-  {
-   "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ratioed",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "grinding",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "no cap bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "s viral",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "it",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "groovy",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "far-out",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "salty",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future-faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "postliterate",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "jawn",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tante-tante code",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "demure",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "crashing out",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "wyd",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-19",
-   "def": [
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
-    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary.",
-    "A nonsense word , sometimes used to form noun adjuncts for humorous effect"
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
-   ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 12
   },
   {
    "t": "tea",
