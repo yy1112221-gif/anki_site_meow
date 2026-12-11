@@ -42,7 +42,7 @@ async def main():
     ok("사용자가 고친 번역은 그대로", r[2]=="내가 직접 고친 번역", r)
     ok("사용자가 바꾼 예문은 그대로", r[3]=="내 번역", r)
     ok("번역 비어 있던 카드도 채움", r[4]=="이거 찐으로 맛있음", r)
-    ok("두 번째 실행은 바꿀 것 0", r[0]==2 and r[5]==0, r)
+    ok("두 번째 실행은 바꿀 것 0", r[0]==3 and r[5]==0, r)   # 12-06: 첫 실행 3 = 번역 2(a·d) + 神 읽기 채움(c)
     # 우리가 넣었던 옛 번역(완전 웃기다)은 데이터가 바뀌면 따라 바뀜
     await seed(pg, {"o":sl("o","草","ㅋㅋㅋ (웃김)","それは草。","그거 완전 웃기다ㅋㅋㅋ",slTrD={"ko":"그거 완전 웃기다ㅋㅋㅋ"})})
     r=await pg.evaluate("async()=>{ await window.__t.slangTrSync(); return window.__t.S().cards.o.exampleKo; }")
