@@ -1042,6 +1042,33 @@ html.short body.focus #sessionBox:has(.poster.ce) > .say{display:flex}
 .cd-pick{width:100%} .cd-toks .cd-tk{border:0;background:none;font:inherit;color:inherit;padding:4px 2px;min-height:32px;cursor:pointer;border-radius:4px} .cd-toks .cd-tk.hl{background:var(--accent-soft);border-bottom:2px solid var(--rust)} .cd-priv{background:var(--accent-soft);border-radius:10px;padding:6px 10px}
 #chatBox textarea{width:100%;min-height:96px} #chatBox .chips{display:flex;flex-wrap:wrap;gap:6px}
 .fr-tabs{display:flex;gap:6px;margin-bottom:10px} .fr-tabs button{flex:1;min-height:44px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;cursor:pointer} .fr-tabs button[aria-selected="true"]{border-color:var(--ink)}
+/* 12-08 단어 광장 */
+.com-h{margin:0 0 8px;font-size:1.15rem} .com-h small{font-size:1rem}
+.com-tabs button{font-size:.85rem;min-height:40px;padding:0 4px}
+.com-list{display:flex;flex-direction:column;gap:10px;margin:10px 0}
+.com-post{display:flex;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.com-img{width:72px;height:72px;object-fit:cover;border-radius:12px;flex:none}
+.com-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.com-w b{font-size:1.15rem} .com-m{font-weight:700} .com-ex{font-size:.88rem;color:var(--muted)} .com-ex small{display:block}
+.com-alts{display:flex;flex-wrap:wrap;gap:4px} .com-alts .chip{font-size:.7rem}
+.com-foot{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px} .com-foot .grow{flex:1}
+.com-badge{display:inline-block;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:99px;background:linear-gradient(135deg,#ffe28a,#ffb86b);color:#3a2600;margin:0 4px;white-space:nowrap}
+.com-per{margin-bottom:6px} .com-me{font-weight:800;margin:6px 0 10px;padding:8px 12px;border-radius:12px;background:var(--accent-soft)}
+.com-rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.com-rrow{width:100%;display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.com-rrow.top{border-color:#f0c34a} .com-rk{width:28px;text-align:center;font-weight:900;font-size:1.05rem} .com-rn{flex:1;min-width:0;display:flex;flex-direction:column} .com-sc{white-space:nowrap}
+.com-rrow .fr-cat,.com-pcat{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px solid var(--line)}
+.com-prof h3{font-size:.95rem;margin:14px 0 6px} .com-ph{display:flex;gap:12px;align-items:center} .com-pcat{width:56px;height:56px;font-size:1.6rem} .com-pn{font-size:1.2rem}
+.com-bio{margin:4px 0 0;font-size:.9rem} .com-stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .com-stats span{font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:99px;border:1px solid var(--line)}
+.com-learn{margin:12px 0 0;padding:10px 12px;border-radius:14px;background:var(--accent-soft);font-weight:800}
+.com-badges{display:flex;flex-wrap:wrap;gap:6px} .com-edit{margin-top:14px} .com-edit summary{font-weight:800;cursor:pointer}
+.com-errs{margin:6px 0 0;padding-left:18px}
+.com-after{margin-top:10px} .com-after img{display:block;max-width:100%;max-height:180px;border-radius:12px;margin:0 auto 8px} #fb .com-after img{max-height:96px} .com-q{width:100%;box-sizing:border-box}
+.com-vote{display:flex;flex-direction:column;gap:6px;padding:8px 10px;border:1px dashed var(--line);border-radius:14px}
+.com-vote .row{gap:6px;flex-wrap:wrap} .com-vote [aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+.com-errbox{display:flex;gap:6px} .com-errbox[hidden]{display:none} .com-errbox input{flex:1;min-width:0}
+.com-imgrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0} .com-imgrow img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+@media (max-width:430px){ nav.subnav button{min-width:46px;padding:7px 4px 6px} nav.subnav .sn-home{padding:10px 11px} nav.subnav .sn-home span[data-i18n]{display:none} }
 .fr-badge{font-style:normal;background:#D94A7E;color:#fff;border-radius:999px;padding:1px 7px;font-size:.75rem} #view-fr .card{display:flex;flex-direction:column;gap:10px} #frBody{display:flex;flex-direction:column;gap:10px}
 button.fr-cat{cursor:pointer;padding:0} .gf-list{display:flex;flex-direction:column;gap:6px} .gf-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:8px 10px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;min-height:56px}
 .gf-row.nw{border-color:#D94A7E} .gf-th{flex:none;width:52px;height:44px;border-radius:10px;border:2px solid;display:grid;place-items:center} .gf-tx{flex:1;min-width:0;display:flex;flex-direction:column} .gf-tx small{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .gf-d{flex:none;color:var(--muted)}
@@ -1315,12 +1342,14 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
   <nav class="subnav" aria-label="menu">
     <button type="button" class="sn-home" data-view="today"><span aria-hidden="true">←</span> <span data-i18n="tabToday"></span></button><span class="grow"></span>
     <button type="button" data-view="add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><small data-i18n="tabAdd"></small></button>
+    <button type="button" data-view="com" id="snCom" class="hidden"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5"/></svg><small>광장</small></button>
     <button type="button" data-view="fr" id="snFr" class="hidden"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M3 10h18M12 10v10M12 10c-2-4-6-5-6-2s4 2 6 2c2 0 6 1 6-2s-4-2-6 2"/></svg><small>친구</small></button>
     <button type="button" data-view="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><small data-i18n="tabList"></small></button>
     <button type="button" data-view="how"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3h3.4l.5 2.4a7 7 0 0 1 1.7 1l2.3-.8 1.7 2.9-1.8 1.6a7 7 0 0 1 0 1.8l1.8 1.6-1.7 2.9-2.3-.8a7 7 0 0 1-1.7 1l-.5 2.4h-3.4l-.5-2.4a7 7 0 0 1-1.7-1l-2.3.8-1.7-2.9 1.8-1.6a7 7 0 0 1 0-1.8L3.9 8.5l1.7-2.9 2.3.8a7 7 0 0 1 1.7-1z" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.8"/></svg><small data-i18n="tabHow"></small></button>
   </nav>
 
   <section id="view-fr" class="view hidden"><div class="card" id="frView"></div></section>
+  <section id="view-com" class="view hidden"><div class="card" id="comView"></div></section>
 
   <section id="view-today" class="view">
     <div id="sessionStart" class="card"></div>
@@ -4047,10 +4076,11 @@ function deckSheet(id){ const d = deckById(id); if(!d) return; const x = wt(), T
     <label class="switch" for="wbOn"><span>${esc(x.studyIn)}</span><input type="checkbox" id="wbOn" ${d.on !== false ? "checked" : ""}></label>
     <p class="tiny muted">${esc(T.decksHelp)}</p>
     <button class="btn primary" type="button" id="wbShare" ${st.n ? "" : "disabled"}>💌 ${esc(x.share)}</button>
+    ${COM_OK() && st.n ? `<button class="btn" type="button" id="wbCom">${esc(comt().deckShare(Math.min(30, cardsHere().filter(c => deckOf(c) === d.id && !c.cm && (c.meaning || c.example)).length)))}</button>` : ""}
     ${d.id === "default" ? "" : `<button class="btn bad" type="button" id="wbDel">${esc(x.delDeck)}</button>`}`);
   bg.querySelector("#wbRenOk").onclick = () => { const v = bg.querySelector("#wbRen").value.trim(); if(!v) return; d.name = v; d.u = Date.now(); save(); closePop(); toast(T.savedShort); fillDeckSelects(); renderDecks(); };
   bg.querySelector("#wbOn").onchange = e => { d.on = e.target.checked; d.u = Date.now(); save(); updateStats(); renderDecks(); };
-  bg.querySelector("#wbShare").onclick = () => deckShare(d);
+  bg.querySelector("#wbShare").onclick = () => deckShare(d); const wc = bg.querySelector("#wbCom"); if(wc) wc.onclick = () => comShareDeck(d, wc);
   const del = bg.querySelector("#wbDel"); let armed = false;
   if(del) del.onclick = () => { if(!armed){ armed = true; del.textContent = x.delDeckC; setTimeout(() => { armed = false; if(del.isConnected) del.textContent = x.delDeck; }, 3000); return; }
     const idx = decks().indexOf(d), snap = Object.assign({}, d), moved = Object.values(S.cards).filter(c => c.deck === id).map(c => c.id), now = Date.now(), name = deckName(d);
@@ -4981,10 +5011,11 @@ function openEdit(id){
     <label for="eExampleTr">${x.eExampleTr}<input type="text" id="eExampleTr" value="${esc(c.exampleKo)}"></label>
     <label for="eForm">${x.eForm}<input type="text" id="eForm" value="${esc(c.form)}" autocapitalize="off" spellcheck="false"></label>
     ${srcLine(c)}
+    ${comEditRow(c)}
     <div class="row"><button class="btn" id="eFind" type="button">${x.findOther}</button>${c.mastered ? `<button class="btn primary" id="eRevive" type="button">${x.revive}</button>` : ""}<button class="btn" id="eReset" type="button">${x.reset}</button></div>
     <div id="eCands"></div>
     <div class="row wb-edfoot"><button class="btn bad" id="eDel" type="button">${x.del}</button><span class="grow"></span><button class="btn primary" id="eSave" type="button">${x.save}</button></div></div>`);
-  bg.querySelector(".sheet").classList.add("wb-esheet");
+  bg.querySelector(".sheet").classList.add("wb-esheet"); try{ comEditBind(bg, c); }catch(_){}
   let eSrc = c.src, eAudio = c.audio || null;
   $("#eExample").oninput = () => { eSrc = null; eAudio = null; };
   const after = () => { renderAll(); if(!$("#view-list").classList.contains("hidden")) renderDecks(); };
@@ -5035,7 +5066,7 @@ function renderHow(){ try{ bindCorner(); renderAuthBox(); }catch(e){}
   $("#setUi").value = st.ui; $("#setNew").value = st.newLimit; $("#setWrite").checked = st.writing; $("#setOrder").value = st.newOrder || "added"; $("#setSign").value = String(st.signCat == null ? 60 : st.signCat); $("#setHf").checked = !!st.handsFree; $("#setSpeak").checked = st.speaking; $("#setAccent").checked = st.strictAccent; $("#accentRow").style.display = /^(es|fr|de|it|pt)$/.test(st.lang || "es") ? "" : "none";   // 악센트 기호가 있는 라틴 글자 언어에서만 $("#setEmail").value = st.email || ""; $("#setRate").value = st.rate || 0.8; $("#rateOut").textContent = "×" + Number(st.rate || 0.8).toFixed(2); fillVoices();
 }
 function setUiLang(v){
-  S.meta.settings.ui = v; save(); applyUi(); try{ snFrSync(); }catch(_){}   // 12-05 화면 말을 바꿔도 아래 「友だち」가 남던 것
+  S.meta.settings.ui = v; save(); applyUi(); try{ snFrSync(); snComSync(); }catch(_){}   // 12-05 화면 말을 바꿔도 아래 「友だち」가 남던 것
   try{ const n = S.meta.nick; if(n && n.auto && n.name && !(v === "en" ? /^[A-Za-z0-9]+$/ : v === "ja" ? /[ぁ-ヿ]/ : /[가-힯]/).test(n.name)){ n.name = nickRand(); n.srv = 0; save(); nickBoot().catch(() => {}); } }catch(_){}   // 12-08 자동 닉네임은 화면 언어에 맞게(영어 화면에 「말랑이수집가110」이 뜨던 것)
   if(SES){ const it = SES.queue[0]; const c = it && S.cards[it.id]; if(c && !SES.state.answered) renderItem(c, it.mode); }
 }
@@ -5119,9 +5150,9 @@ function fillLangs(){
 }
 
 
-function showView(v){ if(v === "fr" && !FR_OK()) v = "today";
+function showView(v){ if(v === "fr" && !FR_OK()) v = "today"; if(v === "com" && !COM_OK()) v = "today";
   document.querySelectorAll(".view").forEach(s => s.classList.add("hidden"));
-  $("#view-" + v).classList.remove("hidden"); if(v === "fr") renderFrView(); try{ snFrSync(); }catch(_){} if(v === "how") renderSupBox(); if(v === "add") setAddPanel();
+  $("#view-" + v).classList.remove("hidden"); if(v === "fr") renderFrView(); if(v === "com") renderComView(); try{ snFrSync(); snComSync(); }catch(_){} if(v === "how") renderSupBox(); if(v === "add") setAddPanel();
   document.querySelectorAll("nav.tabs button, nav.subnav button").forEach(b => b.setAttribute("aria-selected", b.dataset.view === v ? "true" : "false")); document.body.dataset.view = v; if(v !== "today"){ const ta = $("#tutAsk"); if(ta) ta.remove(); }
   if(v === "list"){ renderDecks(); renderList(); } else if(WB_PICK){ WB_PICK = null; renderSelBar(); } if(v === "how"){ renderHow(); renderSync(); const hs = $("#hshop"); if(hs){ hs.ontoggle = () => { if(hs.open) renderShop(); }; if(hs.open) renderShop(); } } if(v === "add"){ fillDeckSelects(); fillImport(); renderPresets(); }
   if(v === "today" && SES){ document.body.classList.add("focus"); centerBox($("#sessionBox")); }
@@ -5147,7 +5178,7 @@ function renderAll(){
 document.addEventListener("visibilitychange", () => { if(!document.hidden && !SES) renderAll(); });
 
 /* ════════ 문의 냥이: 기본 챗봇 + 문제 접수(Supabase) + 자동 오류 보고 ════════ */
-const APP_VER = "v245";
+const APP_VER = "v246";
 const ERR_LOG = []; let LAST_Q = [];
 function logErr(m){ m = String(m || "").slice(0, 300); if(!m || /ResizeObserver|Script error/.test(m)) return; ERR_LOG.push({ m, t: Date.now() }); if(ERR_LOG.length > 8) ERR_LOG.shift(); autoReport(m); }
 window.addEventListener("error", e => logErr((e.message || "") + " @" + (e.lineno || "")));
@@ -7112,6 +7143,7 @@ function ansOk(c, v, target){ if(c && c.frame) v = String(v || "").replace(/^[\s
   if(r === "no" && S.meta.settings.strictKanji && isKanaWord(c) && norm(target) === norm(c.word)){ const rd = readingOf(c); if(rd && check(v, rd) !== "no") r = "ok"; }   // 보통 가나로 쓰는 단어: 「한자까지 정확히」여도 가나 답 정답
   if(r === "no" && !S.meta.settings.strictKanji){ const rds = norm(target) === norm(c.word) ? rdsOf(c) : (c.formR && c.form && norm(target) === norm(c.form) ? [c.formR] : []); if(rds.some(rd => check(v, rd) !== "no")) r = "ok"; }   // 12-06: 화면 자판엔 한자가 없음 → 한자 단어는 읽기(가나)로 답해도 정답(草 → くさ)
   if(r === "no" && c && (c.lang || "es") === "ja" && jaVarOk(c, v, target)) r = "ok";   // 검수단 R1-18-2·R1-42-3·R1-18-3: 같은 뜻 겹읽기·가나 단어의 한자 표기·오쿠리가나 변이
+  if(r === "no" && c && Array.isArray(c.alt) && c.alt.length && norm(target) === norm(c.word)){ for(const a of c.alt.slice(0, 5)){ const q = check(v, a); if(q !== "no"){ r = q; break; } } }   // 12-08 광장: 올린 사람이 정한 「이것도 정답」   // 검수단 R1-18-2·R1-42-3·R1-18-3: 같은 뜻 겹읽기·가나 단어의 한자 표기·오쿠리가나 변이
   return r; }
 /* 일본어 읽기·표기 변이 (R1-30 읽기변이). 표에 있는 것만 넓게 받고, 오쿠리가나는 읽기와 맞아야 함 */
 const JA_YOMI = (() => { const m = {}; "日本:にほん,にっぽん|家:いえ,うち|何:なに,なん|行く:いく,ゆく|私:わたし,わたくし,あたし|昨日:きのう,さくじつ|明日:あした,あす,みょうにち|一昨日:おととい,いっさくじつ|一昨年:おととし,いっさくねん|明後日:あさって,みょうごにち|今年:ことし,こんねん|今朝:けさ,こんちょう|寂しい:さびしい,さみしい|背:せ,せい|頬:ほお,ほほ|他:ほか,た|後:あと,のち|牧場:ぼくじょう,まきば|草原:そうげん,くさはら|紅葉:こうよう,もみじ|依存:いそん,いぞん|重複:ちょうふく,じゅうふく|早急:さっきゅう,そうきゅう|発足:ほっそく,はっそく|情緒:じょうちょ,じょうしょ|固執:こしつ,こしゅう|消耗:しょうもう,しょうこう|貼付:ちょうふ,てんぷ|出生:しゅっしょう,しゅっせい|施行:しこう,せこう|他人事:ひとごと,たにんごと|一段落:いちだんらく,ひとだんらく|免れる:まぬかれる,まぬがれる".split("|").forEach(x => { const [w, r] = x.split(":"); m[w] = r.split(","); }); return m; })();
@@ -8212,9 +8244,273 @@ function mailRender(){ const box = $("#mailBox"); if(!box) return; if(!mailOk())
     $("#mailOff").onclick = async () => { try{ await sbRpc("mail_unsub", { p_tok: m.tok }); }catch(_){} m.on = 0; m.tok = null; save(); track("mail_off"); toast(ja ? "メールを止めて、アドレスを消したニャ" : "메일을 끄고 주소를 지웠다냥"); mailRender(); }; return; }
   box.innerHTML = mailFormHTML("set"); mailBind(box); }
 { const _ra = renderAuthBox; renderAuthBox = function(){ const r = _ra.apply(this, arguments); try{ mailRender(); pushRender(); }catch(_){} return r; }; }
-if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, rubyHTML, rubyRd, rdsOf, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
+/* ════════ 단어 광장(커뮤니티, 12-08) ════════
+   - 내 단어(특히 유행어)를 올리면 누구나 보고 자기 단어장에 담음. 단어·뜻·예문·예문 번역·「이것도 정답」(c.alt)·사진 1장(선택).
+   - 담은 단어를 한 번이라도 풀면 👍 좋아요 / 😕 별로예요 / 🚩 틀렸어요(한 줄). 내 글엔 못 누름.
+   - 랭킹: 이번 달·분기·올해·GOAT(다른 사람이 담음 +1, 좋아요 +3, 별로예요 −1, 한국 시간). 끝난 기간 10위 안 배지 → 프로필 대표 배지.
+   - 서버는 community_setup.sql(com_*) 함수로만. 주인 = nick.key 해시(닉네임·친구와 같은 방식). 검수 후 공개는 서버 com_setting review=on.
+   - 카드에 붙는 칸(모두 선택): cm=광장 글 번호, cmo=1 내가 올린 글, alt=[이것도 정답], cimg=1 사진 있음. 기존 저장 키·칸은 그대로.
+   - 만 14세 미만(KID)·촬영 모드(REC)에서는 숨김(친구와 같음). 서버에서 온 값은 comClean으로 모양을 고정한 뒤 esc()로만 화면에 넣음. */
+const COM_OK = () => !REC && !KID();
+const COMT = {
+  ko: { tab: "광장", title: "🌍 단어 광장", help: "우리나라 유행어, 이런 거 있다고 알려 주세요! 다른 나라 사람이 담아 가서 배워요. 나도 궁금한 말을 담아 갈 수 있어요.", tNew: "최신", tHot: "인기", tRank: "랭킹", tMe: "내 프로필",
+    search: "단어나 뜻으로 찾기", take: "➕ 담기", taken: "✓ 담았어요", mine: "내 단어", took: w => `‘${w}’ 담았어요! 오늘 문제에 나와요`, deck: "🌍 광장에서 담은 단어",
+    empty: "아직 올라온 단어가 없어요. 첫 번째로 올려 볼래요?", emptyQ: "찾는 단어가 없어요.", nosrv: "광장을 준비하고 있어요. 조금만 기다려 주세요.", err: "연결이 안 돼요. 잠시 뒤에 다시 해 주세요.", loading: "불러오는 중…", more: "더 보기",
+    otherUi: "다른 언어로 쓴 뜻이에요. 담으면 내 언어로 다시 찾아 줄게요.", howAdd: "내 단어를 올리려면 단어장에서 단어를 누르고 「🌍 모두에게 공유」를 눌러 주세요.",
+    shareBtn: "🌍 모두에게 공유", sharedBtn: "🌍 광장에 올린 단어예요", shT: "🌍 광장에 올리기", shHelp: "내가 아는 우리말 유행어를 알려 주세요. 누구나 보고 자기 단어장에 담아 배울 수 있어요. 닉네임도 같이 보여요.",
+    fWord: "단어", fMean: "뜻", fEx: "예문", fTr: "예문 번역", fAlt: "이것도 정답 (쉼표로 나눠서 5개까지)", altPh: "예: くさ, 草", fImg: "🖼️ 사진 넣기 (선택)", imgDel: "사진 빼기",
+    post: "올리기", posting: "올리는 중…", posted: "광장에 올렸어요! 누가 담아 가면 랭킹 점수가 올라가요", pending: "올렸어요! 확인이 끝나면 공개돼요", dup: "이미 올린 단어예요",
+    limit: "오늘은 30개까지 올릴 수 있어요. 내일 또 올려 주세요", bad: "단어랑 뜻(또는 예문)을 채워 주세요", imgBig: "이 사진은 못 넣어요. 다른 사진으로 해 주세요", kid: "이 기능은 만 14세 이상만 쓸 수 있어요",
+    deckShare: n => `🌍 광장에 올리기 (${n}개)`, deckPosting: (i, n) => `올리는 중… ${i} / ${n}`, deckPosted: (ok, dup) => `${ok}개를 올렸어요` + (dup ? ` · ${dup}개는 이미 올린 단어예요` : ""),
+    voteQ: "광장에서 담은 단어예요. 어땠어요?", like: "👍 좋아요", meh: "😕 별로예요", errB: "🚩 틀렸어요", errPh: "어디가 틀렸는지 한 줄로 알려 주세요", errSend: "보내기", errThx: "알려 줘서 고마워요! 올린 사람에게 전해 줄게요",
+    liked: "좋아요를 눌렀어요 💗", mehd: "알려 줘서 고마워요", needStudy: "한 번 풀어 본 뒤에 누를 수 있어요",
+    per: { m: "이번 달", q: "이번 분기", y: "올해", all: "🐐 GOAT" }, rankHelp: "다른 사람이 담으면 +1, 좋아요 +3, 별로예요 −1점이에요. 기간이 끝나면 10위까지 배지를 받아요.",
+    rankEmpty: "아직 점수를 받은 사람이 없어요. 지금 올리면 1등이에요!", myRank: (rk, sc) => rk ? `내 순위 ${rk}위 · ${sc}점` : "나는 아직 순위에 없어요. 단어를 올려 보세요!", pt: n => `${n}점`,
+    nPost: n => `올린 단어 ${n}`, nTake: n => `담긴 수 ${n}`, nLike: n => `좋아요 ${n}`, badges: "배지", noBadge: "아직 배지가 없어요. 이번 달 10위 안에 들면 받아요!", pins: "자랑 단어", recent: "최근에 올린 단어",
+    edit: "✏️ 프로필 꾸미기", bio: "한마디 (60자)", bioPh: "예: 일본 유행어는 나한테 물어봐", badgePick: "대표 배지", none: "없음", pinPick: "자랑 단어 (3개까지)", save: "저장", saved: "저장했어요",
+    nickHint: "닉네임은 설정에서 바꿀 수 있어요", myPosts: "내가 올린 단어", stPending: "확인 기다리는 중", stHidden: "숨겨졌어요 (틀렸어요 신고)", remove: "내리기", removed: "내렸어요", sure: "정말 내릴까요?", errNotes: "받은 지적",
+    bdg: (p, rk) => p === "goat" ? `🐐 GOAT ${rk ? rk + "위" : ""}` : p[0] === "m" ? `${p.slice(1, 5)}년 ${+p.slice(6)}월 ${rk}위` : p[0] === "q" ? `${p.slice(1, 5)}년 ${p.slice(6)}분기 ${rk}위` : `${p.slice(1, 5)}년 ${rk}위`,
+    imgAlt: w => `${w} 사진`, learners: n => n ? `🎓 내 단어로 ${n}명이 배우고 있어요` : "🎓 단어를 올리면 여기서 몇 명이 배우는지 보여요", learnN: n => `🎓 ${n}명이 배우는 중`,
+    reward: (n, l) => `🎉 내가 올린 단어를 ${n}명이 새로 담아 갔어요!` + (l ? ` 👍 좋아요도 ${l}개 받았어요` : "") },
+  ja: { tab: "広場", title: "🌍 単語広場", help: "日本の流行語、こんなのあるよって教えてください！ほかの国の人がもらって覚えます。気になる言葉をもらうこともできます。", tNew: "新着", tHot: "人気", tRank: "ランキング", tMe: "プロフィール",
+    search: "単語や意味でさがす", take: "➕ もらう", taken: "✓ もらいました", mine: "自分の単語", took: w => `「${w}」をもらいました！今日の問題に出ます`, deck: "🌍 広場でもらった単語",
+    empty: "まだ投稿がありません。一番乗りで投稿してみませんか？", emptyQ: "見つかりませんでした。", nosrv: "広場を準備中です。少し待ってください。", err: "つながりません。しばらくしてからもう一度試してください。", loading: "読み込み中…", more: "もっと見る",
+    otherUi: "別の言語で書かれた意味です。もらうと自分の言語で探し直します。", howAdd: "自分の単語を投稿するには、単語帳で単語をタップして「🌍 みんなにシェア」を押してください。",
+    shareBtn: "🌍 みんなにシェア", sharedBtn: "🌍 広場に投稿した単語です", shT: "🌍 広場に投稿", shHelp: "知っている日本語の流行語を教えてください。だれでも見て自分の単語帳に入れて覚えられます。ニックネームも表示されます。",
+    fWord: "単語", fMean: "意味", fEx: "例文", fTr: "例文の訳", fAlt: "これも正解（カンマ区切りで5つまで）", altPh: "例：くさ, 草", fImg: "🖼️ 写真を入れる（任意）", imgDel: "写真を外す",
+    post: "投稿する", posting: "投稿中…", posted: "広場に投稿しました！だれかがもらうとランキングのポイントが上がります", pending: "投稿しました！確認が終わると公開されます", dup: "もう投稿した単語です",
+    limit: "1日に投稿できるのは30個までです。また明日投稿してください", bad: "単語と意味（または例文）を入れてください", imgBig: "この写真は使えません。別の写真にしてください", kid: "この機能は14歳以上のみ使えます",
+    deckShare: n => `🌍 広場に投稿（${n}個）`, deckPosting: (i, n) => `投稿中… ${i} / ${n}`, deckPosted: (ok, dup) => `${ok}個を投稿しました` + (dup ? ` · ${dup}個はもう投稿済みです` : ""),
+    voteQ: "広場でもらった単語です。どうでしたか？", like: "👍 いいね", meh: "😕 いまいち", errB: "🚩 まちがい", errPh: "どこがまちがっているか一行で教えてください", errSend: "送る", errThx: "教えてくれてありがとう！投稿した人に伝えます",
+    liked: "いいねしました 💗", mehd: "教えてくれてありがとう", needStudy: "一度解いてから押せます",
+    per: { m: "今月", q: "今期", y: "今年", all: "🐐 GOAT" }, rankHelp: "だれかがもらうと+1、いいね+3、いまいち−1ポイント。期間が終わると10位までバッジがもらえます。",
+    rankEmpty: "まだポイントをもらった人がいません。今投稿すれば1位です！", myRank: (rk, sc) => rk ? `自分の順位 ${rk}位 · ${sc}ポイント` : "まだランキングに入っていません。単語を投稿してみましょう！", pt: n => `${n}pt`,
+    nPost: n => `投稿 ${n}`, nTake: n => `もらわれた数 ${n}`, nLike: n => `いいね ${n}`, badges: "バッジ", noBadge: "まだバッジがありません。今月10位以内に入るともらえます！", pins: "自慢の単語", recent: "最近の投稿",
+    edit: "✏️ プロフィールを編集", bio: "ひとこと（60字）", bioPh: "例：韓国の流行語ならまかせて", badgePick: "代表バッジ", none: "なし", pinPick: "自慢の単語（3つまで）", save: "保存", saved: "保存しました",
+    nickHint: "ニックネームは設定で変えられます", myPosts: "自分が投稿した単語", stPending: "確認待ち", stHidden: "非表示になりました（まちがい報告）", remove: "取り下げる", removed: "取り下げました", sure: "本当に取り下げますか？", errNotes: "届いた指摘",
+    bdg: (p, rk) => p === "goat" ? `🐐 GOAT ${rk ? rk + "位" : ""}` : p[0] === "m" ? `${p.slice(1, 5)}年${+p.slice(6)}月 ${rk}位` : p[0] === "q" ? `${p.slice(1, 5)}年 第${p.slice(6)}四半期 ${rk}位` : `${p.slice(1, 5)}年 ${rk}位`,
+    imgAlt: w => `${w}の写真`, learners: n => n ? `🎓 あなたの単語で${n}人が勉強しています` : "🎓 単語を投稿すると、何人が勉強しているかここに出ます", learnN: n => `🎓 ${n}人が勉強中`,
+    reward: (n, l) => `🎉 あなたの単語を新しく${n}人がもらっていきました！` + (l ? ` 👍 いいねも${l}個届きました` : "") },
+  en: { tab: "Plaza", title: "🌍 Word Plaza", help: "Share the slang people actually use where you're from! Learners from other countries grab it and learn it. You can grab words too.", tNew: "New", tHot: "Popular", tRank: "Ranking", tMe: "My profile",
+    search: "Search by word or meaning", take: "➕ Grab", taken: "✓ Grabbed", mine: "Your word", took: w => `Grabbed “${w}”! It'll show up in today's quiz`, deck: "🌍 From the Plaza",
+    empty: "No words yet. Want to be the first to share one?", emptyQ: "No matches.", nosrv: "The Plaza is getting ready. Please check back soon.", err: "Can't connect right now. Please try again in a bit.", loading: "Loading…", more: "Show more",
+    otherUi: "This meaning is in another language. If you grab it, we'll look it up in yours.", howAdd: "To share a word, tap it in your word list and press “🌍 Share with everyone”.",
+    shareBtn: "🌍 Share with everyone", sharedBtn: "🌍 You shared this word", shT: "🌍 Share to the Plaza", shHelp: "Teach the world a word you know. Anyone can add it to their word list and learn it. Your nickname is shown too.",
+    fWord: "Word", fMean: "Meaning", fEx: "Example", fTr: "Example translation", fAlt: "Also correct (comma-separated, up to 5)", altPh: "e.g. 안뇽, 안녕", fImg: "🖼️ Add a picture (optional)", imgDel: "Remove picture",
+    post: "Share", posting: "Sharing…", posted: "Shared! Every time someone grabs it, your ranking score goes up", pending: "Sent! It'll go public once it's been checked", dup: "You already shared this word",
+    limit: "You can share up to 30 words a day. Come back tomorrow!", bad: "Please fill in the word and a meaning (or an example)", imgBig: "That picture won't work. Please try another one", kid: "This feature is for ages 14 and up",
+    deckShare: n => `🌍 Share to the Plaza (${n})`, deckPosting: (i, n) => `Sharing… ${i} / ${n}`, deckPosted: (ok, dup) => `Shared ${ok}` + (dup ? ` · ${dup} were already shared` : ""),
+    voteQ: "You got this word from the Plaza. How was it?", like: "👍 Like", meh: "😕 Meh", errB: "🚩 Wrong", errPh: "Tell us what's wrong in one line", errSend: "Send", errThx: "Thanks for letting us know! We'll pass it on",
+    liked: "Liked 💗", mehd: "Thanks for the feedback", needStudy: "You can rate it after you've practiced it once",
+    per: { m: "This month", q: "This quarter", y: "This year", all: "🐐 GOAT" }, rankHelp: "+1 when someone grabs your word, +3 for a like, −1 for a meh. Top 10 get a badge when each period ends.",
+    rankEmpty: "Nobody has points yet. Share a word now and you're #1!", myRank: (rk, sc) => rk ? `You're #${rk} · ${sc} pts` : "You're not ranked yet. Share a word!", pt: n => `${n} pts`,
+    nPost: n => `${n} shared`, nTake: n => `${n} grabs`, nLike: n => `${n} likes`, badges: "Badges", noBadge: "No badges yet. Make the top 10 this month to earn one!", pins: "Featured words", recent: "Recently shared",
+    edit: "✏️ Edit profile", bio: "Bio (60 characters)", bioPh: "e.g. Ask me about Korean slang", badgePick: "Main badge", none: "None", pinPick: "Featured words (up to 3)", save: "Save", saved: "Saved",
+    nickHint: "You can change your nickname in Settings", myPosts: "Words you shared", stPending: "Waiting for review", stHidden: "Hidden (reported as wrong)", remove: "Take down", removed: "Taken down", sure: "Take this word down?", errNotes: "Reports",
+    bdg: (p, rk) => p === "goat" ? `🐐 GOAT ${rk ? "#" + rk : ""}` : p[0] === "m" ? `#${rk} · ${p.slice(1, 8)}` : p[0] === "q" ? `#${rk} · ${p.slice(1, 5)} Q${p.slice(6)}` : `#${rk} · ${p.slice(1, 5)}`,
+    imgAlt: w => `Picture for ${w}`, learners: n => n ? `🎓 ${n} ${n === 1 ? "person is" : "people are"} learning from your words` : "🎓 Share a word and you'll see how many people learn from it", learnN: n => `🎓 ${n} learning`,
+    reward: (n, l) => `🎉 ${n} new ${n === 1 ? "person" : "people"} grabbed your words!` + (l ? ` 👍 Plus ${l} new like${l === 1 ? "" : "s"}` : "") } };
+const comt = () => COMT[EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"];
+const COMV = { tab: "new", per: "m", q: "", off: 0, list: [], more: false, busy: false };
+const COM_IMG_RX = /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/;
+const comInt = v => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.max(-99999, Math.min(999999, n)) : 0; };
+const comStr = (v, n) => String(v == null ? "" : v).slice(0, n);
+const comBadgeOk = b => /^(goat|m\d{4}-\d{2}|q\d{4}-[1-4]|y\d{4})$/.test(String(b || ""));
+function comUser(z){ if(!z || typeof z !== "object") return null; const id = String(z.id || ""); if(!/^[0-9a-f]{64}$/.test(id)) return null;
+  return { id, nick: comStr(z.nick, 24), fur: /^[a-z0-9_]{1,24}$/.test(String(z.fur || "")) ? String(z.fur) : "", badge: comBadgeOk(z.badge) ? String(z.badge) : "" }; }
+function comClean(p){ if(!p || typeof p !== "object") return null; const id = comInt(p.id); if(id <= 0 || !/^[a-z]{2}$/.test(String(p.lang || ""))) return null;
+  return { id, lang: String(p.lang), ui: /^(ko|ja|en)$/.test(String(p.ui || "")) ? String(p.ui) : "", w: comStr(p.w, 60), m: comStr(p.m, 80), ex: comStr(p.ex, 160), tr: comStr(p.tr, 160),
+    alts: Array.isArray(p.alts) ? p.alts.slice(0, 5).map(a => comStr(a, 60)).filter(Boolean) : [], img: !!p.img, st: /^(published|pending|hidden)$/.test(String(p.st || "")) ? String(p.st) : "published",
+    take: comInt(p.take), like: comInt(p.like), meh: comInt(p.meh), err: comInt(p.err), mine: !!p.mine, taken: !!p.taken, my: Array.isArray(p.my) ? p.my.filter(k => /^(like|meh|err)$/.test(k)) : [],
+    by: comUser(p.by) || { id: "", nick: "", fur: "", badge: "" } }; }
+async function comRpc(fn, body){ try{ return { ok: 1, r: await sbRpc(fn, body) }; }catch(e){ return { ok: 0, nosrv: / 404$/.test(e.message) }; } }
+const comKey = () => nickState().key;
+const comFur = () => (S.meta.cos && S.meta.cos.on) || "";
+function snComSync(){ const b = $("#snCom"); if(!b) return; b.classList.toggle("hidden", !COM_OK()); const sm = b.querySelector("small"); if(sm) sm.textContent = comt().tab; }
+function comOpen(tab){ if(!COM_OK()){ toast(comt().kid); return; } if(tab) COMV.tab = tab; closePop(); showView("com"); }
+const comMedal = rk => rk === 1 ? "🥇" : rk === 2 ? "🥈" : rk === 3 ? "🥉" : "🏅";
+const comBadgeHTML = (b, rk) => b ? `<span class="com-badge">${b === "goat" ? "" : comMedal(rk || 9) + " "}${esc(comt().bdg(b, rk || ""))}</span>` : "";
+
+/* 사진: 폰에서 줄여서(긴 쪽 640px, webp → 안 되면 jpeg) 190KB 안으로 */
+async function comImgPrep(file){ if(!file || !/^image\//.test(file.type || "")) return "";
+  const url = URL.createObjectURL(file); try{ const im = new Image(); im.src = url; await im.decode();
+    for(const side of [640, 480, 360]){ const k = Math.min(1, side / Math.max(im.naturalWidth, im.naturalHeight)), cv = document.createElement("canvas");
+      cv.width = Math.max(1, Math.round(im.naturalWidth * k)); cv.height = Math.max(1, Math.round(im.naturalHeight * k)); cv.getContext("2d").drawImage(im, 0, 0, cv.width, cv.height);
+      for(const q of [.78, .6, .45]){ let d = cv.toDataURL("image/webp", q); if(!/^data:image\/webp/.test(d)) d = cv.toDataURL("image/jpeg", q); if(d.length <= 190000 && COM_IMG_RX.test(d)) return d; } }
+    return ""; }catch(_){ return ""; } finally{ URL.revokeObjectURL(url); } }
+const COM_IMGS = new Map();
+async function comImgGet(id){ id = comInt(id); if(id <= 0) return ""; if(COM_IMGS.has(id)) return COM_IMGS.get(id);
+  const key = new Request(`${location.origin}/__com_img/${id}`); let d = "";
+  try{ const c = await caches.open("meowca-com-img"), hit = await c.match(key); if(hit) d = await hit.text(); }catch(_){}
+  if(!d){ const r = await comRpc("com_img_get", { p_id: id }); d = r.ok && typeof r.r === "string" ? r.r : ""; if(d && COM_IMG_RX.test(d)){ try{ const c = await caches.open("meowca-com-img"); await c.put(key, new Response(d)); }catch(_){} } }
+  d = COM_IMG_RX.test(d) ? d : ""; COM_IMGS.set(id, d); return d; }
+function comImgFill(root){ root.querySelectorAll("img[data-cimg]").forEach(async im => { const d = await comImgGet(im.dataset.cimg); if(d){ im.src = d; im.hidden = false; } }); }
+
+/* 올리기: 단어 하나(수정 창에서) */
+function comShareSheet(cid){ if(!COM_OK()){ toast(comt().kid); return; } const c = S.cards[cid]; if(!c) return; const x = comt();
+  const bg = openSheet(`<div class="com-sh"><h2>${x.shT}</h2><p class="muted small">${esc(x.shHelp)}</p>
+    <label for="cmW">${x.fWord}<input type="text" id="cmW" maxlength="60" value="${esc(c.word)}" autocapitalize="off" spellcheck="false"></label>
+    <label for="cmM">${x.fMean}<input type="text" id="cmM" maxlength="80" value="${esc(c.meaning)}"></label>
+    <label for="cmE">${x.fEx}<textarea id="cmE" maxlength="160">${esc(c.example)}</textarea></label>
+    <label for="cmT">${x.fTr}<input type="text" id="cmT" maxlength="160" value="${esc(c.exampleKo)}"></label>
+    <label for="cmA">${x.fAlt}<input type="text" id="cmA" maxlength="200" placeholder="${esc(x.altPh)}" value="${esc((c.alt || []).join(", ") || (c.reading && c.reading !== c.word ? c.reading : ""))}" autocapitalize="off" spellcheck="false"></label>
+    <div class="com-imgrow"><label class="btn sm" for="cmF">${x.fImg}</label><input type="file" id="cmF" accept="image/*" hidden><img id="cmP" alt="" hidden><button type="button" class="linkbtn" id="cmX" hidden>${x.imgDel}</button></div>
+    <p class="small muted">${esc(x.nickHint)} · <b>${esc(myNick())}</b></p>
+    <button class="btn primary" type="button" id="cmGo">${x.post}</button></div>`);
+  let img = ""; const P = bg.querySelector("#cmP"), X = bg.querySelector("#cmX");
+  bg.querySelector("#cmF").onchange = async e => { const f = e.target.files && e.target.files[0]; if(!f) return; img = await comImgPrep(f); if(!img){ toast(x.imgBig); return; } P.src = img; P.hidden = false; X.hidden = false; };
+  X.onclick = () => { img = ""; P.hidden = true; X.hidden = true; bg.querySelector("#cmF").value = ""; };
+  bg.querySelector("#cmGo").onclick = async () => { const b = bg.querySelector("#cmGo"), v = s => bg.querySelector(s).value.trim();
+    const row = { w: v("#cmW"), m: v("#cmM"), ex: v("#cmE"), tr: v("#cmT"), alts: comAlts(v("#cmA")) }; if(!row.w || (!row.m && !row.ex)){ toast(x.bad); return; }
+    b.disabled = true; b.textContent = x.posting; const r = await comPost(c, row, img); b.disabled = false; b.textContent = x.post;
+    if(r === "ok" || r === "pending"){ closePop(); toast(r === "ok" ? x.posted : x.pending); comBurst(); } else toast(x[r] || x.err); };
+}
+const comAlts = s => [...new Set(String(s || "").split(/[,，、;；\n]/).map(a => a.trim().slice(0, 60)).filter(Boolean))].slice(0, 5);
+async function comPost(c, row, img){ const r = await comRpc("com_post_add", { p_key: comKey(), p_nick: myNick() || nickRand(), p_fur: comFur(), p_lang: c.lang || S.meta.settings.lang, p_ui: S.meta.settings.ui,
+    p_word: row.w || "", p_meaning: row.m || "", p_example: row.ex || "", p_example_tr: row.tr || "", p_alts: row.alts || [], p_img: img || null });
+  if(!r.ok) return r.nosrv ? "nosrv" : "err"; const o = r.r || {};
+  if(o.err){ if(o.err === "dup" && comInt(o.id) > 0 && c){ c.cm = comInt(o.id); c.cmo = 1; saveCard(c); } return o.err === "img" ? "imgBig" : o.err === "empty" ? "bad" : o.err; }
+  if(c){ c.cm = comInt(o.id); c.cmo = 1; if(row.alts.length) c.alt = row.alts; saveCard(c); } track("com_post", { img: img ? 1 : 0, alt: row.alts.length, l: c ? c.lang : "" });
+  return o.st === "pending" ? "pending" : "ok"; }
+/* 올리기: 단어장 통째로(사진·이것도 정답 없이, 하루 30개 안에서) */
+async function comShareDeck(d, btn){ if(!COM_OK()){ toast(comt().kid); return; } const x = comt(), cs = cardsHere().filter(c => deckOf(c) === d.id && !c.cmo && !c.cm && (c.meaning || c.example)).slice(0, 30);
+  if(!cs.length){ toast(x.dup); return; } btn.disabled = true; let ok = 0, dup = 0, stop = "";
+  for(let i = 0; i < cs.length; i++){ btn.textContent = x.deckPosting(i + 1, cs.length); const c = cs[i];
+    const r = await comPost(c, { w: c.word, m: c.meaning, ex: c.example, tr: c.exampleKo, alts: Array.isArray(c.alt) ? c.alt : [] }, "");
+    if(r === "ok" || r === "pending") ok++; else if(r === "dup") dup++; else { stop = r; break; } }
+  btn.disabled = false; btn.textContent = x.deckShare(cs.length); toast(stop && !ok ? (x[stop] || x.err) : x.deckPosted(ok, dup)); if(ok) comBurst(); track("com_post_deck", { ok, dup }); }
+function comBurst(){ try{ ansFx(true); }catch(_){} }
+
+/* 담기: 같은 화면 말이면 뜻까지 그대로, 다르면 뜻은 내 말로 다시 찾음 */
+function comDeckId(){ const x = comt(); let d = decks().find(z => z.com); if(!d){ d = addDeck(x.deck); d.com = 1; save(); fillDeckSelects(); } return d.id; }
+async function comTake(p, btn){ const x = comt(); if(btn) btn.disabled = true;
+  const r = await comRpc("com_take_add", { p_key: comKey(), p_id: p.id, p_nick: myNick() || nickRand(), p_fur: comFur() });
+  const st = r.ok ? String(r.r || "") : ""; if(!r.ok || !/^(ok|dup)$/.test(st)){ if(btn) btn.disabled = false; toast(st === "limit" ? x.limit : r.nosrv ? x.nosrv : x.err); return false; }
+  p.taken = true; if(st === "ok") p.take++;
+  const have = Object.values(S.cards).find(c => c.cm === p.id || ((c.lang || "es") === p.lang && dupKey(c.word) === dupKey(p.w)));
+  if(have){ if(!have.cm){ have.cm = p.id; if(p.alts.length) have.alt = p.alts; if(p.img) have.cimg = 1; saveCard(have); } toast(x.took(p.w)); track("com_take", { have: 1 }); return true; }
+  if(S.meta.settings.lang !== p.lang){ S.meta.settings.lang = p.lang; save(); try{ fillLangs(); fillVoices(); }catch(_){} }
+  const same = p.ui === S.meta.settings.ui, dk = comDeckId();
+  const row = { word: p.w, meaning: same ? p.m : "", example: p.ex, exampleKo: same ? p.tr : "", deck: dk, lang: p.lang };
+  const note = document.createElement("p"), b2 = document.createElement("button"), pr = addMany([row], note, b2, !same || !p.ex);
+  const got = (await Promise.race([pr, sleep(80).then(() => null)])) || []; const c = got[0] || Object.values(S.cards).find(z => z.deck === dk && z.word === p.w);
+  if(c){ c.cm = p.id; if(p.alts.length) c.alt = p.alts; if(p.img) c.cimg = 1; saveCard(c); }
+  toast(x.took(p.w)); track("com_take", { same: same ? 1 : 0 }); renderAll(); return true; }
+
+/* 반응 */
+async function comVote(cm, kind, note){ const r = await comRpc("com_vote_set", { p_key: comKey(), p_id: cm, p_kind: kind, p_note: note || "" });
+  const e = r.ok && r.r && typeof r.r.err === "string" ? r.r.err : "";   // 성공 응답의 err는 「틀렸어요」 수(숫자)
+  if(!r.ok || !r.r || e){ toast(e === "take" ? comt().needStudy : comt().err); return null; } track("com_vote", { k: kind }); return r.r; }
+function comVoteHTML(my){ const x = comt(), on = k => my.includes(k) ? ' aria-pressed="true"' : ' aria-pressed="false"';
+  return `<div class="com-vote"><span class="small muted">${esc(x.voteQ)}</span><div class="row"><button type="button" class="btn sm" data-cv="like"${on("like")}>${x.like}</button><button type="button" class="btn sm" data-cv="meh"${on("meh")}>${x.meh}</button><button type="button" class="btn sm" data-cv="err"${on("err")}>${x.errB}</button></div><div class="com-errbox" hidden><input type="text" maxlength="80" placeholder="${esc(x.errPh)}"><button type="button" class="btn sm primary">${x.errSend}</button></div></div>`; }
+function comVoteBind(root, cm, my){ const x = comt(), box = root.querySelector(".com-vote"); if(!box) return; my = my.slice();
+  const paint = () => box.querySelectorAll("[data-cv]").forEach(b => b.setAttribute("aria-pressed", my.includes(b.dataset.cv)));
+  box.querySelectorAll("[data-cv]").forEach(b => b.onclick = async ev => { ev.stopPropagation(); const k = b.dataset.cv;
+    if(k === "err"){ const eb = box.querySelector(".com-errbox"); eb.hidden = !eb.hidden; if(!eb.hidden) eb.querySelector("input").focus(); return; }
+    const want = my.includes(k) ? "none" : k, r = await comVote(cm, want); if(!r) return; my = Array.isArray(r.my) ? r.my : []; paint(); if(want === "like") toast(x.liked); else if(want === "meh") toast(x.mehd); });
+  const eb = box.querySelector(".com-errbox"); eb.querySelector("button").onclick = async ev => { ev.stopPropagation(); const v = eb.querySelector("input").value.trim(); if(!v) return;
+    const r = await comVote(cm, "err", v); if(!r) return; my = Array.isArray(r.my) ? r.my : my; eb.hidden = true; paint(); toast(x.errThx); };
+  eb.querySelector("input").onkeydown = e => { e.stopPropagation(); if(e.key === "Enter") eb.querySelector("button").click(); }; }
+/* 문제 화면: 광장에서 담은 단어를 풀고 나면 정답 아래에 반응 버튼 + 사진 */
+const COM_MY = {};   // 이번 실행 동안 누른 반응(문제 화면용)
+function comFbHook(){ const box = $("#sessionBox"); if(!box || comFbHook._on) return; comFbHook._on = 1;
+  new MutationObserver(() => { if(!SES || !SES.state || !SES.state.answered || !COM_OK()) return; const fb = box.querySelector("#fb"); if(!fb || !fb.firstElementChild || fb.querySelector(".com-after")) return;
+    const it = SES.queue[0], c = it && S.cards[it.id]; if(!c || !c.cm || c.cmo) return;
+    const w = document.createElement("div"); w.className = "com-after"; w.innerHTML = (c.cimg ? `<img data-cimg="${comInt(c.cm)}" alt="${esc(comt().imgAlt(c.word))}" hidden>` : "") + comVoteHTML(COM_MY[c.cm] || []);
+    fb.firstElementChild.appendChild(w); comImgFill(w); comVoteBind(w, c.cm, COM_MY[c.cm] || []);
+    w.addEventListener("click", e => e.stopPropagation()); }).observe(box, { childList: true, subtree: true }); }
+
+/* 화면 */
+function renderComView(){ const box = $("#comView"); if(!box) return; const x = comt(); snComSync();
+  if(!COM_OK()){ box.innerHTML = `<p class="muted">${esc(x.kid)}</p>`; return; }
+  const tabs = [["new", x.tNew], ["hot", x.tHot], ["rank", x.tRank], ["me", x.tMe]];
+  box.innerHTML = `<h2 class="com-h">${x.title} <small>${FLAGS[S.meta.settings.lang] || ""}</small></h2><div class="fr-tabs com-tabs" role="tablist">${tabs.map(([k, n]) => `<button type="button" role="tab" data-ct="${k}" aria-selected="${COMV.tab === k}">${esc(n)}</button>`).join("")}</div><div id="comBody"></div>`;
+  box.querySelectorAll("[data-ct]").forEach(b => b.onclick = () => { COMV.tab = b.dataset.ct; COMV.off = 0; COMV.list = []; renderComView(); });
+  const body = box.querySelector("#comBody"); track("com_open", { t: COMV.tab });
+  if(COMV.tab === "rank") comRankMount(body); else if(COMV.tab === "me") comProfMount(body, ""); else comFeedMount(body); }
+function comPostHTML(p, opt){ const x = comt(), o = opt || {}, same = !p.ui || p.ui === S.meta.settings.ui;
+  return `<article class="com-post" data-pid="${p.id}">${p.img ? `<img class="com-img" data-cimg="${p.id}" alt="${esc(x.imgAlt(p.w))}" hidden>` : ""}<div class="com-main">
+    <div class="com-w"><b>${esc(p.w)}</b>${p.st !== "published" ? ` <span class="chip leech">${esc(p.st === "pending" ? x.stPending : x.stHidden)}</span>` : ""}</div>
+    ${p.m ? `<div class="com-m">${same ? "" : (FLAGS[p.ui] || "") + " "}${esc(p.m)}</div>` : ""}${p.ex ? `<div class="com-ex">${esc(p.ex)}${p.tr && same ? `<small>${esc(p.tr)}</small>` : ""}</div>` : ""}
+    ${p.alts.length ? `<div class="com-alts">${p.alts.map(a => `<span class="chip">${esc(a)}</span>`).join("")}</div>` : ""}
+    <div class="com-foot">${o.noBy ? "" : `<button type="button" class="linkbtn com-by" data-uid="${esc(p.by.id)}">🐱 ${esc(p.by.nick || "?")}</button>${comBadgeHTML(p.by.badge)}`}<span class="grow"></span><span class="small muted">${esc(x.learnN(p.take))} · 👍${p.like}${p.mine && p.err ? ` · 🚩${p.err}` : ""}</span>
+      ${p.mine ? (o.manage ? `<button type="button" class="btn sm" data-errs="${p.id}"${p.err ? "" : " hidden"}>${esc(x.errNotes)}</button><button type="button" class="btn sm bad" data-rm="${p.id}">${esc(x.remove)}</button>` : `<span class="chip">${esc(x.mine)}</span>`)
+        : `<button type="button" class="btn sm${p.taken ? "" : " primary"}" data-take="${p.id}"${p.taken ? " disabled" : ""}>${p.taken ? x.taken : x.take}</button>`}</div></div></article>`; }
+function comBindPosts(root, list, redraw){ comImgFill(root);
+  root.querySelectorAll("[data-take]").forEach(b => b.onclick = async () => { const p = list.find(q => q.id === +b.dataset.take); if(!p) return; if(await comTake(p, b)){ b.textContent = comt().taken; b.classList.remove("primary"); b.disabled = true; } });
+  root.querySelectorAll("[data-uid]").forEach(b => b.onclick = () => { if(b.dataset.uid) comProfSheet(b.dataset.uid); });
+  root.querySelectorAll("[data-rm]").forEach(b => b.onclick = async () => { if(!confirm(comt().sure)) return; const id = +b.dataset.rm, r = await comRpc("com_post_del", { p_key: comKey(), p_id: id });
+    if(!r.ok){ toast(comt().err); return; } Object.values(S.cards).forEach(c => { if(c.cm === id && c.cmo){ delete c.cm; delete c.cmo; saveCard(c); } }); toast(comt().removed); if(redraw) redraw(); });
+  root.querySelectorAll("[data-errs]").forEach(b => b.onclick = async () => { const r = await comRpc("com_err_list", { p_key: comKey(), p_id: +b.dataset.errs }); const L = r.ok && Array.isArray(r.r) ? r.r : [];
+    const art = b.closest(".com-post"); let el = art.querySelector(".com-errs"); if(el){ el.remove(); return; } el = document.createElement("ul"); el.className = "com-errs small";
+    el.innerHTML = L.map(z => `<li>🚩 ${esc(comStr(z && z.note, 80))}</li>`).join("") || `<li>—</li>`; art.querySelector(".com-main").appendChild(el); }); }
+function comFeedMount(root){ const x = comt();
+  root.innerHTML = `<p class="muted small" style="margin:0 0 8px">${esc(x.help)}</p><input type="text" inputmode="search" enterkeyhint="search" id="comQ" class="com-q" placeholder="🔍 ${esc(x.search)}" value="${esc(COMV.q)}" maxlength="40" autocapitalize="off" spellcheck="false"><div id="comList" class="com-list"><p class="muted small">${x.loading}</p></div><p class="tiny muted">${esc(x.howAdd)}</p>`;
+  const L = root.querySelector("#comList"); let tm = 0;
+  root.querySelector("#comQ").oninput = e => { clearTimeout(tm); tm = setTimeout(() => { COMV.q = e.target.value.trim(); COMV.off = 0; COMV.list = []; load(); }, 350); };
+  const draw = () => { if(!L.isConnected) return; if(!COMV.list.length){ L.innerHTML = `<p class="muted small">${esc(COMV.q ? x.emptyQ : x.empty)}</p>`; return; }
+    L.innerHTML = COMV.list.map(p => comPostHTML(p)).join("") + (COMV.more ? `<button type="button" class="btn" id="comMore">${x.more}</button>` : "");
+    comBindPosts(L, COMV.list); const m = L.querySelector("#comMore"); if(m) m.onclick = () => { COMV.off += 20; load(true); }; };
+  const load = async keep => { if(COMV.busy) return; COMV.busy = true; const r = await comRpc("com_feed", { p_key: comKey(), p_lang: S.meta.settings.lang, p_sort: COMV.tab === "hot" ? "hot" : "new", p_q: COMV.q, p_off: COMV.off, p_mine: false }); COMV.busy = false;
+    if(!r.ok){ L.innerHTML = `<p class="muted small">${esc(r.nosrv ? x.nosrv : x.err)}</p>`; return; }
+    const got = (Array.isArray(r.r) ? r.r : []).map(comClean).filter(Boolean); COMV.list = keep ? COMV.list.concat(got.filter(p => !COMV.list.some(q => q.id === p.id))) : got; COMV.more = got.length >= 20; draw(); };
+  load(); }
+function comRankMount(root){ const x = comt();
+  root.innerHTML = `<div class="chips com-per">${["m", "q", "y", "all"].map(k => `<button type="button" class="chiptog" data-per="${k}" aria-pressed="${COMV.per === k}">${esc(x.per[k])}</button>`).join("")}</div><p class="tiny muted">${esc(x.rankHelp)}</p><div id="comRk"><p class="muted small">${x.loading}</p></div>`;
+  root.querySelectorAll("[data-per]").forEach(b => b.onclick = () => { COMV.per = b.dataset.per; comRankMount(root); });
+  const R = root.querySelector("#comRk");
+  comRpc("com_rank", { p_key: comKey(), p_period: COMV.per }).then(r => { if(!R.isConnected) return; if(!r.ok || !r.r){ R.innerHTML = `<p class="muted small">${esc(r.nosrv ? x.nosrv : x.err)}</p>`; return; }
+    const list = (Array.isArray(r.r.list) ? r.r.list : []).map(z => { const u = comUser(z); return u ? Object.assign(u, { rk: comInt(z.rk), score: comInt(z.score), take: comInt(z.take), like: comInt(z.like) }) : null; }).filter(Boolean);
+    const me = r.r.me && typeof r.r.me === "object" ? { rk: comInt(r.r.me.rk), score: comInt(r.r.me.score) } : null;
+    R.innerHTML = `<div class="com-me">${esc(x.myRank(me && me.rk, me && me.score))}</div>` + (list.length ? `<ol class="com-rank">${list.map(u => `<li><button type="button" class="com-rrow${u.rk <= 3 ? " top" : ""}" data-uid="${esc(u.id)}"><span class="com-rk">${u.rk <= 3 ? comMedal(u.rk) : u.rk}</span><span class="fr-cat" style="background:${frFur(u.fur)}" aria-hidden="true">🐱</span><span class="com-rn"><b>${esc(u.nick || "?")}</b>${comBadgeHTML(u.badge)}<small class="muted">🎓${u.take} · 👍${u.like}</small></span><b class="com-sc">${esc(x.pt(u.score))}</b></button></li>`).join("")}</ol>` : `<p class="muted small">${esc(x.rankEmpty)}</p>`);
+    R.querySelectorAll("[data-uid]").forEach(b => b.onclick = () => comProfSheet(b.dataset.uid)); }); }
+/* 프로필: 내 것(탭)·다른 사람(시트) */
+async function comProfLoad(id){ const r = await comRpc("com_profile_get", { p_key: comKey(), p_id: id || "" }); if(!r.ok || !r.r || typeof r.r !== "object") return { err: r.nosrv ? "nosrv" : "err" };
+  const z = r.r, u = comUser({ id: z.id, nick: z.nick, fur: z.fur, badge: z.badge }); if(!u) return { err: "err" };
+  return Object.assign(u, { me: !!z.me, bio: comStr(z.bio, 60), goat: comInt(z.goat), n: { post: comInt(z.n && z.n.post), take: comInt(z.n && z.n.take), like: comInt(z.n && z.n.like) },
+    badges: (Array.isArray(z.badges) ? z.badges : []).map(b => b && comBadgeOk(b.p) ? { p: String(b.p), rk: comInt(b.rk) } : null).filter(Boolean),
+    pins: (Array.isArray(z.pins) ? z.pins : []).map(comClean).filter(Boolean), recent: (Array.isArray(z.recent) ? z.recent : []).map(comClean).filter(Boolean) }); }
+function comProfHTML(u){ const x = comt(), main = u.badge === "goat" ? (u.goat && u.goat <= 10 ? comBadgeHTML("goat", u.goat) : "") : u.badge ? comBadgeHTML(u.badge, (u.badges.find(b => b.p === u.badge) || {}).rk) : "";
+  const all = u.badges.map(b => comBadgeHTML(b.p, b.rk)).join("") + (u.goat && u.goat <= 10 ? comBadgeHTML("goat", u.goat) : "");
+  return `<div class="com-prof"><div class="com-ph"><span class="fr-cat com-pcat" style="background:${frFur(u.fur)}" aria-hidden="true">🐱</span><div><b class="com-pn">${esc(u.nick || myNick() || "?")}</b> ${main}${u.bio ? `<p class="com-bio">${esc(u.bio)}</p>` : ""}</div></div>
+    ${u.me ? `<p class="com-learn">${esc(x.learners(u.n.take))}</p>` : ""}<div class="com-stats"><span>${esc(x.nPost(u.n.post))}</span><span>${esc(x.nTake(u.n.take))}</span><span>${esc(x.nLike(u.n.like))}</span></div>
+    <h3>${esc(x.badges)}</h3><div class="com-badges">${all || `<p class="muted small">${esc(x.noBadge)}</p>`}</div>
+    ${u.pins.length ? `<h3>⭐ ${esc(x.pins)}</h3><div class="com-list">${u.pins.map(p => comPostHTML(p, { noBy: 1 })).join("")}</div>` : ""}
+    ${!u.me && u.recent.length ? `<h3>${esc(x.recent)}</h3><div class="com-list">${u.recent.map(p => comPostHTML(p, { noBy: 1 })).join("")}</div>` : ""}</div>`; }
+async function comProfSheet(id){ const x = comt(); if(!/^[0-9a-f]{64}$/.test(String(id || ""))) return; const bg = openSheet(`<div id="comPS"><p class="muted small">${x.loading}</p></div>`); track("com_prof", {});
+  const u = await comProfLoad(id), el = bg.querySelector("#comPS"); if(!el || !el.isConnected) return; if(u.err){ el.innerHTML = `<p class="muted small">${esc(x[u.err])}</p>`; return; }
+  el.innerHTML = comProfHTML(u); comBindPosts(el, u.pins.concat(u.recent)); }
+async function comProfMount(root){ const x = comt(); root.innerHTML = `<p class="muted small">${x.loading}</p>`;
+  const [u, mineR] = await Promise.all([comProfLoad(""), comRpc("com_feed", { p_key: comKey(), p_lang: S.meta.settings.lang, p_sort: "new", p_q: "", p_off: 0, p_mine: true })]); if(!root.isConnected) return;
+  if(u.err){ root.innerHTML = `<p class="muted small">${esc(x[u.err])}</p>`; return; }
+  const mine = mineR.ok && Array.isArray(mineR.r) ? mineR.r.map(comClean).filter(Boolean) : [], pub = mine.filter(p => p.st === "published");
+  const opts = u.badges.map(b => [b.p, x.bdg(b.p, b.rk)]).concat(u.goat && u.goat <= 10 ? [["goat", x.bdg("goat", u.goat)]] : []);
+  root.innerHTML = comProfHTML(Object.assign({}, u, { nick: u.nick || myNick() })) + `<details class="com-edit"><summary>${x.edit}</summary>
+      <label for="cpBio">${x.bio}<input type="text" id="cpBio" maxlength="60" value="${esc(u.bio)}" placeholder="${esc(x.bioPh)}"></label>
+      <label for="cpBadge">${x.badgePick}<select id="cpBadge"><option value="">${esc(x.none)}</option>${opts.map(([k, n]) => `<option value="${esc(k)}"${u.badge === k ? " selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      ${pub.length ? `<p class="small" style="margin:8px 0 4px">${esc(x.pinPick)}</p><div class="chips">${pub.slice(0, 30).map(p => `<button type="button" class="chiptog" data-pin="${p.id}" aria-pressed="${u.pins.some(q => q.id === p.id)}">${esc(p.w)}</button>`).join("")}</div>` : ""}
+      <p class="tiny muted">${esc(x.nickHint)}</p><button type="button" class="btn primary" id="cpSave">${x.save}</button></details>
+    <h3>${esc(x.myPosts)} <small class="muted">${FLAGS[S.meta.settings.lang] || ""}</small></h3><div class="com-list" id="cpMine">${mine.map(p => comPostHTML(p, { noBy: 1, manage: 1 })).join("") || `<p class="muted small">${esc(x.howAdd)}</p>`}</div>`;
+  comBindPosts(root, mine.concat(u.pins), () => comProfMount(root));
+  let pins = u.pins.map(p => p.id);
+  root.querySelectorAll("[data-pin]").forEach(b => b.onclick = () => { const id = +b.dataset.pin; if(pins.includes(id)) pins = pins.filter(q => q !== id); else { if(pins.length >= 3) pins.shift(); pins.push(id); }
+    root.querySelectorAll("[data-pin]").forEach(z => z.setAttribute("aria-pressed", pins.includes(+z.dataset.pin))); });
+  root.querySelector("#cpSave").onclick = async () => { const r = await comRpc("com_profile_set", { p_key: comKey(), p_nick: myNick() || nickRand(), p_fur: comFur(), p_bio: root.querySelector("#cpBio").value.trim(), p_badge: root.querySelector("#cpBadge").value, p_pins: pins });
+    if(!r.ok || r.r !== "ok"){ toast(x.err); return; } toast(x.saved); track("com_prof_set", { b: root.querySelector("#cpBadge").value ? 1 : 0, pin: pins.length }); comProfMount(root); }; }
+/* 단어 수정 창: 「모두에게 공유」 + 담은 단어면 반응 버튼 */
+function comEditRow(c){ if(!COM_OK() || !c) return ""; const x = comt();
+  if(c.cm && c.cmo) return `<div class="row"><button class="btn sm" type="button" id="eCom">${esc(x.sharedBtn)}</button></div>`;
+  if(c.cm) return `<div class="com-after" id="eComV">${(c.cimg ? `<img data-cimg="${comInt(c.cm)}" alt="${esc(x.imgAlt(c.word))}" hidden>` : "")}${c.reps ? comVoteHTML(COM_MY[c.cm] || []) : `<p class="tiny muted">${esc(x.needStudy)}</p>`}</div>`;
+  return `<div class="row"><button class="btn sm" type="button" id="eCom">${esc(x.shareBtn)}</button></div>`; }
+function comEditBind(bg, c){ const b = bg.querySelector("#eCom"); if(b) b.onclick = () => { if(c.cmo){ comOpen("me"); return; } comShareSheet(c.id); };
+  const v = bg.querySelector("#eComV"); if(v){ comImgFill(v); comVoteBind(v, c.cm, COM_MY[c.cm] || []); } }
+/* 보람 알림: 앱을 열 때(6시간에 한 번) 내 단어를 새로 담아 간 사람·좋아요가 늘었으면 한 줄 축하 */
+async function comBoot(){ if(!COM_OK() || !Object.values(S.cards).some(c => c.cmo)) return; const m = S.meta.com || (S.meta.com = {}); if(Date.now() - (m.at || 0) < 6 * 36e5) return; m.at = Date.now(); save();
+  const u = await comProfLoad(""); if(u.err) return; const dt = u.n.take - (m.take || 0), dl = u.n.like - (m.like || 0), first = m.take == null;
+  m.take = u.n.take; m.like = u.n.like; save(); if(!first && dt > 0){ toast(comt().reward(dt, Math.max(0, dl))); comBurst(); track("com_reward", { n: dt, l: dl }); } }
+if(location.protocol === "file:" || location.hostname === "localhost") window.__t = { rdsOf, rubyRd, rubyHTML, renderStart, pushCan, pushWant, pushCardHTML, ATT, attDays, attCheck, attNext, attBarHTML, attState, attName, a2hsPlat, a2hsWant, a2hsBarHTML, mailCtx, mailFinHTML, mailState, ceSum, CE_READ_MS, topUpCore, slangTrSync, slTr, topUpSlang, importJSON, slMark, PS, psWord, petGrant, streak, PROMO, prOn, prLate, prState, prHomeLine, prSnackPick, prExam, prPrereg, prSet, prBoot, prSnackDue, PR_SNACKS, setHachiY: v => { HACHI_Y = v; }, explHTML, giftState, giftPut, renderFrView, frCat, FRV, frState, frEvents, frHomeLine, frSync, frOpen, frBoot, frNextIn, cardBoot, cardShow, cardMake, cardCanvas, CARD_WRAP, cardCat, b64uEnc, b64uDec, parseChat, chatWords, chatCands, chatBind, segWords, FR_OK, REC: () => REC, recOpen, payOpen, payWhat, payGrant, buyDays, buyExpNote, bizFootHTML, renderShop, dueCards, revToday, provButtons, presetDeckName, deckName, mergeData, mergeCard, mergePet, syncNow, payload, jaTailOk, formBoundOk, loanMatch, loanSk, frameSplit, frameParts, frameOpts, askFrame, materializeFrame, addPresetMore, presetMore, wlFind, wlLangOf, wlMake, newCandidates: () => newCandidates(), rjStep, qMean, tatoeba, exFit, exTerms, fillLazy, sameMeanSyn, nearSyn, presetData, askListenWrite, sulkInit, sulkOn, sulkLv, sulkTouch, sulkCalm, sulkSnack, sulkHomeLine, setAddPanel, renderPresets, startDiag, diagKind, diagTitleIdx, diagCardHTML, presetIndex, decks, canSpeakLang, pickVoice, spkHas, esPhon, loadVoices, check, stripAcc, norm, clozeParts, findForm, hgTailOk, S: () => S, save, vbOpen, vbCard, mergeData, persist, petSig, curApply, curOf, applyCuration, ansOk, materialize, stepOf, stepGuess, stepMode, stepItems, stepSettle, schedule, migrateSteps, buildCourse, courseRetry, courseMark, cdayState, leechMode, courseGift, Rof, courseEnd, ddaState, isReturnDay, lastStudyGap, meltPoints, trapOpts, pickOpts, diffKind, dictFormHit, meaningMatch, kanjiSib, kjxLoad, fixReadings, readingOf, isKanaWord, jaVarOk, okuriMatch, JA_YOMI, JA_KK, jaxLoad, jaxOf, askChoice, nextItem: () => nextItem(), buildSession, settleItem: ok => settleItem(ok), getSES: () => SES, santaCheck, santaShow, santaType, shareCardImg, renderAll: () => renderAll(), addDays, today, finishSession, setSES: v => { SES = v; }, $, scoreOcrWords, renderOcrWords, showView, pet: () => PET, closePet, petGrab, petDragMove, petRelease, petThrow, petRefund, purrState: () => ({ on: !!PURR, purr0: PET ? PET.purr0 || 0 : 0, n: PET ? PET.purrN || 0 : 0 }), sndMode, buyGrant, petCount, PT: () => PT, MELT: () => MELT, catBarHTML, slangLine, slangPick, openPet, petImpact, drawCatTex, petDraw, jellyStep, pawStamp, startSession, speak, plainAudio, renderItem, SR: () => SR, wlDeconj, vbOpen, esDict, esInfo, lookup, parseBulk, findDup, addMany, meanOkTr, ocrPairs, ocrLooksMixed, ocrTidy, jaMeanMatch, jaKeys, jaYomiLoad, esTenseTxt, esFindHTML, ocrBeginner, enyeHint, COM: { comOpen, comShareSheet, comTake, comClean, comBoot, comShareDeck, COMV, COM_OK, ansOk, openEdit, deckSheet, renderComView }, POPS: { santaShow, wlShow, supShopOpen, attOpen, skOpen, a2hsAsk, mailAsk, openSheet, fbOpen, openRisk, scr7Open, runTour, maybeTutAsk, closePop } };
 window.addEventListener("pagehide", () => { try{ if(PET) petRefundFlying(PET); }catch(_){} try{ if(SES && SES.course && SES.queue.length && !SES.quitSent){ SES.quitSent = 1; track("course_quit", { i: SES.done, n: SES.course.n, close: 1 }); evFlush(true); } }catch(_){} });
-if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ grabHello(); grabHash(); }catch(_){} try{ shareBoot(); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
+if(!REC) setTimeout(() => { try{ deckBoot(); }catch(_){} try{ grabHello(); grabHash(); }catch(_){} try{ shareBoot(); }catch(_){} try{ snComSync(); comFbHook(); setTimeout(() => comBoot().catch(() => {}), 2500); }catch(_){} try{ snFrSync(); cardBoot(); frBoot(); const f = S.meta.fr; if(FR_OK() && f && f.list && f.list.length && Date.now() - (f.at || 0) > 6 * 36e5) frSync().then(() => { if(!SES) renderStart(); snFrSync(); }); }catch(e){} }, 1200);
 load(); PET_SIG = petSig(); migrateSteps(); sulkInit(); setTimeout(() => { if(!(S.meta.rfix >= 1) && Object.values(S.cards).some(c => (c.lang || "es") === "ja")) jaxLoad(); }, 2200); slimPresets(); setTimeout(() => applyCuration(), 4200); setTimeout(fixPresetMeanings, 1500); setTimeout(fixKoJaMeanings, 1600); fixEnTr(); setTimeout(fixCutExamples, 1700); setTimeout(esSlangClean, 1800); setTimeout(loadSlang, 1200); setTimeout(topUpPresets, 800); setTimeout(() => { riskUI(); maybeRiskPrompt(); }, 2500); { const fz = petApplyFreeze(); if(fz) setTimeout(() => toast(pt().freezeUsed(fz)), 900); } applyUi(); drawRain(); if(REC) setTimeout(recOpen, 60);
 if(syncReady() && S.meta.sync && S.meta.sync.code) setTimeout(() => syncNow(), 300);
 addEventListener("storage", e => { if(e.key !== LS_KEY || !e.newValue || LOAD_BAD || REC) return;   // 다른 탭에서 저장됨 → 이 탭 메모리에 합침(옛 탭이 새 기록을 덮지 않게)
