@@ -1320,7 +1320,7 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
       <button id="langBtn" class="langbtn" type="button" data-i18n-aria="learnLang"><span id="langFlag" class="flag"></span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg></button>
     </div>
     <button id="riskBtn" class="iconbtn riskbtn hidden" type="button" aria-label="データの安全">⚠️</button>
-    <button id="uiBtn" class="iconbtn" type="button" aria-label="表示言語 · 화면 언어"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.8 2.6 4.2 5.8 4.2 9.5s-1.4 6.9-4.2 9.5c-2.8-2.6-4.2-5.8-4.2-9.5S9.2 5.1 12 2.5z"/></svg><span id="uiCode"></span></button>
+    <button id="uiBtn" class="iconbtn" type="button" aria-label="Display language · 表示言語 · 화면 언어"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.8 2.6 4.2 5.8 4.2 9.5s-1.4 6.9-4.2 9.5c-2.8-2.6-4.2-5.8-4.2-9.5S9.2 5.1 12 2.5z"/></svg><span id="uiCode"></span></button>
     <p class="muted small" id="todayLabel"></p>
   </header>
 
@@ -1508,7 +1508,7 @@ body.wb-sel .wb-undo{bottom:calc(126px + env(safe-area-inset-bottom))}
       </div>
       <div class="card sg">
       <div class="sg-h"><span class="sg-ic" aria-hidden="true">🌐</span><div><h2 data-sgt="app"></h2><p class="sg-sub" data-sgs="app"></p></div></div>
-      <label for="setUi"><span>表示言語 · 화면 언어</span>
+      <label for="setUi"><span>Display language · 表示言語 · 화면 언어</span>
         <select id="setUi"><option value="ja">日本語</option><option value="ko">한국어</option><option value="en">English</option></select>
       </label>
       <p class="muted tiny" data-i18n="uiHelp"></p>
@@ -1769,7 +1769,7 @@ en: {
   streak:n=>`${n}-day streak`, todayTitle:"Today's study", todayCounts:(a,b)=>`Reviews <b>${a}</b> · New words <b>${b}</b>`,
   todayHint:n=>`Cards you miss the first time come back until you get them. ${n}-day streak.`, start:"Start",
   slTitle:"🔥 Slang", slDesc:"Learn trending words collected daily from the news, in sentences where they were actually used. Slang alone won't get you far, so mixing a little into your regular words works best.", slDescC:"Learn trending words hand-picked by people, in sentences where they were actually used. Slang alone won't get you far, so mixing a little into your regular words works best.", slAsk:"How much slang should we mix in?", slRec:"Recommended", slMixN:n=>`Mix in just ${n} a day`, slMixAll:"Mostly slang", slChange:"Change", slWhy:"Learning one or two alongside regular words is what makes them come out naturally in real conversation.", slDone:(n,m)=>`${n} slang words ready (${m ? `${m} a day` : "mostly slang"})`, slTag:"Slang",
-  obHi:"…So you came. Decide just three things", obLang:"Which language will you memorize?", obLevel:"Your current level? (Not sure? Take the test)", obDiag:"1-minute level test", obGo:"When you're ready, press ‘Start’", obOwn:"Want to add your own words?", srsOne:"Reviews come right before you'd forget (spaced repetition).",
+  obHi:"…So you came. Just a few quick choices", obLang:"Which language will you memorize?", obLevel:"Your current level? (Not sure? Take the test)", obDiag:"1-minute level test", obGo:"When you're ready, press ‘Start’", obOwn:"Want to add your own words?", srsOne:"Reviews come right before you'd forget (spaced repetition).",
   meanPh:"Meaning in English", meanSame:"I was right (same meaning)", meanDiff:"I was wrong", meanMeh:"Here's the answer. …Does yours mean the same?",
   modes:{ meaning:"Type the meaning", scriptNew:"Learn letters", script:"Read letters", study:"Guess first", pick:"Pick the meaning", trap:"Pick the reading", juku:"★ Learn as a whole", frame:"Pattern blank", cloze:"Fill the blank", order:"Word order", recall:"Type the word", write:"Write a sentence", speak:"Speak" },
   left:n=>`${n} left`, listen:"Listen", listenEx:"Listen to example", listenAgain:"Listen again", listenMine:"Listen to my sentence",
@@ -1794,9 +1794,9 @@ en: {
   impTitle:"Import from another language", impHelp:"Bring words you're learning in another language into this one. Words with the same meaning are linked and shown together on the card.", impFrom:"Import from", impAll:"Select all", impGo:"Import selected words", impNoSource:"No words in other languages yet.", impWorking:(i,n)=>`Translating (${i}/${n})…`, impDone:(n,f)=>`Imported ${n} words.${f ? " You can fix untranslated words in your word list." : ""}`, impPickSome:"Pick the words to import.",
   nmAsk:{ meaning:l=>"This word… what does it mean? Answer in your own words", scriptNew:l=>"…A new letter. Burn its shape and sound into memory", script:l=>"This letter… read it", study:l=>"A word you've never seen. Guess anyway. Hesitation is defeat", pick:l=>"This word's meaning… which one?", trap:l=>"The right reading… which one? Beware of traps", juku:l=>"★ Learn this word as a whole. Don't read it letter by letter", frame:l=>"This pattern… fill in the blank", cloze:l=>"The blank… fill it", order:l=>"Scattered… line them up properly", recall:l=>`This meaning… say it in ${l}`, write:l=>"One sentence with this word. Make it", speak:l=>"Say it out loud. …I'm listening" },
   nmToday:(a,b)=>`Today: ${a} reviews, ${b} new words. …Are you ready?`, nmEmpty:"…No words yet. Bring me words to memorize", nmNone:"Nothing to do today. I shall… close my eyes for a while", nmDone:"You held out again today. …Come back tomorrow", nmResume:"You're back. Continue where you stopped",
-  nmFinishAll:"All in one go…? …I admit it. You are strong", nmFinishSome:"Well done. The ones you missed… we deal with tomorrow", resumeTitle:"You can continue", resumeBody:(n,d)=>`This is where you left off. ${d} done · ${n} left. All your answers are saved.`, resume:"Continue", restart:"Start over", guessLead:"A new word. Guess and type it before seeing the answer.", copyPrompt:"Copy the answer once, then move on.", copyPh:"Copy the answer", copyAgain:"Again. Type the answer exactly", copyOk:"Good. You wrote it", skipCopy:"Skip copying", hfOn:"⌨️ Switch to typing", hfOff:"👆 Answer without typing", hfHelp:"Walking or on the subway: hear the answer and grade yourself, no typing", remembered:"I remembered", forgot:"I forgot", setHf:"No-typing mode (hear the answer, grade yourself)", slow:"Slower", popDetail:"Details", popAdd:"Add to word list", popInDeck:"In your word list", popNoMeaning:"Couldn't get the meaning", popDict:"Look up in a dictionary", popExamples:"Examples", popLoading:"Finding examples…", popNoEx:"No other examples found.", popAdded:w=>`Added "${w}" to your word list.`, popClose:"Close", popHint:"Tap a word in a sentence to see its meaning and pronunciation.", voice:"Voice", voiceAuto:"Auto (most natural voice)", rate:"Speed", preview:"Preview", voiceTip:"On iPhone, download an “Enhanced” or “Premium” voice in Settings › Accessibility › Spoken Content › Voices for much clearer audio. Examples with native recordings play the recording first.", previewText:"Hola, ¿qué tal? Hoy hace muy buen tiempo.", guessMC:"Which word fits the blank? It's fine if it's new, just take a guess.", guessMCm:(m,l)=>`What is "${m}" in ${l}? Take a guess first.`, guessType:"Type your guess", guessBtn:"I think it's this", guessRight:"You got it. …Impressive", guessWrong:"Here's the answer. Because you thought first, it's already carved in deeper", guessSkip:"No idea at all",
-  hint:(m,c)=>`Hint: ${m} · first letter ${c}`, hint1:c=>`Hint: first letter ${c}`, hintT:(m,v)=>m ? `Hint: ${m} · ${v}` : `Hint: ${v}`, hintR:r=>`Reading ${r}…`, hintOne:"One-letter word", listenQ:"Type the word you heard", recallQ:l=>`Which ${l} word has this meaning?`, noMeaning:"(no meaning)",
-  answerPh:"Type your answer", answer:"Answer", idk:"I don't know", check:"Check", next:"Next",
+  nmFinishAll:"All in one go…? …I admit it. You are strong", nmFinishSome:"Well done. The ones you missed… we deal with tomorrow", resumeTitle:"You can continue", resumeBody:(n,d)=>`This is where you left off. ${d} done · ${n} left. All your answers are saved.`, resume:"Continue", restart:"Start over", guessLead:"A new word. Guess and type it before seeing the answer.", copyPrompt:"Copy the answer once, then move on.", copyPh:"Copy it", copyAgain:"Again. Type the answer exactly", copyOk:"Good. You wrote it", skipCopy:"Skip copying", hfOn:"⌨️ Switch to typing", hfOff:"👆 Answer without typing", hfHelp:"Walking or on the subway: hear the answer and grade yourself, no typing", remembered:"I remembered", forgot:"I forgot", setHf:"No-typing mode (hear the answer, grade yourself)", slow:"Slower", popDetail:"Details", popAdd:"Add to word list", popInDeck:"In your word list", popNoMeaning:"Couldn't get the meaning", popDict:"Look up in a dictionary", popExamples:"Examples", popLoading:"Finding examples…", popNoEx:"No other examples found.", popAdded:w=>`Added "${w}" to your word list.`, popClose:"Close", popHint:"Tap a word in a sentence to see its meaning and pronunciation.", voice:"Voice", voiceAuto:"Auto (most natural voice)", rate:"Speed", preview:"Preview", voiceTip:"On iPhone, download an “Enhanced” or “Premium” voice in Settings › Accessibility › Spoken Content › Voices for much clearer audio. Examples with native recordings play the recording first.", previewText:"Hola, ¿qué tal? Hoy hace muy buen tiempo.", guessMC:"Which word fits the blank? It's fine if it's new, just take a guess.", guessMCm:(m,l)=>`What is "${m}" in ${l}? Take a guess first.`, guessType:"Your guess", guessBtn:"My guess", guessRight:"You got it. …Impressive", guessWrong:"Here's the answer. Because you thought first, it's already carved in deeper", guessSkip:"No idea at all",
+  hint:(m,c)=>`Hint: ${m} · starts with ${c}`, hint1:c=>`Hint: starts with ${c}`, hintT:(m,v)=>m ? `Hint: ${m} · ${v}` : `Hint: ${v}`, hintR:r=>`Reading ${r}…`, hintOne:"Just one character", listenQ:"Type the word you heard", recallQ:l=>`Which ${l} word has this meaning?`, noMeaning:"(no meaning)",
+  answerPh:"Your answer", answer:"Answer", idk:"No idea", check:"Check", next:"Next",
   correct:"Correct. …Not bad", correctAccent:"Close. Don't neglect the accents", wrong:"It's fine. This is the answer. Carve it in", baseForm:"Dictionary form", retryLater:"It'll come back in 3 cards.",
   writePrompt:"Write your own sentence using this word. Even better if it's about something from today.", myText:"My sentence", wrote:"Done writing",
   seeExample:"See the example again", writeUsed:"The word is in there. Check for yourself that it fits the meaning", writeMissing:"The target word isn't in your sentence",
@@ -2683,9 +2683,10 @@ function psPrep(img){ const sw = 512, sh = Math.round(512 * 375 / 510), fx = sw 
   ng.drawImage(src, 0, ry, sw, 1, 0, 0, sw, 1); ng.clearRect(105 * fx, 0, 299 * fx, 1); ng.drawImage(src, 135 * fx, 190 * fy, 240 * fx, 1, 105 * fx, 0, 299 * fx, 1);
   src.head = hd; src.neck = nk; return src; }
 /* 닉네임: 계정마다 하나, 중복 불가(서버 nick_claim), 언제든 변경. 안 정하면 냥이 밈 기본 닉네임 */
-const NICK_BASE = { ko: ["냥이집사", "츄르도둑", "꾹꾹이장인", "말랑이수집가", "골골송DJ", "식빵굽는중", "냥펀치맞은자", "캣닢중독", "숨숨집주인", "젤리발바닥", "츄르셔틀", "냥모나이트", "고영희씨", "털뭉치", "냥냥펀치", "꼬리흔들기"],
+const NICK_BASE = { en: ["CatServant", "TreatThief", "BiscuitMaker", "SquishCollector", "PurrDJ", "LoafMode", "PawPrint", "CatnipFan", "FurBall", "BeanToes", "SnackCourier", "TailWagger"],
+  ko: ["냥이집사", "츄르도둑", "꾹꾹이장인", "말랑이수집가", "골골송DJ", "식빵굽는중", "냥펀치맞은자", "캣닢중독", "숨숨집주인", "젤리발바닥", "츄르셔틀", "냥모나이트", "고영희씨", "털뭉치", "냥냥펀치", "꼬리흔들기"],
   ja: ["ネコの下僕", "ちゅーる泥棒", "ふみふみ職人", "香箱座り中", "猫パンチ被害者", "ゴロゴロDJ", "猫吸い常習犯", "肉球マニア", "毛玉製造機", "おやつ係", "にゃんモナイト", "ねこ様の家来"] };
-function nickRand(){ const a = NICK_BASE[S.meta.settings.ui === "ja" ? "ja" : "ko"]; return a[Math.floor(Math.random() * a.length)] + (1 + Math.floor(Math.random() * 999)); }
+function nickRand(){ const a = NICK_BASE[EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"]; return a[Math.floor(Math.random() * a.length)] + (1 + Math.floor(Math.random() * 999)); }
 function nickState(){ const n = S.meta.nick || (S.meta.nick = {}); if(!n.key){ const b = new Uint8Array(18); crypto.getRandomValues(b); n.key = [...b].map(v => v.toString(16).padStart(2, "0")).join(""); } return n; }
 const nickOk = v => /^[0-9A-Za-z_가-힣ぁ-んァ-ヶー一-龥]{2,12}$/.test(v) && !/(admin|운영자|관리자|meowca|묘카|암기냥이|ミヤオウカ|ミャオカ|시발|씨발|병신|fuck|shit)/i.test(v);
 async function nickClaim(name){ const n = nickState();
@@ -2725,7 +2726,7 @@ function bizFootHTML(){ const ko = (S.meta.settings.ui || "ko") !== "ja";
   return `<footer class="biz-foot"><p>${(EN() ? "" : ko ? `<a href="shop">🛒 상점(판매 상품·가격·환불 안내)</a> · ` : "")}<a href="terms">${(EN() ? "Terms" : ko ? "이용약관" : "利用規約")}</a> · <a href="privacy">${(EN() ? "Privacy" : ko ? "개인정보처리방침" : "プライバシーポリシー")}</a></p><p class="bizL"></p></footer>`; }
 async function bizFill(){ try{ if(!BIZ){ const r = await fetch("biz.json", { cache: "no-cache" }); BIZ = r.ok ? await r.json() : {}; } }catch(_){ BIZ = {}; }
   const els = document.querySelectorAll("#bizLine, .bizL"); if(!els.length || !BIZ.regNo) return; const el = { set innerHTML(v){ els.forEach(e => e.innerHTML = v); } };
-  const ko = S.meta.settings.ui === "ko", b = BIZ, L = ko ? ["상호", "대표", "사업자등록번호", "통신판매업 신고", "주소", "문의", "대표전화"] : ["商号", "代表", "事業者登録番号", "通信販売業申告", "所在地", "お問い合わせ", "電話"];
+  const ko = S.meta.settings.ui === "ko", b = BIZ, L = EN() ? ["Business name", "Owner", "Business reg. no.", "Mail-order reg.", "Address", "Contact", "Phone"] : ko ? ["상호", "대표", "사업자등록번호", "통신판매업 신고", "주소", "문의", "대표전화"] : ["商号", "代表", "事業者登録番号", "通信販売業申告", "所在地", "お問い合わせ", "電話"];
   el.innerHTML = [[L[0], b.name], [L[1], b.owner], [L[2], b.regNo], [L[3], b.mailOrderNo], [L[4], b.address], [L[6] || "TEL", b.tel], [L[5], b.email]].filter(x => x[1]).map(x => `${esc(x[0])} ${esc(x[1])}`).join(" · "); }
 /* 후원 숍: 후원 금액별 보상. 결제는 사업자등록·통신판매업 신고 뒤 PG로 연결 — 지금은 「이걸로 후원할래」 의향만 모음 */
 const SUP_TIERS = [
@@ -2780,12 +2781,12 @@ function payOpen(id){ const it = PAY_ITEMS[id]; if(!it) return; const ko = S.met
   track("pay_open", { id });
   const ov = document.createElement("div"); ov.className = "sup-ov"; ov.style.zIndex = "100"; ov.setAttribute("role", "dialog");
   ov.innerHTML = `<div class="sup-sh"><div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0">🛒 ${(EN() ? "Buy" : ko ? "구매하기" : "購入")}</h3><button type="button" class="btn sm" id="payX">${(EN() ? "Close" : ko ? "닫기" : "閉じる")}</button></div>
-    <p style="font-size:1.05rem;margin:14px 0 4px"><b>${esc(it[1])}</b></p><p style="font-size:1.6rem;font-weight:900;margin:0">${it[0].toLocaleString()}원 <small style="font-size:.8rem;color:var(--muted)">부가세 포함</small></p>
+    <p style="font-size:1.05rem;margin:14px 0 4px"><b>${esc(EN() ? ((COS_EN[id] || it[1]) + (COS.some(c => c.id === id && c.c === "skin") ? " skin" : "")) : it[1])}</b></p><p style="font-size:1.6rem;font-weight:900;margin:0">${EN() ? "₩" + it[0].toLocaleString() : it[0].toLocaleString() + "원"} <small style="font-size:.8rem;color:var(--muted)">${EN() ? "VAT included" : "부가세 포함"}</small></p>
     ${payWhat(id)}
-    <p class="small muted" style="margin:10px 0">결제 즉시 이 기기(계정)에 지급돼요. 환불은 자동이 아니라 요청할 때만: 구매 후 7일 안에 하나도 쓰지 않았다면 ‘문의’로 요청하면 전액 환불돼요. 하나라도 쓰면 청약철회가 제한돼요. <a href="terms#refund" target="_blank">환불 안내</a></p>
-    <label style="display:flex;gap:8px;align-items:flex-start;margin:6px 0 14px"><input type="checkbox" id="payAgree" style="width:20px;height:20px;margin-top:2px"><span class="small">위 내용(디지털 아이템은 사용 후 청약철회가 제한됨)을 확인했고 동의해요.</span></label>
+    <p class="small muted" style="margin:10px 0">${EN() ? `It's added to this device (account) right after payment. Refunds are by request only: if you haven't used any of it within 7 days of purchase, ask through ‘Help’ for a full refund. Once you use any of it, you can't cancel the purchase. <a href="terms#refund" target="_blank">Refund policy</a>` : `결제 즉시 이 기기(계정)에 지급돼요. 환불은 자동이 아니라 요청할 때만: 구매 후 7일 안에 하나도 쓰지 않았다면 ‘문의’로 요청하면 전액 환불돼요. 하나라도 쓰면 청약철회가 제한돼요. <a href="terms#refund" target="_blank">환불 안내</a>`}</p>
+    <label style="display:flex;gap:8px;align-items:flex-start;margin:6px 0 14px"><input type="checkbox" id="payAgree" style="width:20px;height:20px;margin-top:2px"><span class="small">${EN() ? "I've read the above (digital items can't be refunded once used) and agree." : "위 내용(디지털 아이템은 사용 후 청약철회가 제한됨)을 확인했고 동의해요."}</span></label>
     <div id="payMeth" style="margin:0 -8px"></div><div id="payTerms" style="margin:0 -8px 8px"></div>
-    <button type="button" class="btn primary" id="payGo" style="width:100%;justify-content:center;min-height:50px" disabled>${it[0].toLocaleString()}원 결제하기</button></div>`;
+    <button type="button" class="btn primary" id="payGo" style="width:100%;justify-content:center;min-height:50px" disabled>${EN() ? "Pay ₩" + it[0].toLocaleString() : it[0].toLocaleString() + "원 결제하기"}</button></div>`;
   document.body.appendChild(ov); const close = () => ov.remove(); $("#payX").onclick = close; ov.onclick = e => { if(e.target === ov) close(); };
   let wg = null, wgReady = false; const sync = () => { $("#payGo").disabled = !($("#payAgree").checked && wgReady); };
   $("#payAgree").onchange = sync;
@@ -2793,17 +2794,18 @@ function payOpen(id){ const it = PAY_ITEMS[id]; if(!it) return; const ko = S.met
       await wg.setAmount({ currency: "KRW", value: it[0] });
       await Promise.all([wg.renderPaymentMethods({ selector: "#payMeth", variantKey: "DEFAULT" }), wg.renderAgreement({ selector: "#payTerms", variantKey: "AGREEMENT" })]);
       wgReady = true; sync(); }catch(e){ if(document.body.contains(ov)) toast((EN() ? "Couldn't load the payment window. Please try again shortly" : ko ? "결제창을 불러오지 못했다냥. 잠시 뒤 다시 해 줘" : "決済画面を読み込めなかったニャ")); } })();
-  $("#payGo").onclick = async () => { const b = $("#payGo"); b.disabled = true; b.textContent = "결제창 여는 중…";
+  $("#payGo").onclick = async () => { const b = $("#payGo"); b.disabled = true; b.textContent = EN() ? "Opening payment…" : "결제창 여는 중…";
     try{ const o = await sbRpc("pay_order_create", { p_item: id }); if(!o || !o.orderId) throw 0;
       if(o.amount !== it[0]) await wg.setAmount({ currency: "KRW", value: o.amount });
       S.meta.payPend = { id, orderId: o.orderId, at: Date.now() }; save(); track("pay_go", { id, amount: o.amount });
       await wg.requestPayment({ orderId: o.orderId, orderName: o.orderName,
         successUrl: location.origin + location.pathname + "?pay=ok", failUrl: location.origin + location.pathname + "?pay=fail" });
-    }catch(e){ b.disabled = false; b.textContent = `${it[0].toLocaleString()}원 결제하기`; if(e && e.code === "USER_CANCEL") return; toast((EN() ? "Couldn't start the payment. Please try again shortly" : ko ? "결제를 시작하지 못했다냥. 잠시 뒤 다시 해 줘" : "決済を開始できなかったニャ")); } }; }
+    }catch(e){ b.disabled = false; b.textContent = EN() ? "Pay ₩" + it[0].toLocaleString() : `${it[0].toLocaleString()}원 결제하기`; if(e && e.code === "USER_CANCEL") return; toast((EN() ? "Couldn't start the payment. Please try again shortly" : ko ? "결제를 시작하지 못했다냥. 잠시 뒤 다시 해 줘" : "決済を開始できなかったニャ")); } }; }
 function payPool(){ return PET_ITEMS.filter(i => i.t <= petTier(streak()) && i.id !== "whale"); }
 function payWhat(id){ const n = { snk_s: 10, snk_m: 40, snk_l: 150 }[id]; if(!n) return ""; const pool = payPool(), per = {};
   for(let k = 0; k < n; k++){ const it = pool[k % pool.length]; per[it.id] = (per[it.id] || 0) + 1; }
-  return `<div class="pay-what"><b>들어 있는 간식</b><div>${pool.filter(i => per[i.id]).map(i => `<span>${petIconHTML(i, 18)} ${esc(i.ko)} ×${per[i.id]}</span>`).join("")}</div><p class="tiny muted">지금 열려 있는 간식이 골고루 들어가요. 연속 학습일이 늘면 더 좋은 간식이 열려요. 산 간식은 ${({ snk_s: 3, snk_m: 7, snk_l: 14 })[id]}일 안에 줘야 해요.</p></div>`; }
+  const dd = ({ snk_s: 3, snk_m: 7, snk_l: 14 })[id];
+  return `<div class="pay-what"><b>${EN() ? "Treats inside" : "들어 있는 간식"}</b><div>${pool.filter(i => per[i.id]).map(i => `<span>${petIconHTML(i, 18)} ${esc(EN() ? (i.en || i.ko) : i.ko)} ×${per[i.id]}</span>`).join("")}</div><p class="tiny muted">${EN() ? `You get an even mix of the treats unlocked right now. Longer streaks unlock better treats. Bought treats must be given within ${dd} days.` : `지금 열려 있는 간식이 골고루 들어가요. 연속 학습일이 늘면 더 좋은 간식이 열려요. 산 간식은 ${dd}일 안에 줘야 해요.`}</p></div>`; }
 function payGrant(id, orderId){ const p = petState(), g = S.meta.paid || (S.meta.paid = {}); if(g[orderId]) return false; g[orderId] = { id, at: Date.now() };
   const snack = (n, days) => { const pool = payPool(); const per = {}; for(let k = 0; k < n; k++){ const it = pool[k % pool.length]; per[it.id] = (per[it.id] || 0) + 1; } Object.entries(per).forEach(([iid, c]) => buyGrant(iid, c, days)); };
   if(id === "snk_s") snack(10, 3); else if(id === "snk_m") snack(40, 7); else if(id === "snk_l") snack(150, 14); else if(id === "snk_whale") buyGrant("whale", 1, 7);
@@ -3285,7 +3287,8 @@ function rjStep(st){ let out = "", p = st.p; for(let g = 0; g < 8 && p; g++){
     break; }
   st.c += out; st.p = p; }
 const vkLayouts = lang => lang === "ja" ? ["ja12", "jaro"] : lang === "ko" ? ["kocj", "koqw"] : ["lat"];
-const VK_NAME = { ja12: "かな", jaro: "ローマ字", kocj: "천지인", koqw: "쿼티", lat: "ABC" };
+const VK_NAME = { ja12: "かな", jaro: "ローマ字", kocj: "천지인", koqw: "쿼티", lat: "ABC" }, VK_NAME_EN = { kocj: "Cheonjiin", koqw: "QWERTY", jaro: "Romaji", ja12: "Kana" };   // 영어 화면: 자판 이름·띄어쓰기도 영어로(12-08 외국인 시연 점검)
+const vkName = k => (EN() && VK_NAME_EN[k]) || VK_NAME[k];
 /* 자판 아이콘(12-05 UI 마감): ⌫·↵·▾ 글자는 글꼴마다 크기·모양이 달라 조잡해 보여서 같은 굵기의 선 아이콘으로 통일 */
 const VK_IC = { bs: '<path d="M21 5H9.5L3 12l6.5 7H21a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z"/><path d="M12.5 9.5l5 5m0-5l-5 5"/>', ok: '<path d="M19 5v7a3 3 0 0 1-3 3H5"/><path d="M9 11l-4 4 4 4"/>',
   hide: '<rect x="3" y="4" width="18" height="11" rx="2"/><path d="M7 8h.01M11 8h.01M15 8h.01M8 12h8M9 18l3 3 3-3"/>', sh: '<path d="M12 4l8 8h-4.5v7h-7v-7H4z"/>', br: '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -3294,7 +3297,7 @@ const vkIc = n => `<svg class="vk-ic" viewBox="0 0 24 24" aria-hidden="true">${V
 function vkHTML(kind, lang, shift){ const ja = S.meta.settings.ui === "ja", en = EN();
   const AR = { "@bs": en ? "Delete" : ja ? "削除" : "지우기", "@ok": en ? "Enter" : ja ? "決定" : "확인", "@hide": en ? "Hide keyboard" : ja ? "キーボードを閉じる" : "자판 닫기", "@sh": "Shift", "@br": en ? "Next letter" : ja ? "次の文字へ" : "다음 글자" };
   const k = (v, lab, cls) => `<button type="button" class="vk-k${cls ? " " + cls : ""}" data-v="${esc(v)}"${AR[v] ? ` aria-label="${AR[v]}"` : ""}>${lab == null ? esc(v) : lab}</button>`;
-  const sw = vkLayouts(lang).length > 1 ? k("@sw", vkIc("sw") + "<span>" + VK_NAME[vkLayouts(lang).find(x => x !== kind)] + "</span>", "vk-fn vk-sw") : "";
+  const sw = vkLayouts(lang).length > 1 ? k("@sw", vkIc("sw") + "<span>" + vkName(vkLayouts(lang).find(x => x !== kind)) + "</span>", "vk-fn vk-sw") : "";
   if(kind === "ja12"){ const J = (c, lab) => k("@j" + c, `<b>${lab}</b><small>${JA_12[c].slice(1, 5)}</small>`, "vk-j");
     return `<div class="vk vk-g5">${k("@br", vkIc("br"), "vk-fn")}${J("a", "あ")}${J("k", "か")}${J("s", "さ")}${k("@bs", vkIc("bs"), "vk-fn vk-bs")}
       ${k("ー", null, "vk-fn")}${J("t", "た")}${J("n", "な")}${J("h", "は")}${k(" ", "空白", "vk-fn")}
@@ -3303,17 +3306,17 @@ function vkHTML(kind, lang, shift){ const ja = S.meta.settings.ui === "ja", en =
   if(kind === "kocj"){ const C = (i) => k("@c" + i, CJ_C[i].slice(0, 2).join(""), "vk-c");
     return `<div class="vk vk-g4">${k("@vㅣ", "ㅣ", "vk-c")}${k("@vㆍ", "ㆍ", "vk-c")}${k("@vㅡ", "ㅡ", "vk-c")}${k("@bs", vkIc("bs"), "vk-fn vk-bs")}
       ${C(0)}${C(1)}${C(2)}${k("@br", vkIc("br"), "vk-fn")}${C(3)}${C(4)}${C(5)}${k("@pu", ".,?!", "vk-fn")}
-      ${sw}${C(6)}${k(" ", "띄어쓰기", "vk-fn")}${k("@ok", vkIc("ok"), "vk-ok")}</div>`; }
+      ${sw}${C(6)}${k(" ", en ? "space" : "띄어쓰기", "vk-fn")}${k("@ok", vkIc("ok"), "vk-ok")}</div>`; }
   const rows = kind === "koqw" ? (shift ? ["ㅃㅉㄸㄲㅆㅛㅕㅑㅒㅖ", "ㅁㄴㅇㄹㅎㅗㅓㅏㅣ", "ㅋㅌㅊㅍㅠㅜㅡ"] : ["ㅂㅈㄷㄱㅅㅛㅕㅑㅐㅔ", "ㅁㄴㅇㄹㅎㅗㅓㅏㅣ", "ㅋㅌㅊㅍㅠㅜㅡ"])
     : ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
   const ext = kind === "lat" ? (L().chars || []).concat(["'", "-"]) : [];
   return `<div class="vk vk-qw">${ext.length ? `<div class="vk-row vk-ext">${ext.map(c => k(c)).join("")}</div>` : ""}
     <div class="vk-row">${Array.from(rows[0]).map(c => k(c)).join("")}</div><div class="vk-row vk-in">${Array.from(rows[1]).map(c => k(c)).join("")}</div>
     <div class="vk-row">${kind === "koqw" ? k("@sh", vkIc("sh"), "vk-fn" + (shift ? " on" : "")) : ""}${Array.from(rows[2]).map(c => k(c)).join("")}${kind === "jaro" ? k("-", "ー") : ""}${k("@bs", vkIc("bs"), "vk-fn vk-bs")}</div>
-    <div class="vk-row vk-bot">${sw}${k("@hide", vkIc("hide"), "vk-fn vk-hd")}${k(" ", kind === "jaro" ? "空白" : kind === "koqw" ? "띄어쓰기" : "space", "vk-fn vk-sp")}${k("@ok", vkIc("ok"), "vk-ok")}</div></div>`; }
+    <div class="vk-row vk-bot">${sw}${k("@hide", vkIc("hide"), "vk-fn vk-hd")}${k(" ", en ? "space" : kind === "jaro" ? "空白" : kind === "koqw" ? "띄어쓰기" : "space", "vk-fn vk-sp")}${k("@ok", vkIc("ok"), "vk-ok")}</div></div>`; }
 function vkAttach(input, lang){ if(!input || !vkFor(lang)) return null; const box = input.closest(".dock") || input.parentElement; if(!box || box.querySelector(".vk-host")) return null;
   lang = ["ja", "ko"].includes(lang) ? lang : "lat";
-  const pref = S.meta.vkLay || (S.meta.vkLay = {}); let kind = vkLayouts(lang).includes(pref[lang]) ? pref[lang] : vkLayouts(lang)[0], shift = false;
+  const pref = S.meta.vkLay || (S.meta.vkLay = {}); let kind = vkLayouts(lang).includes(pref[lang]) ? pref[lang] : (lang === "ko" && EN() ? "koqw" : vkLayouts(lang)[0]), shift = false;   // 영어 화면 한국어: 외국인은 천지인을 모름 → 쿼티(두벌식)가 기본
   const host = document.createElement("div"); host.className = "vk-host"; const fm = input.form || input; fm.after(host);
   input.readOnly = true; input.setAttribute("inputmode", "none"); input.classList.add("vk-input"); input.blur();
   const kk = box.querySelector(".kk-wrap, .kbd"); if(kk) kk.remove();
@@ -3456,7 +3459,7 @@ function askTyped(c, mode, promptHTML, target, isGuess){
   let phase = "answer";
   const blank = box.querySelector(".stage .blank");
   // 答えは問題の空欄にそのまま入れる。フィードバックには「単語・意味」だけ（例文は上に出ているので繰り返さない）
-  const answerBlock = () => `<span class="fb-answer">${esc(target)}${norm(target) !== norm(c.word) ? ` <span class="fb-base">${x.baseForm} ${esc(c.word)}</span>` : ""}</span>${c.meaning ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${siblings(c)}${!blank && c.example ? `<span class="fb-ex">${highlight(c)}</span><span class="fb-mean">${esc(trShow(c))}</span>` : ""}${c.from ? `<span class="fb-from">${esc(frt().from(c.from))}</span>` : ""}${explHTML(c)}`;
+  const answerBlock = () => `<span class="fb-answer">${esc(target)}${norm(target) !== norm(c.word) ? ` <span class="fb-base">${x.baseForm} ${esc(c.word)}</span>` : ""}</span>${c.meaning && norm(c.meaning) !== norm(target) ? `<span class="fb-mean">${esc(c.meaning)}</span>` : ""}${siblings(c)}${!blank && c.example ? `<span class="fb-ex">${highlight(c)}</span><span class="fb-mean">${esc(trShow(c))}</span>` : ""}${c.from ? `<span class="fb-from">${esc(frt().from(c.from))}</span>` : ""}${explHTML(c)}`;
   const fillBlank = ok => { if(blank){ blankFill(blank, target); blank.classList.add("filled", ok ? "ok" : "no"); } };
   const showFb = () => { const fb = $("#fb"), st = box.querySelector(".stage"); if(!fb || !st) return;   // 入りきるなら問題文が見える一番上のまま。入らないときだけ必要な分だけ動かす
     requestAnimationFrame(() => { if(st.scrollHeight - st.clientHeight <= 4) st.scrollTop = 0; else fb.scrollIntoView({ block: "nearest", behavior: "smooth" }); }); };
@@ -3653,7 +3656,7 @@ function dockTidy(){ const box = $("#sessionBox"), dock = box && box.querySelect
   const chk = form.querySelector("#chk"), idk = dock.querySelector("#idk"); const row = document.createElement("div"); row.className = "ans-btns"; form.after(row);
   if(idk){ idk.classList.remove("ghost"); idk.classList.add("idk-b", "hidden"); row.appendChild(idk); } if(chk){ chk.classList.add("ans-go"); form.appendChild(chk); }   // 확인·다음은 입력칸(🎤) 바로 오른쪽: 폰 키보드가 올라와도 같이 보이게
   /* 한 칸 두 역할: 입력이 비어 있으면 「모르겠어요」, 뭔가 쓰면 「확인」(쓴 게 있으면 모르는 게 아니라 그냥 오답) */
-  if(chk && idk){ const chkLab = chk.textContent, idkLab =(EN() ? "I don't know" : S.meta.settings.ui === "ja" ? "わからない" : "모르겠어요");
+  if(chk && idk){ const chkLab = chk.textContent, idkLab =(EN() ? "No idea" : S.meta.settings.ui === "ja" ? "わからない" : "모르겠어요");
     const asIdk = () => chk.id === "chk" && !(SES && SES.state.answered) && !input.value.trim();
     const lab = () => { if(chk.id !== "chk" || (SES && SES.state.answered)){ if(chk.classList.contains("is-idk")) chk.classList.remove("is-idk"); return; } const e = asIdk(), want = e ? idkLab : chkLab; if(chk.textContent !== want) chk.textContent = want; if(chk.classList.contains("is-idk") !== e) chk.classList.toggle("is-idk", e); };
     input.addEventListener("input", lab); input.addEventListener("change", lab); lab();
@@ -5058,6 +5061,7 @@ function renderHow(){ try{ bindCorner(); renderAuthBox(); }catch(e){}
 }
 function setUiLang(v){
   S.meta.settings.ui = v; save(); applyUi(); try{ snFrSync(); snComSync(); }catch(_){}   // 12-05 화면 말을 바꿔도 아래 「友だち」가 남던 것
+  try{ const n = S.meta.nick; if(n && n.auto && n.name && !(v === "en" ? /^[A-Za-z0-9]+$/ : v === "ja" ? /[ぁ-ヿ]/ : /[가-힯]/).test(n.name)){ n.name = nickRand(); n.srv = 0; save(); nickBoot().catch(() => {}); } }catch(_){}   // 12-08 자동 닉네임은 화면 언어에 맞게(영어 화면에 「말랑이수집가110」이 뜨던 것)
   if(SES){ const it = SES.queue[0]; const c = it && S.cards[it.id]; if(c && !SES.state.answered) renderItem(c, it.mode); }
 }
 $("#setUi").onchange = e => setUiLang(e.target.value);
@@ -5431,7 +5435,7 @@ const KID = () => !!S.meta.by && new Date().getFullYear() - S.meta.by < 15;   //
 async function authProviders(){ if(KID()) return []; if(AUTH_PROV) return AUTH_PROV; try{ const r = await fetch(`${SB_URL}/auth/v1/settings`, { headers: { apikey: SB_KEY } }); const j = await r.json(); const e = j.external || {};
   AUTH_PROV = ["google", "kakao", "apple"].filter(k => e[k]); if(LINE_PROVIDER) AUTH_PROV.push("line"); }catch(_){ AUTH_PROV = []; } return AUTH_PROV; }
 const PROV_IC = { google: `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>`, kakao: `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#191600" d="M24 7C13.5 7 5 13.6 5 21.8c0 5.3 3.6 10 9 12.6l-2.3 8.3c-.2.7.6 1.3 1.2.9l9.8-6.5c.4 0 .9.1 1.3.1 10.5 0 19-6.6 19-14.8S34.5 7 24 7z"/></svg>`, line: `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M24 6C12.4 6 3 13.6 3 23c0 8.4 7.5 15.5 17.6 16.8.7.2 1.6.5 1.8 1 .2.5.1 1.2.1 1.7l-.3 1.8c-.1.5-.4 2.1 1.8 1.1s12.2-7.2 16.6-12.3C43.7 29.6 45 26.5 45 23 45 13.6 35.6 6 24 6z"/><path fill="#06C755" d="M13.6 27.6h-4a1 1 0 0 1-1-1v-8a1 1 0 1 1 2 0v7h3a1 1 0 1 1 0 2zm4.2-1a1 1 0 1 1-2 0v-8a1 1 0 1 1 2 0zm9.6 0a1 1 0 0 1-1.8.6l-4-5.5v4.9a1 1 0 1 1-2 0v-8a1 1 0 0 1 1.8-.6l4 5.5v-4.9a1 1 0 1 1 2 0zm6.6-5.2a1 1 0 1 1 0 2h-3v1.2h3a1 1 0 1 1 0 2h-4a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1h4a1 1 0 1 1 0 2h-3v1.8z"/></svg>`, apple: `<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#fff" d="M33.6 25.4c0-5.1 4.2-7.6 4.4-7.7-2.4-3.5-6.1-4-7.4-4-3.1-.3-6.1 1.9-7.7 1.9s-4-1.8-6.6-1.8c-3.4.1-6.5 2-8.3 5-3.5 6.1-.9 15.2 2.5 20.2 1.7 2.4 3.7 5.2 6.3 5.1 2.5-.1 3.5-1.6 6.6-1.6s3.9 1.6 6.6 1.6c2.7-.1 4.5-2.5 6.1-5 1.9-2.8 2.7-5.5 2.8-5.6-.1 0-5.3-2-5.3-8.1zM28.6 10.4c1.4-1.7 2.3-4 2.1-6.4-2 .1-4.5 1.4-5.9 3.1-1.3 1.5-2.4 3.9-2.1 6.2 2.3.2 4.5-1.2 5.9-2.9z"/></svg>` };
-const PROV_UI = { google: ["Google", "#fff", "#1f1f1f"], kakao: ["카카오", "#FEE500", "#191600", "カカオ"], apple: ["Apple", "#000", "#fff"], line: ["LINE", "#06C755", "#fff"] };
+const PROV_UI = { google: ["Google", "#fff", "#1f1f1f"], kakao: ["카카오", "#FEE500", "#191600", "カカオ", "Kakao"], apple: ["Apple", "#000", "#fff"], line: ["LINE", "#06C755", "#fff"] };
 async function authBoot(){ try{ const hasSes = Object.keys(localStorage).some(k => k.startsWith("meowca-auth")); if(!hasSes && !/[?&]code=/.test(location.search)) return;
   const sb = await sbAuth(); const { data } = await sb.auth.getSession(); AUTH_USER = data.session && data.session.user || null;
   if(/[?&]code=/.test(location.search)) history.replaceState(null, "", location.pathname); if(AUTH_USER) authLink(); renderAuthBox(); }catch(_){} }
@@ -5447,7 +5451,7 @@ async function authLink(){ if(LINKING || !AUTH_USER) return; LINKING = true;
   }catch(e){ toast((EN() ? "Couldn't link your login. Your progress is unchanged." : S.meta.settings.ui === "ja" ? "ログインの連携に失敗しました。記録はそのままです。" : "로그인 연결에 실패했어요. 기록은 그대로예요.")); }
   finally{ LINKING = false; renderAuthBox(); } }
 async function authOut(){ const sb = await sbAuth(); await sb.auth.signOut(); AUTH_USER = null; S.meta.acct = null; save(); renderAuthBox(); toast((EN() ? "Logged out. Progress on this device is unchanged." : S.meta.settings.ui === "ja" ? "ログアウトしたニャ。この端末の記録はそのまま。" : "로그아웃했다냥. 이 기기 기록은 그대로야.")); }
-function provButtons(list){ return list.map(p => { const [n0, bg, fg, nj] = PROV_UI[p], n = S.meta.settings.ui === "ja" && nj ? nj : n0; return `<button type="button" class="btn prov" data-prov="${p}" style="background:${bg};color:${fg};border-color:${p === "google" ? "#dadce0" : bg}"><span class="prov-ic">${PROV_IC[p] || ""}</span>${esc(S.meta.settings.ui === "ja" ? n + "で続ける" : n + (p === "line" ? "으로" : "로") + " 계속하기")}</button>`; }).join(""); }
+function provButtons(list){ return list.map(p => { const [n0, bg, fg, nj, ne] = PROV_UI[p], n = EN() ? (ne || n0) : S.meta.settings.ui === "ja" && nj ? nj : n0; return `<button type="button" class="btn prov" data-prov="${p}" style="background:${bg};color:${fg};border-color:${p === "google" ? "#dadce0" : bg}"><span class="prov-ic">${PROV_IC[p] || ""}</span>${esc(EN() ? "Continue with " + n : S.meta.settings.ui === "ja" ? n + "で続ける" : n + (p === "line" ? "으로" : "로") + " 계속하기")}</button>`; }).join(""); }
 async function renderAuthBox(){ const box = $("#authBox"); if(!box) return; const ja = S.meta.settings.ui === "ja";
   if(AUTH_USER){ box.innerHTML = `<p class="small">${(EN() ? "✅ Logged in" : ja ? "✅ ログイン中" : "✅ 로그인됨")} · <b>${esc((AUTH_USER.app_metadata || {}).provider || "")}</b> ${(EN() ? "— same progress on every device" : ja ? "— どの端末でも同じ記録" : "— 어느 기기에서든 같은 기록")}</p><button type="button" class="linkbtn" id="authOut">${(EN() ? "Log out" : ja ? "ログアウト" : "로그아웃")}</button>`; $("#authOut").onclick = authOut; return; }
   if(KID()){ box.innerHTML = `<p class="muted tiny">${(EN() ? "You may be under 14, so instead of logging in you can move your progress with the sync code below" : ja ? "14歳未満かもしれないから、ログインの代わりに下の同期コードで記録を移せるニャ" : "만 14세 미만일 수 있어서 로그인 대신 아래 동기화 코드로 기록을 옮길 수 있다냥")}</p>`; return; }
@@ -6281,26 +6285,30 @@ const COS = [
   { id: "att_sakura", c: "skin", f: ["#fff5f8", "#ffd9e5", "#f3aec4"], e: "🌸", ko: "벚꽃 냥 · 출석 30일 보상", ja: "さくらねこ・出席30日ごほうび", w: 0, y: 0, lim: 1, att: 30 },
   { id: "att_night",  c: "skin", f: ["#f1f2ff", "#cdd2fb", "#9ea6ea"], e: "🌌", ko: "별밤 냥 · 출석 100일 보상", ja: "星空ねこ・出席100日ごほうび", w: 0, y: 0, lim: 1, att: 100 },
   { id: "set1",     c: "set", e: "🎁", ko: "젤리 냥이 세트 (스킨 3 + 리본)", ja: "ゼリーねこセット（スキン3＋リボン）", w: 4900, y: 500 } ];
+const COS_EN = { snk_s: "Handful of treats · 10 · 3 days", snk_m: "Bag of treats · 40 · 7 days", snk_l: "Treat truck · 150 · 14 days", snk_whale: "A whole whale · 7 days", mochi_st: "Strawberry mochi", mochi_mc: "Matcha mochi", cheese: "Cheese cat", pudding: "Pudding squish", soda: "Soda jelly", sesame: "Black sesame mochi", ribbon: "Ribbon", beanie: "Beanie", glasses: "Study glasses", crown: "Conquest crown", santa_hat: "Santa cat hat · December only", hachi: "Exam headband · test-takers only", snd_jelly: "Squishy sound pack", sup_gold: "Supporter gold (supporter reward)", att_milk: "Milk cat · 7-day check-in reward", att_hoji: "Hojicha cat · 14-day check-in reward", att_sakura: "Cherry blossom cat · 30-day check-in reward", att_night: "Starry night cat · 100-day check-in reward", set1: "Jelly cat set (3 skins + ribbon)", "": "Default" };
+const cosNm = (it, ja) => EN() ? (COS_EN[it.id] || it.ko) : ja ? it.ja : it.ko;   // 12-08 영어 화면 상점 이름
 const COS_T = {
+  en: { title: "Cat shop", notePay: "Tap a skin to try it on. Like it? You can buy it right away, meow (card payment, no login needed)", note: "Coming soon. Tap a skin to try it on, and add it to your wishlist so I can tell you first when it's out, meow", cats: { snack: "Treats 🛒", skin: "Squishy skins", acc: "Accessories", snd: "Sounds", set: "Sets" }, snackNote: "No time to study? Buy your cat's snacks instead 💸 (Treats you earn by studying never expire. Bought treats must be given within the time limit, and bigger packs last longer.)", want: "I want it ♥", wanted: "On my wishlist ♥", soon: "Coming soon",
+    q: p => `Would you buy it for ${p}?`, opts: ["If it were cheaper", "Yes, at this price", "Even if it cost more", "No"], thx: "Thanks, meow! I'll tell you first when it's out", close: "Close", cur: n => `₩${n.toLocaleString()}` },
   ko: { title: "냥이 상점", notePay: "스킨은 눌러서 입어 보고, 마음에 들면 바로 살 수 있다냥 (로그인 없이 카드 결제)", note: "곧 팔 거야. 스킨은 눌러서 입혀 볼 수 있고, 찜해 두면 나올 때 제일 먼저 알려 줄게냥", cats: { snack: "간식 🛒", skin: "말랑 스킨", acc: "소품", snd: "소리", set: "세트" }, snackNote: "남들 공부할 때 나는 냥이 간식비를 낸다 💸 (공부로 받은 간식은 평생 남고, 산 간식은 기간 안에 줘야 해. 많이 살수록 기간이 길어)", want: "사고 싶다냥 ♥", wanted: "찜했다냥 ♥", soon: "준비 중",
     q: p => `${p}이면?`, opts: ["더 싸면 살래", "이 가격이면 산다", "더 비싸도 산다", "안 살래"], thx: "고맙다냥! 나오면 제일 먼저 알려 줄게", close: "닫기", cur: n => `₩${n.toLocaleString()}` },
   ja: { title: "ネコのショップ", note: "近日発売予定 · スキンはタップで試着できるニャ。お気に入りすると発売時に真っ先に知らせるニャ", cats: { snack: "おやつ 🛒", skin: "スキン", acc: "小物", snd: "サウンド", set: "セット" }, snackNote: "みんなが勉強してる間、わたしはネコのおやつ代を払う 💸（勉強でもらったおやつは永久保存・買ったおやつは期限内に、たくさん買うほど長持ち）", want: "欲しいニャ ♥", wanted: "お気に入り済み ♥", soon: "準備中",
     q: p => `${p}なら？`, opts: ["もっと安ければ", "この値段なら買う", "もっと高くても買う", "買わない"], thx: "ありがとニャ！ 発売したら真っ先に知らせるニャ", close: "閉じる", cur: n => `¥${n.toLocaleString()}` } };
 function cosFur(st){ const id = (st && st.tryOn) || (S.meta.cos && S.meta.cos.on); const it = id && COS.find(c => c.id === id && c.f); return it ? it.f : COS_FUR0; }
-function cosOpen(){ const pet = $("#pet"); if(!pet || $("#cosDr")) return; const ja = S.meta.settings.ui === "ja", x = COS_T[ja ? "ja" : "ko"];
+function cosOpen(){ const pet = $("#pet"); if(!pet || $("#cosDr")) return; const ja = S.meta.settings.ui === "ja", x = COS_T[EN() ? "en" : ja ? "ja" : "ko"];
   const cm = S.meta.cos || (S.meta.cos = {}); cm.want = cm.want || {}; track("cos_open");
-  const card = it => `<button type="button" class="cos-it" data-id="${it.id}" aria-pressed="${PET && PET.tryOn === it.id}"><div class="cos-sw" style="background:${it.f ? `radial-gradient(circle at 35% 30%,${it.f[0]},${it.f[1]} 55%,${it.f[2]})` : "rgba(0,0,0,.04)"}">${it.f ? "" : it.e}</div><b>${it.f ? it.e + " " : ""}${esc(ja ? it.ja : it.ko)}</b><small>${esc(x.cur(ja ? it.y : it.w))}${cm.want[it.id] ? " · ♥" : ""}${it.f || (payOn() && PAY_ITEMS[it.id] && !ja) ? "" : " · " + esc(x.soon)}</small></button>`;
+  const card = it => `<button type="button" class="cos-it" data-id="${it.id}" aria-pressed="${PET && PET.tryOn === it.id}"><div class="cos-sw" style="background:${it.f ? `radial-gradient(circle at 35% 30%,${it.f[0]},${it.f[1]} 55%,${it.f[2]})` : "rgba(0,0,0,.04)"}">${it.f ? "" : it.e}</div><b>${it.f ? it.e + " " : ""}${esc(cosNm(it, ja))}</b><small>${esc(x.cur(ja ? it.y : it.w))}${cm.want[it.id] ? " · ♥" : ""}${it.f || (payOn() && PAY_ITEMS[it.id] && !ja) ? "" : " · " + esc(x.soon)}</small></button>`;
   const dr = document.createElement("div"); dr.className = "cos-dr"; dr.id = "cosDr";
   dr.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center"><h3>🎀 ${esc(x.title)}</h3><button type="button" class="btn sm" id="cosX">${esc(x.close)}</button></div>${furRowHTML(ja)}<p class="cos-note">${esc(payOn() && !ja ? x.notePay : x.note)}</p>
     <div class="cos-tabs">${["snack", "skin", "acc", "snd", "set"].map((c, i) => `<button type="button" data-cat="${c}" aria-pressed="${!i}">${esc(x.cats[c])}</button>`).join("")}</div><div class="cos-row" id="cosRow"></div><div id="cosPick"></div>`;
   ["pointerdown", "touchstart", "mousedown", "wheel"].forEach(ev => dr.addEventListener(ev, e => e.stopPropagation(), { passive: true }));
   pet.appendChild(dr);
   const pick = it => { const box = $("#cosPick"), price = x.cur(ja ? it.y : it.w), done = cm.want[it.id];
-    const own = cm.own && cm.own[it.id]; if(own){ const on = cm.on === it.id; box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(ja ? it.ja : it.ko)}</b> · ${(EN() ? "Owned ✓" : ja ? "所持中 ✓" : "보유 중 ✓")}</p>${it.hat ? `<button type="button" class="cos-want" id="cosHat">${cm.hat === it.id ? ((EN() ? "Take off" : ja ? "外す" : "벗기")) : ((EN() ? "Wear" : ja ? "かぶる" : "쓰기"))}</button>` : ""}${it.f ? `<button type="button" class="cos-want" id="cosEq">${on ? ((EN() ? "Take off" : ja ? "外す" : "벗기")) : ((EN() ? "Put on" : ja ? "着る" : "입히기"))}</button>` : ""}</div>`;
+    const own = cm.own && cm.own[it.id]; if(own){ const on = cm.on === it.id; box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(cosNm(it, ja))}</b> · ${(EN() ? "Owned ✓" : ja ? "所持中 ✓" : "보유 중 ✓")}</p>${it.hat ? `<button type="button" class="cos-want" id="cosHat">${cm.hat === it.id ? ((EN() ? "Take off" : ja ? "外す" : "벗기")) : ((EN() ? "Wear" : ja ? "かぶる" : "쓰기"))}</button>` : ""}${it.f ? `<button type="button" class="cos-want" id="cosEq">${on ? ((EN() ? "Take off" : ja ? "外す" : "벗기")) : ((EN() ? "Put on" : ja ? "着る" : "입히기"))}</button>` : ""}</div>`;
       petLift(dr); const hb = $("#cosHat"); if(hb) hb.onclick = () => { cm.hat = cm.hat === it.id ? null : it.id; save(); track("cos_hat", { id: it.id, on: cm.hat === it.id }); pick(it); };
       const eq = $("#cosEq"); if(eq) eq.onclick = () => { cm.on = on ? null : it.id; if(PET) PET.tryOn = null; save(); track("cos_equip", { id: it.id, on: !on }); pick(it); }; return; }
-    if(payOn() && PAY_ITEMS[it.id] && !ja){ box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(it.ko)}</b> · ${PAY_ITEMS[it.id][0].toLocaleString()}원</p><button type="button" class="cos-want" id="cosBuy">🛒 구매하기</button></div>`; petLift(dr); $("#cosBuy").onclick = () => payOpen(it.id); return; }
-    box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(ja ? it.ja : it.ko)}</b> · ${esc(price)}</p><button type="button" class="cos-want" id="cosWant"${done ? " disabled" : ""}>${esc(done ? x.wanted : x.want)}</button><div id="cosQ"></div></div>`;
+    if(payOn() && PAY_ITEMS[it.id] && !ja){ box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(cosNm(it, ja))}</b> · ${EN() ? "₩" + PAY_ITEMS[it.id][0].toLocaleString() : PAY_ITEMS[it.id][0].toLocaleString() + "원"}</p><button type="button" class="cos-want" id="cosBuy">${EN() ? "🛒 Buy" : "🛒 구매하기"}</button></div>`; petLift(dr); $("#cosBuy").onclick = () => payOpen(it.id); return; }
+    box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(cosNm(it, ja))}</b> · ${esc(price)}</p><button type="button" class="cos-want" id="cosWant"${done ? " disabled" : ""}>${esc(done ? x.wanted : x.want)}</button><div id="cosQ"></div></div>`;
     petLift(dr); $("#cosWant").onclick = () => { cm.want[it.id] = Date.now(); save(); track("cos_want", { id: it.id, price: ja ? it.y : it.w, cur: ja ? "JPY" : "KRW" });
       $("#cosWant").disabled = true; $("#cosWant").textContent = x.wanted;
       $("#cosQ").innerHTML = `<p style="margin:2px 0 6px">${esc(x.q(price))}</p><div class="row">${x.opts.map((o, i) => `<button type="button" class="btn sm" data-v="${i}">${esc(o)}</button>`).join("")}</div>`;
@@ -6320,17 +6328,17 @@ function furList(){ const own = (S.meta.cos && S.meta.cos.own) || {}; return [{ 
 function furOwn(id){ return !id || !!(S.meta.cos && S.meta.cos.own && S.meta.cos.own[id]); }
 function furCur(){ return (PET && PET.tryOn) || (S.meta.cos && S.meta.cos.on) || ""; }
 function furRowHTML(ja){ const cur = furCur();
-  return `<div class="cos-fur" id="cosFur" role="group" aria-label="${(EN() ? "Pick a fur color" : ja ? "毛色をえらぶ" : "털 고르기")}">${furList().map(it => { const f = it.f, nm = ja ? it.ja : it.ko;
+  return `<div class="cos-fur" id="cosFur" role="group" aria-label="${(EN() ? "Pick a fur color" : ja ? "毛色をえらぶ" : "털 고르기")}">${furList().map(it => { const f = it.f, nm = cosNm(it, ja);
     return `<button type="button" class="cos-fd${furOwn(it.id) ? "" : " lock"}" data-fid="${it.id}" aria-pressed="${cur === it.id}" title="${esc(nm)}" aria-label="${esc(nm)}${furOwn(it.id) ? "" : ((EN() ? " (try on)" : ja ? "（試着）" : " (입어 보기)"))}" style="background:radial-gradient(circle at 35% 30%,${f[0]},${f[1]} 55%,${f[2]})"></button>`; }).join("")}</div>`; }
 function furRowBind(dr, ja, goShop){ const row = dr.querySelector("#cosFur"); if(!row) return;
   const mark = () => row.querySelectorAll(".cos-fd").forEach(z => z.setAttribute("aria-pressed", String(furCur() === z.dataset.fid)));
   row.querySelectorAll(".cos-fd").forEach(b => b.onclick = () => { const id = b.dataset.fid, it = furList().find(c => c.id === id); if(!it) return; const cm = S.meta.cos || (S.meta.cos = {});
     clearTimeout(dr._ft); dr.querySelectorAll(".cos-it").forEach(z => z.setAttribute("aria-pressed", "false"));
     if(furOwn(id)){ if(PET) PET.tryOn = null; cm.on = id || null; save(); track("cos_fur", { id: id || "base", own: 1 }); try{ sfxPoyon(.25); }catch(_){}
-      const box = $("#cosPick"); if(box) box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(ja ? it.ja : it.ko)}</b> · ${(EN() ? "Put on ✓" : ja ? "着たニャ ✓" : "입었다냥 ✓")}</p></div>`; }
+      const box = $("#cosPick"); if(box) box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(cosNm(it, ja))}</b> · ${(EN() ? "Put on ✓" : ja ? "着たニャ ✓" : "입었다냥 ✓")}</p></div>`; }
     else { if(PET) PET.tryOn = id; track("cos_fur", { id, own: 0 }); try{ sfxPoyon(.25); }catch(_){}
       dr._ft = setTimeout(() => { if(PET && PET.tryOn === id){ PET.tryOn = null; mark(); } }, 3000);
-      const box = $("#cosPick"); if(box){ box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(ja ? it.ja : it.ko)}</b> · ${(EN() ? "Trying on…" : ja ? "試着中…" : "입어 보는 중…")}</p><button type="button" class="cos-want" id="cosFurGo">${(EN() ? "See in shop" : ja ? "ショップで見る" : "상점에서 보기")}</button></div>`;
+      const box = $("#cosPick"); if(box){ box.innerHTML = `<div class="cos-pick"><p><b>${it.e} ${esc(cosNm(it, ja))}</b> · ${(EN() ? "Trying on…" : ja ? "試着中…" : "입어 보는 중…")}</p><button type="button" class="cos-want" id="cosFurGo">${(EN() ? "See in shop" : ja ? "ショップで見る" : "상점에서 보기")}</button></div>`;
         $("#cosFurGo").onclick = () => { clearTimeout(dr._ft); if(PET) PET.tryOn = id; goShop(COS.find(c => c.id === id)); mark(); }; } }
     mark(); petLift(dr); }); }
 /* 아래 창이 열리면 냥이를 그 위로 올려서 가리지 않게, 닫으면 제자리 */
@@ -6338,6 +6346,10 @@ function petLift(dr){ const st = PET; if(!st) return; if(st.by0 == null) st.by0 
   if(!dr){ st.by = st.by0; st.by0 = null; return; } requestAnimationFrame(() => { if(!PET || !dr.isConnected) return; const h = dr.getBoundingClientRect().height; st.by = Math.min(st.by0, st.H - h - 14); }); }
 /* ════════ 자랑하기: 내 냥이 사진·영상(직접 녹화)을 꾸민 버전(공주 필터) / 진짜 버전으로 골라 인스타·카톡·LINE 등에 공유 ════════ */
 const BRAG_T = {
+  en: { title: "Show off my cat", cute: "✨ For the public", cuteS: "Princess filter · productive-life vibes", real: "🫥 The real me", realS: "No filter · just as it is", photo: "📷 Share photo", video: "🎥 Record video", save: "Save", share: "Share", again: "Retake", close: "Close", stop: "Stop", note: "Videos are up to 15 seconds. Pet your cat or feed it treats while recording and it all gets captured.",
+    top: (lv, d) => `${supBadge()}Lv.${lv} 🎀 Day ${d} of grinding`, cap: n => n ? `Learned ${n} words today, squish fully charged` : "Living my best life with my cat today",
+    realTop: (lv, d, m) => `Lv.${lv} · Day ${d} of study · Melt level: ${m}`, realCap: n => n ? `Honestly learned ${n} words today` : "Honestly 0 words today… just petted the cat",
+    txtCute: (lv, d) => `Another productive day 🎀 raising my Lv.${lv} squishy cat (Day ${d})`, txtReal: n => n ? `Honestly I learned ${n} words today… meow` : "Honestly, today I only petted the cat", saved: "Saved. Post it from your photos or files, meow", noRec: "This browser can't record video, meow. Show off with a photo instead" },
   ko: { title: "내 냥이 자랑하기", cute: "✨ 대외용", cuteS: "공주 필터·갓생 각", real: "🫥 진짜 모습", realS: "필터 없음·있는 그대로", photo: "📷 사진 공유", video: "🎥 영상 찍기", save: "저장", share: "공유하기", again: "다시 찍기", close: "닫기", stop: "그만", note: "영상은 최대 15초. 찍는 동안 냥이를 만지고 간식을 주면 그대로 담겨.",
     top: (lv, d) => `${supBadge()}Lv.${lv} 🎀 갓생 D+${d}`, cap: n => n ? `오늘도 딱 ${n}개 외우고 말랑 충전 완료` : "오늘도 냥이랑 갓생 중",
     realTop: (lv, d, m) => `Lv.${lv} · 공부 ${d}일째 · 함락도: ${m}`, realCap: n => n ? `사실 오늘 ${n}개 외움` : "사실 오늘 0개… 냥이만 만졌다",
@@ -6346,25 +6358,25 @@ const BRAG_T = {
     top: (lv, d) => `${supBadge()}Lv.${lv} 🎀 キラキラ D+${d}`, cap: n => n ? `今日もちょうど${n}語おぼえて ぷにぷに充電完了` : "今日もネコとキラキラ生活",
     realTop: (lv, d, m) => `Lv.${lv} · 勉強${d}日目 · 陥落度: ${m}`, realCap: n => n ? `実は今日${n}語だけ` : "実は今日0語…ネコ触ってただけ",
     txtCute: (lv, d) => `今日もキラキラ🎀 Lv.${lv}のぷにネコ育て中 (D+${d})`, txtReal: n => n ? `実は今日${n}語だけ…ニャ` : "実は今日はネコを触ってただけ", saved: "保存したニャ。写真・ファイルから投稿してね", noRec: "このブラウザは動画撮影に対応してないニャ。写真で自慢してね" } };
-const bt = () => Object.assign({}, BRAG_T[S.meta.settings.ui === "ja" ? "ja" : "ko"]);
+const bt = () => Object.assign({}, BRAG_T[EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"]);
 /* 자랑 문구: 후킹 한 줄(한·일 둘 다) → 같이 하자 → 해시태그. 매번 조금씩 바뀜 */
 const BRAG_HOOK = {
-  real: [[n => `사실 오늘 ${n}개 외웠다…냥`, n => `実は今日${n}つ覚えた…にゃん`], [n => `공부하는 척 아님. 진짜 ${n}개 함`, n => `勉強したフリじゃない。ほんとに${n}個`],
-    [n => `냥이 밥값은 단어 ${n}개로 냈다`, n => `ネコのごはん代、単語${n}個で払った`], [n => `오늘의 나: 단어 ${n}개 + 냥이 쓰다듬기`, n => `今日のわたし：単語${n}個＋ネコなでなで`]],
-  zero: [[() => "사실 오늘은 냥이만 만졌다…", () => "実は今日はネコを触ってただけ…"], [() => "단어는 내일의 내가 외운다냥", () => "単語は明日のわたしが覚えるにゃ"]],
-  cute: [[(n, d) => `${d}일째 안 빠지고 하는 중. 칭찬해라냥`, (n, d) => `${d}日目、サボらず継続中。褒めるにゃ`], [(n, d, lv) => `우리 냥이 Lv.${lv} 찍음. 갓생 인증 🎀`, (n, d, lv) => `うちのネコ Lv.${lv} 到達。キラキラ生活証明🎀`],
-    [(n, d) => `D+${d}, 오늘도 단어로 냥이 키움`, (n, d) => `D+${d}、今日も単語でネコ育て中`]] };
+  real: [[n => `사실 오늘 ${n}개 외웠다…냥`, n => `実は今日${n}つ覚えた…にゃん`, n => `Honestly learned ${n} words today… meow`], [n => `공부하는 척 아님. 진짜 ${n}개 함`, n => `勉強したフリじゃない。ほんとに${n}個`, n => `Not pretending to study. Really did ${n}`],
+    [n => `냥이 밥값은 단어 ${n}개로 냈다`, n => `ネコのごはん代、単語${n}個で払った`, n => `Paid for my cat's dinner with ${n} words`], [n => `오늘의 나: 단어 ${n}개 + 냥이 쓰다듬기`, n => `今日のわたし：単語${n}個＋ネコなでなで`, n => `Today's me: ${n} words + cat pets`]],
+  zero: [[() => "사실 오늘은 냥이만 만졌다…", () => "実は今日はネコを触ってただけ…", () => "Honestly, today I only petted the cat…"], [() => "단어는 내일의 내가 외운다냥", () => "単語は明日のわたしが覚えるにゃ", () => "Tomorrow's me will learn the words, meow"]],
+  cute: [[(n, d) => `${d}일째 안 빠지고 하는 중. 칭찬해라냥`, (n, d) => `${d}日目、サボらず継続中。褒めるにゃ`, (n, d) => `Day ${d} and haven't missed one. Praise me, meow`], [(n, d, lv) => `우리 냥이 Lv.${lv} 찍음. 갓생 인증 🎀`, (n, d, lv) => `うちのネコ Lv.${lv} 到達。キラキラ生活証明🎀`, (n, d, lv) => `My cat hit Lv.${lv}. Proof I'm thriving 🎀`],
+    [(n, d) => `D+${d}, 오늘도 단어로 냥이 키움`, (n, d) => `D+${d}、今日も単語でネコ育て中`, (n, d) => `Day ${d}, raising my cat on words again`]] };
 const BRAG_TAGS = { ko: ["#한국어", "#韓国語", "#韓国語勉強"], ja: ["#일본어공부", "#日本語", "#일본어"], en: ["#영어공부", "#英語", "#英語勉強"], es: ["#스페인어", "#スペイン語", "#스페인어공부"] };
 const BRAG_FUN = ["#백수", "#갓생", "#공부스타그램", "#勉強垢", "#単語帳", "#고양이그림", "#냥스타그램"];
 function bragCaption(ver){ const st = bragStats(), ja = S.meta.settings.ui === "ja", pick = a => a[Math.floor(Math.random() * a.length)];
   const pool = ver === "cute" ? BRAG_HOOK.cute : st.n ? BRAG_HOOK.real : BRAG_HOOK.zero, h = pick(pool), ko = h[0](st.n, st.d, st.lv), jp = h[1](st.n, st.d, st.lv);
-  const lines = ja ? [jp, ko] : [ko, jp];
+  const lines = EN() ? [h[2] ? h[2](st.n, st.d, st.lv) : ko, ko] : ja ? [jp, ko] : [ko, jp];   // 영어 화면: 영어 한 줄 + 배우는 한국어 한 줄
   const cta =(EN() ? "🔎 Let's memorize together at meowca.app" : ja ? "🔎 meowca.app で一緒に覚えようにゃ / meowca.app에서 같이 외우자냥" : "🔎 meowca.app에서 같이 외우자냥 / meowca.app で一緒に覚えようにゃ");
   const fun = BRAG_FUN.slice().sort(() => Math.random() - .5).slice(0, 2);
-  const tags = ["#고양이", "#猫"].concat(BRAG_TAGS[S.meta.settings.lang] || [], fun, ["#MEOWCA", "#암기냥이"]);
+  const tags = EN() ? ["#cat", "#고양이"].concat(S.meta.settings.lang === "ko" ? ["#learnkorean", "#한국어"] : [], ["#studygram", "#MEOWCA"]) : ["#고양이", "#猫"].concat(BRAG_TAGS[S.meta.settings.lang] || [], fun, ["#MEOWCA", "#암기냥이"]);
   return `${lines[0]}\n${lines[1]}\n${cta}\n\n${[...new Set(tags)].join(" ")}`; }
 function bragStats(){ const p = petState(), d = Object.values(S.meta.days || {}).filter(v => v === true).length, td = today();
-  const n = Object.values(S.cards).filter(c => !c.isNew && c.last === td).length, lang = S.meta.settings.ui === "ja" ? "ja" : "ko";
+  const n = Object.values(S.cards).filter(c => !c.isNew && c.last === td).length, lang = EN() && MELT.en ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko";
   let m = ""; try{ m = MELT[lang].names[meltStage()]; }catch(_){}
   return { lv: p.lv || 1, d: Math.max(1, d), n, m }; }
 /* 꾸밈 그리기(실시간 화면·사진·영상 공통): 프레임 테마별 액자·바깥 파스텔 베일·장식·반짝이·문구 */
@@ -6433,7 +6445,8 @@ function bragCompose(st, out, ver, t, th, zoom){ const g = out.getContext("2d"),
   bragDeco(g, W, H, ox + G.cx * k, oy + G.cy * k, G.R * k, t, ver, zoom ? W / 390 : k, th, zoom); bragStickers(g, W, H, t, ver); bragTex(g, W, H, t, ver); }
 /* 자랑 옵션: 질감 필터 · 내 자막 · 자꾸 틀리는 단어 · 유행어 스티커 */
 function bragO(){ const o = S.meta.bragOpt || (S.meta.bragOpt = {}); o.tex = o.tex || "none"; return o; }
-const BRAG_TEX = { none: ["✕", "없음", "なし"], grain: ["🎞", "필름 입자", "フィルム粒子"], soft: ["🌫", "뽀샤시", "ふんわり"], film: ["📼", "레트로", "レトロ"], vhs: ["📺", "VHS", "VHS"], glit: ["✨", "반짝 가루", "キラキラ粉"] };
+const BRAG_TEX = { none: ["✕", "없음", "なし", "None"], grain: ["🎞", "필름 입자", "フィルム粒子", "Film grain"], soft: ["🌫", "뽀샤시", "ふんわり", "Soft glow"], film: ["📼", "레트로", "レトロ", "Retro"], vhs: ["📺", "VHS", "VHS", "VHS"], glit: ["✨", "반짝 가루", "キラキラ粉", "Glitter"] };
+const BRAG_TH_EN = { hime: "Princess", cloud: "Cloud", berry: "Strawberry", heart: "Heart", polar: "Polaroid" };
 let BRAG_NZ = null;
 function bragNoise(t){ if(!BRAG_NZ){ BRAG_NZ = document.createElement("canvas"); BRAG_NZ.width = BRAG_NZ.height = 160; BRAG_NZ._t = -1; }
   const f = Math.floor(t * 12); if(BRAG_NZ._t !== f){ BRAG_NZ._t = f; const g = BRAG_NZ.getContext("2d"), im = g.createImageData(160, 160), d = im.data; for(let i = 0; i < d.length; i += 4){ const v = Math.random() * 255 | 0; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } g.putImageData(im, 0, 0); }
@@ -6476,11 +6489,11 @@ function bragFrame(st){ const pet = $("#pet"); if(!pet) return; const t = perfor
 function bragSheet(html){ const pet = $("#pet"); let dr = $("#bragDr"); if(!dr){ dr = document.createElement("div"); dr.className = "cos-dr"; dr.id = "bragDr"; ["pointerdown", "touchstart", "mousedown", "wheel"].forEach(ev => dr.addEventListener(ev, e => e.stopPropagation(), { passive: true })); pet.appendChild(dr); }
   dr.innerHTML = html; petLift(dr); return dr; }
 function bragOpen(){ if(!PET) return; const x = bt(), ja = S.meta.settings.ui === "ja"; let ver = S.meta.pfOn ? "cute" : (S.meta.bragVer || "cute"), th = S.meta.bragTh || "hime", zoom = !!S.meta.bragZoom; track("brag_open");
-  const L = ja ? { frame: "フレーム", comp: "構図", full: "🖼 全体", zoom: "🔍 ネコだけ", tex: "質感", put: "のせる", flt: "✨ フィルター", ph: "📷 写真", vd: "🎥 動画", pv: "プレビュー" } : { frame: "프레임", comp: "구도", full: "🖼 전체", zoom: "🔍 냥이만", tex: "질감", put: "얹기", flt: "✨ 필터", ph: "📷 사진", vd: "🎥 영상", pv: "미리보기" };
+  const L = EN() ? { frame: "Frame", comp: "Framing", full: "🖼 Full", zoom: "🔍 Cat only", tex: "Texture", put: "Add on top", flt: "✨ Filter", ph: "📷 Photo", vd: "🎥 Video", pv: "Preview" } : ja ? { frame: "フレーム", comp: "構図", full: "🖼 全体", zoom: "🔍 ネコだけ", tex: "質感", put: "のせる", flt: "✨ フィルター", ph: "📷 写真", vd: "🎥 動画", pv: "プレビュー" } : { frame: "프레임", comp: "구도", full: "🖼 전체", zoom: "🔍 냥이만", tex: "질감", put: "얹기", flt: "✨ 필터", ph: "📷 사진", vd: "🎥 영상", pv: "미리보기" };
   const dr = bragSheet(`<div class="bg-hd"><canvas id="bragPv" width="135" height="240" aria-label="${L.pv}"></canvas><div class="bg-hm"><b>📸 ${esc(x.title)}</b><button type="button" class="bg-flt" id="bragFlt"></button><small class="muted">${esc(x.note)}</small></div><button type="button" class="btn sm" id="bragX">${esc(x.close)}</button></div>
-    <div class="bg-body"><div id="bragThW"><div class="brag-lb">${L.frame}</div><div class="brag-row">${Object.entries(BRAG_TH).filter(([id, T]) => !T.sup || (S.meta.sup || 0) >= T.sup || (S.meta.cos && S.meta.cos.own && S.meta.cos.own.sup_gold)).map(([id, T]) => `<button type="button" data-th="${id}">${T.e} ${esc(ja ? T.ja : T.ko)}</button>`).join("")}</div></div>
+    <div class="bg-body"><div id="bragThW"><div class="brag-lb">${L.frame}</div><div class="brag-row">${Object.entries(BRAG_TH).filter(([id, T]) => !T.sup || (S.meta.sup || 0) >= T.sup || (S.meta.cos && S.meta.cos.own && S.meta.cos.own.sup_gold)).map(([id, T]) => `<button type="button" data-th="${id}">${T.e} ${esc(EN() ? (BRAG_TH_EN[id] || T.ko) : ja ? T.ja : T.ko)}</button>`).join("")}</div></div>
     <div class="brag-lb">${L.comp}</div><div class="brag-row"><button type="button" data-zm="0">${L.full}</button><button type="button" data-zm="1">${L.zoom}</button></div>
-    <div class="brag-lb">${L.tex}</div><div class="brag-row">${Object.entries(BRAG_TEX).map(([id, z]) => `<button type="button" data-tx="${id}">${z[0]} ${esc(ja ? z[2] : z[1])}</button>`).join("")}</div>
+    <div class="brag-lb">${L.tex}</div><div class="brag-row">${Object.entries(BRAG_TEX).map(([id, z]) => `<button type="button" data-tx="${id}">${z[0]} ${esc(EN() ? z[3] : ja ? z[2] : z[1])}</button>`).join("")}</div>
     <div class="brag-lb">${L.put}</div><div class="brag-row"><button type="button" data-st="word">📝 ${(EN() ? "Words I keep missing" : ja ? "よく間違える単語" : "자꾸 틀리는 단어")}</button><button type="button" data-st="slang">🔥 ${(EN() ? "Slang" : ja ? "スラング" : "유행어")}</button><button type="button" id="bragSlR" title="↻">↻</button></div>
     <input id="bragCap" class="brag-cap" maxlength="40" placeholder="${(EN() ? "✏️ Write a caption (blank = automatic)" : ja ? "✏️ 字幕を書く（空欄ならおまかせ）" : "✏️ 자막 쓰기 (비우면 자동 문구)")}"></div>
     <div class="bg-ft"><button type="button" id="bragPh">${L.ph}</button><button type="button" id="bragVd">${L.vd}</button></div>`);
@@ -7205,10 +7218,18 @@ async function addPreset(lang, lvId, btn, skip){
     const data = await presetData(lang + "-" + lvId);
     const name = presetDeckName(lang, lv); const d = addDeck(name); d.preset = lang + "-" + lvId; d.skip = (skip || []).slice(0, 200); d.cursor = 0;
     const n = materialize(d, data, PRESET_CHUNK), k = (skip || []).length;
+    if(EN() && lang === "ko" && lvId === "beg") await enKoStarter(d);
     save(); renderAll(); const msg = x.presetDone(lv.n, name, k); const nt = $("#presetNote"); if(nt) nt.textContent = msg; toast(msg); showView("today"); window.scrollTo({ top: 0, behavior: "smooth" }); const sb = $("#startBtn"); if(sb) sb.classList.add("pulse");
   }catch(e){ if(btn){ btn.disabled = false; btn.textContent = x.presetAdd; } toast(x.ocrFail); renderPresets(); return false; }
   renderPresets(); return true;
 }
+/* 12-08 영어 화면 한국어 초급(외국인 시연 점검): 초급 세트 첫 단어가 「애가 아빠에게 장난감을 사 달라고 떼를 쓴다」 같은 긴 문어체 예문이라 첫 판에서 막힘
+   → 짧은 회화 예문·영어 번역이 있는 「한국 여행 생존 단어」 42개를 같이 넣고 먼저 나오게(created를 초급 세트보다 앞으로) */
+async function enKoStarter(beg){ try{ if(decks().some(z => z.preset === "ko-travel")) return 0; const idx = await presetIndex(), m = presetMore(idx, "ko").find(z => z.id === "travel"); if(!m) return 0;
+  const data = await presetData("ko-travel"), d = addDeck("Korea travel survival words"); if(d.id === beg.id) d.id += "t"; d.preset = "ko-travel"; d.cursor = 0; d.skip = []; const n = materialize(d, data, PRESET_CHUNK);
+  const first = Math.min(...Object.values(S.cards).filter(c => c.deck === beg.id).map(c => c.created || Date.now()), Date.now());
+  Object.values(S.cards).filter(c => c.deck === d.id).sort((a, b) => (a.created || 0) - (b.created || 0)).forEach((c, i) => { c.created = first - 1000 + i; });
+  track("en_ko_starter", { n }); return n; }catch(e){ return 0; } }
 /* 勉強するときに、意味（表示言語）と例文を取りに行く */
 const LAZY = new Map();
 /* 예문 번역은 사용자 화면 언어로만. 예전 버전이 번역 실패 때 넣은 「(영어) …」·영어 문장은 보여 주지 않고 다시 받는다 */
@@ -7288,7 +7309,8 @@ async function startDiag(lang, host, from){
 /* 레벨 진단 결과 카드(백로그 R): 저장된 S.meta.diag[lang]으로 언제든 다시 그림(옛 형식 {date,est,rec,adj}도). 주 버튼은 늘 하나 */
 const DIAG_TI = ["🍼", "🐾", "🏠", "🎓", "👑"];
 const DIAG_TN = { en: ["Kitten", "Stray Cat", "House Cat", "Scholar Cat", "Boss Cat"], ko: ["아기냥", "길냥", "집냥", "학자냥", "대장냥"], ja: ["赤ちゃんニャ", "野良ニャ", "家ニャ", "学者ニャ", "大将ニャ"] };
-const DIAG_CM = { ko: [["걸음마부터 차근차근이다냥", "오늘부터 시작이면 충분하다냥"], ["길은 익혔다냥, 이제 집을 찾자", "기본기는 있다냥!"], ["제법 사는 티가 난다냥", "이 정도면 생활은 된다냥"], ["어려운 말도 꽤 안다냥…", "책 좀 읽은 냥이다냥"], ["…대장 자리 내놔라냥", "더 가르칠 게 없다냥… 유행어로 가자"]],
+const DIAG_CM = { en: [["Baby steps first. That's how it's done, meow", "Starting today is plenty, meow"], ["You know the streets. Now let's find a home", "You've got the basics, meow!"], ["You can actually get by. Nice, meow", "That's enough for daily life, meow"], ["You know some hard words, huh…", "A well-read cat, meow"], ["…Hand over the boss seat, meow", "Nothing left to teach… let's do slang"]],
+  ko: [["걸음마부터 차근차근이다냥", "오늘부터 시작이면 충분하다냥"], ["길은 익혔다냥, 이제 집을 찾자", "기본기는 있다냥!"], ["제법 사는 티가 난다냥", "이 정도면 생활은 된다냥"], ["어려운 말도 꽤 안다냥…", "책 좀 읽은 냥이다냥"], ["…대장 자리 내놔라냥", "더 가르칠 게 없다냥… 유행어로 가자"]],
   ja: [["よちよち歩きからでいいニャ", "今日始めれば十分ニャ"], ["道は覚えたニャ、次は家だ", "基本はあるニャ！"], ["なかなか暮らせてるニャ", "これなら生活はできるニャ"], ["難しい言葉もけっこう知ってるニャ…", "本を読んでるニャだ"], ["…大将の座をよこすニャ", "もう教えることがないニャ… 流行語にいこう"]] };
 function diagTitleIdx(ei, n){ if(ei == null || ei < 0 || !n) return 0; return Math.max(1, Math.min(4, Math.round((ei + 1) / n * 4))); }
 function diagEi(dg, set){ if(typeof dg.ei === "number") return dg.ei; return set.levels.findIndex(l => lvLabel(l) === dg.est); }
@@ -7298,7 +7320,7 @@ function diagKind(lang, dg, set){ const ei = diagEi(dg, set), adj = dg.adj || []
   const has = decks().some(d => d.preset === lang + "-" + lv.id);
   return { k: !dg.rec ? "c" : has ? "b" : "a", lv, has }; }
 function diagCardHTML(lang, dg, set, fresh){ const ui = S.meta.settings.ui === "ja" ? "ja" : "ko", ja = ui === "ja", x = t();
-  const ei = diagEi(dg, set), ti = diagTitleIdx(ei, set.levels.length), cm = DIAG_CM[ui][ti], K = diagKind(lang, dg, set), adj = dg.adj || [];
+  const ei = diagEi(dg, set), ti = diagTitleIdx(ei, set.levels.length), cm = DIAG_CM[EN() ? "en" : ui][ti], K = diagKind(lang, dg, set), adj = dg.adj || [];
   const line = cm[(dg.at || 0) % cm.length];
   const lab = K.k === "d" ? ((EN() ? "🔤 7 min, starting with the alphabet" : ja ? "🔤 文字から7分" : "🔤 글자부터 7분")) : K.has ? ((EN() ? `Study ${lvLabel(K.lv)} now` : ja ? `${lvLabel(K.lv)} すぐ勉強` : `${lvLabel(K.lv)} 바로 공부`)) : ((EN() ? `Add ${lvLabel(K.lv)} and start round 1` : ja ? `${lvLabel(K.lv)} を追加してすぐ1回目` : `${lvLabel(K.lv)} 추가하고 바로 첫 판`));
   const fk = dg.fakeN ? (dg.fakeHit ? ((EN() ? `Fooled by fake words… (${dg.fakeHit} of ${dg.fakeN} traps)` : ja ? `存在しない言葉にだまされたニャ…（ワナ ${dg.fakeN}個中 ${dg.fakeHit}個）` : `없는 말에 속았다냥… (함정 ${dg.fakeN}개 중 ${dg.fakeHit}개)`)) : ((EN() ? `Dodged all ${dg.fakeN} trap words 🐾` : ja ? `ワナの単語 ${dg.fakeN}個中 ${dg.fakeN}個よけた 🐾` : `함정 단어 ${dg.fakeN}개 중 ${dg.fakeN}개 피함 🐾`))) : "";
@@ -7426,7 +7448,8 @@ const HIRA4 = kanaStage("きゃ きゅ きょ しゃ しゅ しょ ちゃ ちゅ
 const toKata = s => s.replace(/[ぁ-ゖ]/g, ch => String.fromCharCode(ch.charCodeAt(0) + 0x60));
 const KATA1 = HIRA1.concat(HIRA2).map(o => Object.assign({}, o, { ch: toKata(o.ch), say: toKata(o.say) }));
 const KATA2 = HIRA3.concat(HIRA4).map(o => Object.assign({}, o, { ch: toKata(o.ch), say: toKata(o.say) }));
-const exUi = s => EN() ? String(s || "").replace(/（[^）]*）/g, "") : s;   // 영어 화면: 한글 예시 단어의 일본어 풀이(괄호)는 뺌
+const HG_EX_EN = { 가방: "bag", 강: "river", 개: "dog", 게: "crab", 김치: "kimchi", 까치: "magpie", 나무: "tree", 낮: "daytime", 다리: "leg, bridge", 딸기: "strawberry", 라면: "ramyeon", 머리: "head", 물: "water", 바다: "sea", 밥: "rice, meal", 빵: "bread", 사과: "apple", 시계: "clock, watch", 쌀: "rice (uncooked)", 아이: "child", 안녕: "hi", 야구: "baseball", 약: "medicine", 얘기: "talk, story", 어머니: "mother", 여자: "woman", 오이: "cucumber", 왜: "why", 요리: "cooking", 우유: "milk", 원: "won (₩)", 웨이터: "waiter", 위: "top, above", 유리: "glass", 으뜸: "the best", 의사: "doctor", 이: "tooth", 자리: "seat", 짜다: "salty", 차: "car, tea", 커피: "coffee", 토마토: "tomato", 포도: "grapes", 하나: "one", 회사: "company" };
+const exUi = s => EN() ? String(s || "").replace(/^([^（]+)（[^）]*）/, (m, w) => HG_EX_EN[w] ? `${w} (${HG_EX_EN[w]})` : w).replace(/（[^）]*）/g, "") : s;   // 영어 화면: 한글 예시 단어의 일본어 풀이 → 영어 뜻(12-08)
 function hg(list){ return list.split(";").map(t => { const [ch, ans, kana, say, ex] = t.split("|"); return { ch, ans: ans.split("/"), ja: kana, say: say || ch, ex: ex || "", rom: ans.split("/")[0] }; }); }
 const HG_V = hg("ㅏ|a|ア|아|아이（子ども）;ㅑ|ya|ヤ|야|야구（野球）;ㅓ|eo/o|オ（口を大きく）|어|어머니（母）;ㅕ|yeo/yo|ヨ（口を大きく）|여|여자（女の人）;ㅗ|o|オ（唇を丸く）|오|오이（きゅうり）;ㅛ|yo|ヨ（唇を丸く）|요|요리（料理）;ㅜ|u|ウ（唇を突き出す）|우|우유（牛乳）;ㅠ|yu|ユ|유|유리（ガラス）;ㅡ|eu/u|ウ（唇を横に）|으|으뜸（いちばん）;ㅣ|i|イ|이|이（歯）");
 const HG_C = hg("ㄱ|g/k|カ・ガ行|가|가방（かばん）;ㄴ|n|ナ行|나|나무（木）;ㄷ|d/t|タ・ダ行|다|다리（脚・橋）;ㄹ|r/l|ラ行|라|라면（ラーメン）;ㅁ|m|マ行|마|머리（頭）;ㅂ|b/p|パ・バ行|바|바다（海）;ㅅ|s|サ行|사|사과（りんご）;ㅇ|ng/-/0/x|はじめは無音・パッチムでン(ng)|아|아이（子ども）;ㅈ|j/ch|チャ・ジャ行|자|자리（席）;ㅊ|ch|チャ行（息を強く）|차|차（車・お茶）;ㅋ|k|カ行（息を強く）|카|커피（コーヒー）;ㅌ|t|タ行（息を強く）|타|토마토（トマト）;ㅍ|p|パ行（息を強く）|파|포도（ぶどう）;ㅎ|h|ハ行|하|하나（ひとつ）");
@@ -7630,6 +7653,21 @@ function petDrawItem(ctx, it, x, y, sz, rot, ch){
    - 대화 원문은 기기 안에서만 읽고 저장·전송하지 않음. 고른 단어 카드는 c.priv=1 → 예문 번역 요청(fillTr)도 안 보냄. */
 const FR_OK = () => !REC && !KID();
 const FRT = {
+  en: { title: "👫 Friends", help: "Become friends with an invite link to celebrate birthdays and anniversaries and see each other's shared study progress.", invite: "💌 Send a friend invite link", inviteTxt: n => `${n} sent you a friend request on MEOWCA! 🐱 Let's learn languages together!`, copied: "Invite link copied",
+    none: "No friends yet. Send an invite link!", nosrv: "The friends server is being set up. Please try again in a bit.", err: "Can't connect. Please try again in a bit.", loading: "Loading…",
+    setH: "Privacy", shareStats: "Show my study progress to friends", shareBday: "Share my birthday", myBday: "My birthday (month and day only)", month: "Month", day: "Day", none0: "Not set", saved: "Saved",
+    streak: n => `🔥 ${n}-day streak`, week: n => `${n} this week`, hidden: "Study progress is private", bday: (m, d) => `🎂 ${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m - 1] || m} ${d}`, dday: n => n ? `D-${n}` : "Today!", card: "🎁 Card", more: "⋯",
+    annAdd: "Add an anniversary", annName: "Name (e.g. our first date)", annSave: "Add", unfriend: "Unfriend", block: "Block", sure: "Are you sure?", removed: "Done", prev: "‹", next: "›",
+    reqT: n => `${n || "Someone"} sent you a friend request`, reqSub: "If you accept, you'll show up in each other's friend lists. Birthdays and study progress only show if each of you turns them on.", accept: "Accept", later: "Later", accepted: n => `You and ${n || "your friend"} are now friends!`,
+    reqBad: { used: "This invite link was already used", expired: "This invite link has expired (7 days)", none: "This invite link doesn't exist", self: "This is your own invite link", blocked: "You can't become friends" }, kid: "This feature is only for ages 14 and up",
+    homeBday: (n, d) => d ? `${n}'s birthday is in ${d} days! Send a card, meow?` : `It's ${n}'s birthday today, meow! 🎂 Let's send a card`, homeAnn: (n, a, d) => d ? `${a} with ${n} in ${d} days, meow` : `Today is ${a} with ${n}! 🎉`,
+    mkT: "🎁 Make a celebration card", tpl: "Cat", wrap: "Wrapping", msg: "Your message", msgPh: "Happy birthday! 🎂", pTry: L => `Try writing it in ${L} (optional)`, pPh: "A line in their language", send: "📤 Send card", cardTxt: n => `A cat card from ${n} has arrived 🎁`,
+    hintOk: n => `✓ ${n} words you know`, hintChk: w => `Words to double-check: ${w}`, hintNone: "None of these words are in your lists. Double-check the spelling",
+    boxT: n => `💌 ${n || "Someone"} sent you a card`, boxTap: "Tap the box to open it", learn: "📌 Learn this sentence", pickW: "Pick the word to turn into a blank", mkCard: "Make a card with this word", noBlank: "Can't make a blank with this word. Try another one", made: "Card made! It'll show up in today's questions",
+    thanks: "💗 Send a thank-you, meow", thanksTxt: n => `Thanks for the card, ${n}! 🐱💗`, from: n => `💌 A sentence from ${n}`, deckGift: "💌 Received sentences", deckChat: "💬 Chat words",
+    chatT: "💬 Add words from a chat", chatHelp: "Paste a KakaoTalk or LINE chat, or pick an exported chat file (.txt), and I'll find words you might not know and turn them into cards. For screenshots, use ‘Add from a photo’ above.", chatPriv: "🔒 Your chat is only read on this device and never saved",
+    chatPh: "Paste your chat here", chatFile: "📄 Pick an export file", chatWho: "Only this person's messages", chatAll: "Everyone", chatLine: "Use the original chat line as the example", chatFind: "Find words", chatNone: "No new word candidates", chatAdd: n => `Make ${n} cards`, chatCnt: (n, k) => `${n} candidates · ${k} picked`,
+    tab: "Friends", title2: "👫 Friends", giftBox: "🎁 Gift box", recv: "Received", sent: "Sent", noGift: "No cards yet. Send your first card to a friend!", sendCard: "🎁 Send a card", catView: "See their cat", resend: "📤 Send again", fromL: n => `From. ${n || "?"}`, toL: n => `To. ${n || "♡"}`, catTap: "Try petting", catOf: n => `${n || "Friend"}'s cat` },
   ko: { title: "👫 친구", help: "초대 링크로 친구를 맺으면 생일·기념일을 챙기고, 서로 공개한 학습 현황을 볼 수 있어요.", invite: "💌 친구 초대 링크 보내기", inviteTxt: n => `${n}님이 MEOWCA!에서 친구 신청을 보냈어요 🐱 같이 외국어 공부해요!`, copied: "초대 링크를 복사했어요",
     none: "아직 친구가 없어요. 초대 링크를 보내 보세요!", nosrv: "친구 기능 서버를 준비 중이에요. 잠시 뒤 다시 열어 주세요.", err: "연결이 안 돼요. 잠시 뒤 다시 해 주세요.", loading: "불러오는 중…",
     setH: "공개 설정", shareStats: "친구에게 학습 현황 보이기", shareBday: "생일 알려 주기", myBday: "내 생일(월·일만)", month: "월", day: "일", none0: "선택 안 함", saved: "저장했어요",
@@ -7658,7 +7696,7 @@ const FRT = {
     thanks: "💗 ありがとうを送る", thanksTxt: n => `${n}さん、カードありがとう！🐱💗`, from: n => `💌 ${n}さんから届いた文`, deckGift: "💌 届いた文", deckChat: "💬 トークの単語",
     chatT: "💬 トークから単語を追加", chatHelp: "カカオトーク・LINEのトークを貼り付けるか「トーク履歴を送信」ファイル(.txt)を選ぶと、知らない単語の候補を選んでカードにできます。スクショは上の「写真から追加」を使ってください。", chatPriv: "🔒 トーク内容はこの端末の中だけで読み、保存しません",
     chatPh: "ここにトークを貼り付け", chatFile: "📄 書き出しファイルを選ぶ", chatWho: "この人のメッセージだけ", chatAll: "全員", chatLine: "元のトークの文を例文にする", chatFind: "単語をさがす", chatNone: "新しい単語の候補がありません", chatAdd: n => `${n}個カードにする`, chatCnt: (n, k) => `候補 ${n}個 · ${k}個選択` } };
-const frt = () => FRT[S.meta.settings.ui === "ja" ? "ja" : "ko"];
+const frt = () => FRT[EN() ? "en" : S.meta.settings.ui === "ja" ? "ja" : "ko"];
 /* 보안(11-29): 친구 정보는 서버(=다른 사람이 보낸 값)라 받을 때 모양을 고정 — 숫자는 숫자, 언어·생일·털·id는 정해진 꼴만(친구가 RPC로 이상한 값을 넣어도 화면 코드로 안 들어감) */
 const frInt = v => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.max(0, Math.min(99999, n)) : 0; };
 function frClean(z){ if(!z || typeof z !== "object") return null; const s = z.stats && typeof z.stats === "object" ? z.stats : null, id = String(z.id || "");

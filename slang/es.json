@@ -1,32 +1,59 @@
 {
- "updated": "2026-12-08T07:09:24.175827Z",
+ "updated": "2026-12-10T09:47:04.195871Z",
  "lang": "es",
  "terms": [
   {
-   "t": "mogging",
-   "n": 5,
-   "src": [
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-11-18",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 7
-  },
-  {
    "t": "slopaganda",
-   "n": 4,
+   "n": 3,
    "src": [
     "google_news"
    ],
-   "s": 6,
+   "s": 5,
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 4
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 3
+  },
+  {
+   "t": "mogging",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [],
+   "ex": [
+    "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
+    "Si alguien sostiene que otra persona está “mogging” al resto en una reunión, indica que sobresale de manera evidente.",
+    "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás.",
+    "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri ."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 8
+  },
+  {
+   "t": "farmear aura",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [
+    "Mas o que significa exatamente “farmear aura” e porque é que há adolescentes a competir para a conseguir?",
+    "to aura farm",
+    "Para entender qué significa farmear aura hay que separar sus dos partes."
+   ],
+   "ex": [
+    "Praticamente qualquer elemento pode transformar-se numa ferramenta para “farmear aura”.",
+    "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade .",
+    "As chamadas batalhas de “aura farming” ou “farmear aura” trouxeram para a rua uma linguagem nascida nas redes sociais.",
+    "Sin embargo, el concepto de “farmear aura” sigue ganando popularidad en redes sociales."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 3
   },
   {
    "t": "demure",
@@ -47,8 +74,24 @@
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
     "Ahora el turno es para 'demure'."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 14
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "if , whether",
+    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
+   ],
+   "ex": [],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 24
   },
   {
    "t": "a la",
@@ -65,41 +108,20 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 5
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 6
   },
   {
-   "t": "si",
+   "t": "doomscrolling",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-12-08",
+   "first": "2026-12-09",
    "def": [],
    "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 26
-  },
-  {
-   "t": "divorciada",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-25",
-   "def": [
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
-    "female equivalent of divorciado",
-    "feminine singular of divorciado"
-   ],
-   "ex": [
-    "Para ellos, divorciada no se está, se es.",
-    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
-    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 2
   },
   {
@@ -120,8 +142,30 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 5
+  },
+  {
+   "t": "chats",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "Que WhatsApp guarde una copia de tus chats no significa que lo haga gratis para tu cuenta de Google.",
+    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?",
+    "Entonces, una vez aclarado qué significa en WhatsApp el error algo falló con tu historial de chats, ¿cómo solucionarlo?"
+   ],
+   "ex": [
+    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
+    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
+    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
+    "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 2
   },
   {
    "t": "cringe",
@@ -142,30 +186,8 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 5
-  },
-  {
-   "t": "farmear aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "\"Farmear aura\" combina un término propio de los videojuegos con una tendencia que se volvió viral en TikTok.",
-    "Detienen a “El Lagarto”, señalado como jefe de Los Zetas en Oaxaca Ruta de navegación Inicio / TRENDING / Virales / ¿Qué significa “farmear aura”?",
-    "to aura farm"
-   ],
-   "ex": [
-    "“Farmear aura” probablemente no sea una tendencia destinada a permanecer intacta durante años.",
-    "La expresión “farmear aura” toma prestado un concepto de los videojuegos.",
-    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
-    "Hablemos sobre una de las tendencias más populares del momento: farmear aura ."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 4
   },
   {
    "t": "npc",
@@ -181,13 +203,13 @@
     "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador ."
    ],
    "ex": [
-    "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
-    "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
-    "Merriam-Webster documenta la abreviatura NPC desde esa misma década.",
-    "¿ Por qué se dice que NPC es un insulto ?"
+    "- NPC (persona que actúa sin personalidad o de modo automático).",
+    "¿ Por qué se dice que NPC es un insulto ?",
+    "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
+    "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 6
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 2
   },
   {
    "t": "shippear",
@@ -198,18 +220,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "Si es así, ¡entonces ya sabes lo que significa shippear !",
     "Responder a @livhg0 significado de #shippear en la chamacada ????????",
-    "De acuerdo con la RAE \"Shippear\" proviene de la palabra en inglés \"relationship\", que significa \"relación\".",
     "to ship ; to support or approve of a fictional romantic relationship between two characters"
    ],
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
-    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
-    "- Shippear (querer que dos personas sean pareja)."
+    "Es importante señalar que “shippear” no siempre es un acto serio.",
+    "Por lo que “shippear” hace referencia al acto de desear o apoyar una relación entre dos personajes o personas.",
+    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 4
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 8
   },
   {
    "t": "delulu",
@@ -229,7 +251,7 @@
     "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
     "- Delulu (persona que vive demasiado en su propia fantasía)."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 5
   },
   {
@@ -251,7 +273,7 @@
     "No es la primera vez que sucede algo así.",
     "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 4
   },
   {
@@ -273,7 +295,7 @@
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
     "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
+   "at": "2026-12-10T09:47:04.195871Z",
    "cue": 3
   },
   {
@@ -285,18 +307,56 @@
    "s": 3,
    "first": "2026-11-30",
    "def": [
-    "“Aura” se usa para hablar de la presencia, el carisma o la seguridad que transmite una persona.",
-    "Por eso, farmear aura significa hacer cosas que aumenten la percepción de carisma o presencia .",
-    "aura"
+    "aura",
+    "the turkey vulture and related species in the genus Cathartes , carrion -eating birds native to the Americas",
+    "“Aura” se usa para hablar de la presencia, el carisma o la seguridad que transmite una persona."
    ],
    "ex": [
     "A Laura se le ve el aura.",
     "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
-    "En internet también existe la idea de ganar o perder “puntos de aura”.",
-    "Sin embargo, si tropieza después de presumirla, puede “perder aura” de inmediato."
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
+    "En internet también existe la idea de ganar o perder “puntos de aura”."
    ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 9
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 5
+  },
+  {
+   "t": "padrear",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "El término \" padrear \" aparece en el diccionario de la Real Academia Española con dos acepciones.",
+    "to look like or behave like one's father",
+    "to be the very best, to be awesome , to be the boss"
+   ],
+   "ex": [
+    "\" Padrear \" podría considerarse la palabra sucesora de \" molar \"."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 1
+  },
+  {
+   "t": "padre",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-10",
+   "def": [
+    "father , parent",
+    "father"
+   ],
+   "ex": [
+    "Se armó un escándalo padre .",
+    "Cuando los padres entienden el lenguaje que utilizan sus hijos en el ámbito digital desaparecen los malentendidos, resulta mucho más fácil mantener conversaciones de calidad."
+   ],
+   "at": "2026-12-10T09:47:04.195871Z",
+   "cue": 5
   },
   {
    "t": "no puedo más",
@@ -304,14 +364,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [],
-   "ex": [
-    "No puedo más con ello."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "fomo",
@@ -319,21 +372,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-02",
-   "def": [
-    "¿Qué significa FOMO y cómo usar la palabra?",
-    "FOMO",
-    "Qué significa Sentir FOMO significa experimentar una sensación de inquietud o ansiedad al pensar que otras personas están viviendo experiencias interesantes sin incluir a quien lo siente."
-   ],
-   "ex": [
-    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
-    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
-    "El uso constante del móvil es un síntoma de tener FOMO.",
-    "El FOMO suele aparecer cuando existe una necesidad de sentirse aceptado, incluido o conectado con otras personas."
-   ],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "side quest",
@@ -341,12 +380,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-03",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-08T07:09:24.175827Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "boomers",
@@ -357,25 +391,24 @@
    "s": 3
   },
   {
-   "t": "chats",
+   "t": "divorciada",
    "n": 1,
    "src": [
     "bing_news"
    ],
    "s": 3,
-   "first": "2026-11-18",
+   "first": "2026-11-25",
    "def": [
-    "Que WhatsApp guarde una copia de tus chats no significa que lo haga gratis para tu cuenta de Google.",
-    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?",
-    "Entonces, una vez aclarado qué significa en WhatsApp el error algo falló con tu historial de chats, ¿cómo solucionarlo?"
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
+    "female equivalent of divorciado",
+    "feminine singular of divorciado"
    ],
    "ex": [
-    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
-    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
-    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
-    "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
+    "Para ellos, divorciada no se está, se es.",
+    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
+    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-06T22:07:35.211235Z",
+   "at": "2026-12-09T05:54:28.059225Z",
    "cue": 2
   },
   {
@@ -397,46 +430,6 @@
    ],
    "at": "2026-12-04T22:12:00.731058Z",
    "cue": 5
-  },
-  {
-   "t": "padrear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "El término \" padrear \" aparece en el diccionario de la Real Academia Española con dos acepciones.",
-    "to look like or behave like one's father",
-    "to be the very best, to be awesome , to be the boss"
-   ],
-   "ex": [
-    "\" Padrear \" podría considerarse la palabra sucesora de \" molar \"."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 1
-  },
-  {
-   "t": "padre",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "father , parent",
-    "father",
-    "Padrear: el significado de la palabra de moda que cuesta descifrar a los adultos."
-   ],
-   "ex": [
-    "Cuando los padres entienden el lenguaje que utilizan sus hijos en el ámbito digital desaparecen los malentendidos, resulta mucho más fácil mantener conversaciones de calidad.",
-    "Se armó un escándalo padre .",
-    "La figura del padre come principale supporto tecnico ha generato commenti da quando Jódar ha iniziato a irrompere nell'élite."
-   ],
-   "at": "2026-12-02T23:07:39.801938Z",
-   "cue": 6
   },
   {
    "t": "bibi",
