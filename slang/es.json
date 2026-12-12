@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:56:51.866931Z",
+ "updated": "2026-12-12T11:14:07.368282Z",
  "lang": "es",
  "terms": [
   {
@@ -22,7 +22,20 @@
     "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade .",
     "As chamadas batalhas de “aura farming” ou “farmear aura” trouxeram para a rua uma linguagem nascida nas redes sociais."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 3
+  },
+  {
+   "t": "slopaganda",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-01",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 3
   },
   {
@@ -40,21 +53,8 @@
     "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás.",
     "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri ."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 8
-  },
-  {
-   "t": "slopaganda",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 2
   },
   {
    "t": "demure",
@@ -71,12 +71,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Ahora el turno es para 'demure'."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 14
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 9
   },
   {
    "t": "six seven",
@@ -90,7 +90,7 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 4
   },
   {
@@ -107,24 +107,8 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 1
-  },
-  {
-   "t": "si",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "if , whether",
-    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
-   ],
-   "ex": [],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 25
   },
   {
    "t": "a la",
@@ -141,8 +125,45 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 6
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 8
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "if , whether",
+    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
+   ],
+   "ex": [],
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 26
+  },
+  {
+   "t": "bibi",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-29",
+   "def": [
+    "En su lugar, deben identificarlas como “Bibi”, un término que significa “abuela” o “anciana”.",
+    "Esto significa que las pacientes podrían aparecer identificadas únicamente con la palabra ‘Bibi’, sin sus nombres reales."
+   ],
+   "ex": [
+    "‘Bibi’ es una expresión tradicional utilizada en Afganistán como una forma respetuosa de dirigirse a las mujeres.",
+    "Los talibanes ordenaron llamar ‘Bibi’ a las mujeres en documentos oficiales de Afganistán.",
+    "De esta manera, las pacientes podrían aparecer identificadas con la denominación ‘Bibi’ en lugar de sus nombres y apellidos.",
+    "La palabra “Bibi” se utiliza en Afganistán como una forma de dirigirse respetuosamente a una mujer ."
+   ],
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 2
   },
   {
    "t": "doomscrolling",
@@ -154,8 +175,8 @@
    "first": "2026-12-09",
    "def": [],
    "ex": [],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 1
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 2
   },
   {
    "t": "divorciada",
@@ -175,8 +196,8 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 2
+   "at": "2026-12-12T11:14:07.368282Z",
+   "cue": 1
   },
   {
    "t": "alv",
@@ -196,7 +217,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 5
   },
   {
@@ -218,7 +239,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 5
   },
   {
@@ -240,7 +261,7 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 2
   },
   {
@@ -262,7 +283,7 @@
     "Por lo que “shippear” hace referencia al acto de desear o apoyar una relación entre dos personajes o personas.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 8
   },
   {
@@ -283,7 +304,7 @@
     "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
     "- Delulu (persona que vive demasiado en su propia fantasía)."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 5
   },
   {
@@ -301,11 +322,11 @@
    ],
    "ex": [
     "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
+    "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así.",
-    "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
+    "No es la primera vez que sucede algo así."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 4
   },
   {
@@ -327,7 +348,7 @@
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
     "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-11T10:56:51.866931Z",
+   "at": "2026-12-12T11:14:07.368282Z",
    "cue": 3
   },
   {
@@ -336,40 +357,10 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Que WhatsApp guarde una copia de tus chats no significa que lo haga gratis para tu cuenta de Google.",
-    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?",
-    "Entonces, una vez aclarado qué significa en WhatsApp el error algo falló con tu historial de chats, ¿cómo solucionarlo?"
-   ],
-   "ex": [
-    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
-    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
-    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
-    "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
-   ],
-   "at": "2026-12-11T10:56:51.866931Z",
-   "cue": 2
+   "s": 3
   },
   {
    "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "padrear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "padre",
    "n": 1,
    "src": [
     "bing_news"
@@ -427,27 +418,6 @@
    ],
    "at": "2026-12-04T22:12:00.731058Z",
    "cue": 5
-  },
-  {
-   "t": "bibi",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-29",
-   "def": [
-    "En su lugar, deben identificarlas como “Bibi”, un término que significa “abuela” o “anciana”.",
-    "Esto significa que las pacientes podrían aparecer identificadas únicamente con la palabra ‘Bibi’, sin sus nombres reales."
-   ],
-   "ex": [
-    "Los talibanes ordenaron llamar ‘Bibi’ a las mujeres en documentos oficiales de Afganistán.",
-    "De esta manera, las pacientes podrían aparecer identificadas con la denominación ‘Bibi’ en lugar de sus nombres y apellidos.",
-    "La palabra “Bibi” se utiliza en Afganistán como una forma de dirigirse respetuosamente a una mujer .",
-    "‘Bibi’ es una expresión tradicional utilizada en Afganistán para dirigirse respetuosamente a las mujeres."
-   ],
-   "at": "2026-12-01T22:58:20.356975Z",
-   "cue": 3
   },
   {
    "t": "polyester",
