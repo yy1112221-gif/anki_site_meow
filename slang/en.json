@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-12T11:14:07.368282Z",
+ "updated": "2026-12-13T09:09:57.904081Z",
  "lang": "en",
  "terms": [
   {
    "t": "aura farming",
-   "n": 12,
+   "n": 13,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 16,
+   "s": 17,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -21,17 +21,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 29
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 30
   },
   {
    "t": "rizz",
-   "n": 10,
+   "n": 12,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 14,
+   "s": 16,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -44,17 +44,17 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 28
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 30
   },
   {
    "t": "mogging",
-   "n": 9,
+   "n": 10,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 13,
+   "s": 14,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -66,34 +66,16 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 20
-  },
-  {
-   "t": "anupamaa",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [
-    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
-    "This is not the first time Anupamaa has become meme material.",
-    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
-   ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 57
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 22
   },
   {
    "t": "human",
-   "n": 5,
+   "n": 6,
    "src": [
     "google_news"
    ],
-   "s": 7,
+   "s": 8,
    "first": "2026-12-05",
    "def": [
     "Of or belonging to the species Homo sapiens or its closest relatives",
@@ -103,8 +85,8 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 5
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 6
   },
   {
    "t": "cringe",
@@ -126,8 +108,41 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 7
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 8
+  },
+  {
+   "t": "anupamaa",
+   "n": 4,
+   "src": [
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [
+    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
+    "This is not the first time Anupamaa has become meme material.",
+    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
+   ],
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 58
+  },
+  {
+   "t": "snl",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-13",
+   "def": [],
+   "ex": [
+    "You're not canceled; you literally just hosted SNL."
+   ],
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 6
   },
   {
    "t": "no cap bro",
@@ -139,7 +154,7 @@
    "first": "2026-12-12",
    "def": [],
    "ex": [],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 5
   },
   {
@@ -158,8 +173,27 @@
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 4
+  },
+  {
+   "t": "it",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-11",
+   "def": [
+    "ISO 639-1 language code for Italian",
+    "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity, or non-human living thing"
+   ],
+   "ex": [
+    "Take this book and put it on the shelf.",
+    "Take each day as it comes."
+   ],
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 88
   },
   {
    "t": "gooner",
@@ -174,7 +208,7 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 2
   },
   {
@@ -186,8 +220,8 @@
    "s": 4,
    "first": "2026-12-11",
    "def": [
-    "“Grinding” refers to putting in repetitive, long hours on a task.",
-    "\"Grinding\" refers to putting in repetitive, long hours on a task."
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "“Grinding” refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
     "Production came grinding to a halt.",
@@ -195,7 +229,7 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 3
   },
   {
@@ -208,7 +242,7 @@
    "first": "2026-12-11",
    "def": [],
    "ex": [],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 4
   },
   {
@@ -230,7 +264,7 @@
     "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
     "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 16
   },
   {
@@ -249,8 +283,8 @@
     "He asked me what to do.",
     "I have places to go and people to see."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 99
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 102
   },
   {
    "t": "down bad",
@@ -267,7 +301,7 @@
    "ex": [
     "Lord forgive me, I'm down bad for a white boy again."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 1
   },
   {
@@ -283,7 +317,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 1
   },
   {
@@ -296,8 +330,24 @@
    "first": "2026-12-11",
    "def": [],
    "ex": [],
-   "at": "2026-12-12T11:14:07.368282Z",
+   "at": "2026-12-13T09:09:57.904081Z",
    "cue": 1
+  },
+  {
+   "t": "maxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "aura",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
   },
   {
    "t": "s viral",
@@ -305,31 +355,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-12",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 15
-  },
-  {
-   "t": "it",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [
-    "ISO 639-1 language code for Italian",
-    "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity, or non-human living thing"
-   ],
-   "ex": [
-    "Take this book and put it on the shelf.",
-    "Take each day as it comes."
-   ],
-   "at": "2026-12-12T11:14:07.368282Z",
-   "cue": 86
+   "s": 3
   },
   {
    "t": "salty",
@@ -368,14 +394,6 @@
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "opp",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -428,14 +446,6 @@
    "s": 3
   },
   {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "bruh",
    "n": 1,
    "src": [
@@ -452,7 +462,7 @@
    "s": 3
   },
   {
-   "t": "benching",
+   "t": "unc",
    "n": 1,
    "src": [
     "bing_news"
@@ -460,7 +470,39 @@
    "s": 3
   },
   {
-   "t": "situationship",
+   "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "s why i",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "goodfellas",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "s viral anupamaa",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "banned",
    "n": 1,
    "src": [
     "bing_news"
@@ -535,27 +577,6 @@
    ],
    "at": "2026-12-09T05:54:28.059225Z",
    "cue": 2
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "Take \"looksmaxxing,\" a term used to describe the often extreme measures young men pursue to optimize their appearance.",
-    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )"
-   ],
-   "ex": [
-    "European beauty standards are central to the beliefs of inceldom and extreme looksmaxxing.",
-    "The concept of looksmaxxing emerged from the incel — or \"involuntary celibate\" — community.",
-    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
-    "\"I believe looksmaxxing is about more than just improving your physical appearance,\" Cyrus says."
-   ],
-   "at": "2026-12-09T05:54:28.059225Z",
-   "cue": 5
   },
   {
    "t": "dollar princess",
@@ -721,27 +742,6 @@
    ],
    "at": "2026-11-29T22:07:26.919836Z",
    "cue": 5
-  },
-  {
-   "t": "maxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Find out what \\\"maxxing\\\" means, where it originated, and how it's used in everyday language.",
-    "In 2026, \"maxxing\" describes any area in which someone is putting in significant effort to improve."
-   ],
-   "ex": [
-    "Someone dedicated to improving their finances and growing their wealth might be money-maxxing.",
-    "Are you reading this article for fun, or are you knowledge-maxxing?",
-    "A person who spends the entire day in bed, barely moving, could be described as nothing-maxxing.",
-    "Are you mogging or maxxing?"
-   ],
-   "at": "2026-11-29T22:07:26.919836Z",
-   "cue": 10
   },
   {
    "t": "senior high",
