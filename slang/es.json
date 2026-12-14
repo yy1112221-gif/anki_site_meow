@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:09:57.904081Z",
+ "updated": "2026-12-14T09:33:23.531676Z",
  "lang": "es",
  "terms": [
   {
@@ -22,7 +22,7 @@
     "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade .",
     "As chamadas batalhas de “aura farming” ou “farmear aura” trouxeram para a rua uma linguagem nascida nas redes sociais."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 3
   },
   {
@@ -35,26 +35,8 @@
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 3
-  },
-  {
-   "t": "mogging",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [],
-   "ex": [
-    "Si alguien sostiene que otra persona está “mogging” al resto en una reunión, indica que sobresale de manera evidente.",
-    "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
-    "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás.",
-    "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri ."
-   ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 5
   },
   {
    "t": "demure",
@@ -71,12 +53,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 14
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 9
   },
   {
    "t": "six seven",
@@ -90,7 +72,7 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 4
   },
   {
@@ -107,24 +89,8 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 1
-  },
-  {
-   "t": "si",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "if , whether",
-    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
-   ],
-   "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 25
   },
   {
    "t": "a la",
@@ -141,8 +107,24 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 7
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 6
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "if , whether",
+    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
+   ],
+   "ex": [],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 24
   },
   {
    "t": "doomscrolling",
@@ -154,8 +136,26 @@
    "first": "2026-12-09",
    "def": [],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 2
+  },
+  {
+   "t": "mogging",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [],
+   "ex": [
+    "Si alguien sostiene que otra persona está “mogging” al resto en una reunión, indica que sobresale de manera evidente.",
+    "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri .",
+    "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
+    "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás."
+   ],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 6
   },
   {
    "t": "divorciada",
@@ -175,8 +175,8 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 1
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 2
   },
   {
    "t": "alv",
@@ -196,7 +196,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 5
   },
   {
@@ -218,7 +218,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 5
   },
   {
@@ -240,7 +240,7 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 2
   },
   {
@@ -262,7 +262,7 @@
     "Por lo que “shippear” hace referencia al acto de desear o apoyar una relación entre dos personajes o personas.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 8
   },
   {
@@ -284,7 +284,7 @@
     "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
     "Você sabe o que é ser “delulu” ?"
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 4
   },
   {
@@ -302,11 +302,11 @@
    ],
    "ex": [
     "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
-    "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así."
+    "No es la primera vez que sucede algo así.",
+    "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 4
   },
   {
@@ -328,8 +328,8 @@
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
     "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 3
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 2
   },
   {
    "t": "chats",
@@ -346,7 +346,7 @@
     "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
     "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 2
   },
   {

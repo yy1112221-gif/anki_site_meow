@@ -1,52 +1,7 @@
 {
- "updated": "2026-12-13T09:09:57.904081Z",
+ "updated": "2026-12-14T09:33:23.531676Z",
  "lang": "en",
  "terms": [
-  {
-   "t": "aura farming",
-   "n": 13,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 17,
-   "first": "2026-11-24",
-   "def": [
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
-   ],
-   "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
-    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
-   ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 30
-  },
-  {
-   "t": "rizz",
-   "n": 12,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 16,
-   "first": "2026-12-04",
-   "def": [
-    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
-    "Often followed by up : to attract or seduce (a love interest )",
-    "To “rizz” someone means to charm or seduce them."
-   ],
-   "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "You got her number ? W rizz !",
-    "Tumhe lagta hai (You think) you have the rizz."
-   ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 30
-  },
   {
    "t": "mogging",
    "n": 10,
@@ -66,8 +21,53 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 22
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 21
+  },
+  {
+   "t": "aura farming",
+   "n": 8,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 12,
+   "first": "2026-11-24",
+   "def": [
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+   ],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 23
+  },
+  {
+   "t": "rizz",
+   "n": 6,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 10,
+   "first": "2026-12-04",
+   "def": [
+    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
+    "Often followed by up : to attract or seduce (a love interest )",
+    "To “rizz” someone means to charm or seduce them."
+   ],
+   "ex": [
+    "My rizz is silent but deadly.",
+    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
+    "You got her number ? W rizz !",
+    "Tumhe lagta hai (You think) you have the rizz."
+   ],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 20
   },
   {
    "t": "human",
@@ -85,17 +85,17 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 6
   },
   {
    "t": "cringe",
-   "n": 3,
+   "n": 2,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 6,
    "first": "2026-12-05",
    "def": [
     "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
@@ -108,25 +108,8 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 8
-  },
-  {
-   "t": "anupamaa",
-   "n": 4,
-   "src": [
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [
-    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
-    "This is not the first time Anupamaa has become meme material.",
-    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
-   ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 58
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 10
   },
   {
    "t": "snl",
@@ -141,21 +124,25 @@
    "ex": [
     "You're not canceled; you literally just hosted SNL."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 6
   },
   {
-   "t": "no cap bro",
+   "t": "slopaganda",
    "n": 3,
    "src": [
     "google_news"
    ],
    "s": 5,
-   "first": "2026-12-12",
+   "first": "2026-12-14",
    "def": [],
-   "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 5
+   "ex": [
+    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
+    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
+    "Slopaganda is not a brand new invention."
+   ],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 3
   },
   {
    "t": "clock it",
@@ -166,15 +153,15 @@
    "s": 4,
    "first": "2026-12-05",
    "def": [
-    "A congratulation of success",
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?"
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success"
    ],
    "ex": [
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 4
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 7
   },
   {
    "t": "it",
@@ -192,8 +179,8 @@
     "Take this book and put it on the shelf.",
     "Take each day as it comes."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 88
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 76
   },
   {
    "t": "gooner",
@@ -208,29 +195,25 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 2
   },
   {
-   "t": "grinding",
+   "t": "anupamaa",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-11",
-   "def": [
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "“Grinding” refers to putting in repetitive, long hours on a task."
-   ],
+   "first": "2026-12-08",
+   "def": [],
    "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
+    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
+    "This is not the first time Anupamaa has become meme material.",
+    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 3
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 37
   },
   {
    "t": "breadcrumber",
@@ -242,7 +225,7 @@
    "first": "2026-12-11",
    "def": [],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 4
   },
   {
@@ -264,27 +247,30 @@
     "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
     "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 16
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 17
   },
   {
-   "t": "to",
-   "n": 2,
+   "t": "ship",
+   "n": 1,
    "src": [
     "google_news"
    ],
-   "s": 4,
-   "first": "2026-12-05",
+   "s": 3,
+   "first": "2026-12-14",
    "def": [
-    "ISO 639-1 language code for Tongan",
-    "A particle used for marking the following verb as an infinitive"
+    "Qazi playfully suggested it means going on a ship, creating a situation, and whatever happens when the ship shuts down.",
+    "A ‘situationship’ refers to a romantic or intimate connection that hasn't been clearly defined as a committed relationship.",
+    "A water - borne vessel generally larger than a boat"
    ],
    "ex": [
-    "He asked me what to do.",
-    "I have places to go and people to see."
+    "I ship Kirk and Spock in Star Trek .",
+    "I ship Peggy and Angie in Marvel's Agent Carter .",
+    "A 'situationship' is a romantic or intimate connection that lacks clear definition or commitment.",
+    "This third party aspect is actually critical to the functionality of Ship."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 102
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 6
   },
   {
    "t": "down bad",
@@ -301,7 +287,7 @@
    "ex": [
     "Lord forgive me, I'm down bad for a white boy again."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 1
   },
   {
@@ -317,7 +303,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 1
   },
   {
@@ -330,7 +316,7 @@
    "first": "2026-12-11",
    "def": [],
    "ex": [],
-   "at": "2026-12-13T09:09:57.904081Z",
+   "at": "2026-12-14T09:33:23.531676Z",
    "cue": 1
   },
   {
@@ -339,26 +325,15 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-14",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 3
   },
   {
    "t": "aura",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "s viral",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "salty",
    "n": 1,
    "src": [
     "google_news"
@@ -374,6 +349,14 @@
    "s": 3
   },
   {
+   "t": "no cap bro",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "future faker",
    "n": 1,
    "src": [
@@ -382,7 +365,7 @@
    "s": 3
   },
   {
-   "t": "slopaganda",
+   "t": "postliterate",
    "n": 1,
    "src": [
     "google_news"
@@ -398,7 +381,15 @@
    "s": 3
   },
   {
-   "t": "shrek",
+   "t": "to",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "opp",
    "n": 1,
    "src": [
     "bing_news"
@@ -446,6 +437,14 @@
    "s": 3
   },
   {
+   "t": "unc",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "bruh",
    "n": 1,
    "src": [
@@ -462,7 +461,7 @@
    "s": 3
   },
   {
-   "t": "unc",
+   "t": "ohio",
    "n": 1,
    "src": [
     "bing_news"
@@ -494,7 +493,7 @@
    "s": 3
   },
   {
-   "t": "s viral anupamaa",
+   "t": "benching",
    "n": 1,
    "src": [
     "bing_news"
@@ -502,12 +501,33 @@
    "s": 3
   },
   {
-   "t": "banned",
+   "t": "situationship",
    "n": 1,
    "src": [
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "grinding",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-11",
+   "def": [
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "“Grinding” refers to putting in repetitive, long hours on a task."
+   ],
+   "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
+   ],
+   "at": "2026-12-13T09:09:57.904081Z",
+   "cue": 3
   },
   {
    "t": "ratioed",
