@@ -1,37 +1,15 @@
 {
- "updated": "2026-12-14T09:33:23.531676Z",
+ "updated": "2026-12-15T15:29:06.931924Z",
  "lang": "en",
  "terms": [
   {
-   "t": "mogging",
+   "t": "aura farming",
    "n": 10,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 14,
-   "first": "2026-11-18",
-   "def": [
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
-   ],
-   "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 21
-  },
-  {
-   "t": "aura farming",
-   "n": 8,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 12,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -43,17 +21,39 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 23
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 22
   },
   {
-   "t": "rizz",
-   "n": 6,
+   "t": "mogging",
+   "n": 9,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 10,
+   "s": 13,
+   "first": "2026-11-18",
+   "def": [
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 18
+  },
+  {
+   "t": "rizz",
+   "n": 7,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 11,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -66,16 +66,30 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 20
   },
   {
-   "t": "human",
-   "n": 6,
+   "t": "unc",
+   "n": 4,
    "src": [
+    "bing_news",
     "google_news"
    ],
    "s": 8,
+   "first": "2026-12-15",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 11
+  },
+  {
+   "t": "human",
+   "n": 5,
+   "src": [
+    "google_news"
+   ],
+   "s": 7,
    "first": "2026-12-05",
    "def": [
     "Of or belonging to the species Homo sapiens or its closest relatives",
@@ -85,8 +99,22 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 6
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 5
+  },
+  {
+   "t": "ate",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-15",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 20
   },
   {
    "t": "cringe",
@@ -108,7 +136,7 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 10
   },
   {
@@ -122,10 +150,70 @@
    "first": "2026-12-13",
    "def": [],
    "ex": [
-    "You're not canceled; you literally just hosted SNL."
+    "You're not canceled; you literally just hosted SNL.",
+    "De Niro appeared alongside SNL cast member Ashley Padilla and musical guest Slayyyter .",
+    "SNL captioned the video, \"He said what he said.\"",
+    "The actor said, \"I'm Robert De Niro, and I'll be hosting SNL this week with musical guest Slayyyter.\""
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 6
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 5
+  },
+  {
+   "t": "clock it",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-05",
+   "def": [
+    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
+    "A congratulation of success"
+   ],
+   "ex": [
+    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
+    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 8
+  },
+  {
+   "t": "grinding",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-11",
+   "def": [
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "\"Grinding\" refers to putting in repetitive, long hours on a task."
+   ],
+   "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 3
+  },
+  {
+   "t": "anupamaa",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-08",
+   "def": [],
+   "ex": [
+    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
+    "This is not the first time Anupamaa has become meme material.",
+    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 40
   },
   {
    "t": "slopaganda",
@@ -141,27 +229,8 @@
     "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
     "Slopaganda is not a brand new invention."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 3
-  },
-  {
-   "t": "clock it",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success"
-   ],
-   "ex": [
-    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
-    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 7
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 4
   },
   {
    "t": "it",
@@ -179,8 +248,8 @@
     "Take this book and put it on the shelf.",
     "Take each day as it comes."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 76
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 71
   },
   {
    "t": "gooner",
@@ -195,38 +264,8 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 2
-  },
-  {
-   "t": "anupamaa",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [
-    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
-    "This is not the first time Anupamaa has become meme material.",
-    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 37
-  },
-  {
-   "t": "breadcrumber",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-11",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 4
   },
   {
    "t": "huss",
@@ -243,34 +282,76 @@
    ],
    "ex": [
     "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
-    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\"",
-    "This meme might have been the final push that the term \"huss\" needed to go mainstream.",
-    "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing."
+    "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing.",
+    "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
+    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 17
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 12
   },
   {
-   "t": "ship",
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-15",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 12
+  },
+  {
+   "t": "crine",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-15",
+   "def": [],
+   "ex": [
+    "The buzzy term \"crine\" is the intentional misspelling of \"crying,\" which Alphas use to describe extreme laughter.",
+    "The buzzy term “crine” is the intentional misspelling of “crying,” which Alphas use to describe extreme laughter."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 5
+  },
+  {
+   "t": "huzz",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-15",
+   "def": [
+    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
+   ],
+   "ex": [
+    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
+    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
+    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
+   ],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 4
+  },
+  {
+   "t": "bussy",
    "n": 1,
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-14",
-   "def": [
-    "Qazi playfully suggested it means going on a ship, creating a situation, and whatever happens when the ship shuts down.",
-    "A ‘situationship’ refers to a romantic or intimate connection that hasn't been clearly defined as a committed relationship.",
-    "A water - borne vessel generally larger than a boat"
-   ],
-   "ex": [
-    "I ship Kirk and Spock in Star Trek .",
-    "I ship Peggy and Angie in Marvel's Agent Carter .",
-    "A 'situationship' is a romantic or intimate connection that lacks clear definition or commitment.",
-    "This third party aspect is actually critical to the functionality of Ship."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "down bad",
@@ -278,17 +359,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-05",
-   "def": [
-    "In a difficult situation, despondent",
-    "Romantically or sexually attracted to someone at the expense of one's dignity"
-   ],
-   "ex": [
-    "Lord forgive me, I'm down bad for a white boy again."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "because they can",
@@ -296,15 +367,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "clock it bro",
@@ -312,12 +375,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "maxxing",
@@ -325,15 +383,10 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-14",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 3
+   "s": 3
   },
   {
-   "t": "aura",
+   "t": "breadcrumber",
    "n": 1,
    "src": [
     "google_news"
@@ -357,23 +410,7 @@
    "s": 3
   },
   {
-   "t": "future faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "postliterate",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tante-tante code",
    "n": 1,
    "src": [
     "google_news"
@@ -385,14 +422,6 @@
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "opp",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -437,31 +466,7 @@
    "s": 3
   },
   {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "bruh",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "skibidi",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ohio",
    "n": 1,
    "src": [
     "bing_news"
@@ -493,7 +498,7 @@
    "s": 3
   },
   {
-   "t": "benching",
+   "t": "salty",
    "n": 1,
    "src": [
     "bing_news"
@@ -501,7 +506,7 @@
    "s": 3
   },
   {
-   "t": "situationship",
+   "t": "banned",
    "n": 1,
    "src": [
     "bing_news"
@@ -509,25 +514,34 @@
    "s": 3
   },
   {
-   "t": "grinding",
-   "n": 2,
+   "t": "feel old",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ship",
+   "n": 1,
    "src": [
     "google_news"
    ],
-   "s": 4,
-   "first": "2026-12-11",
+   "s": 3,
+   "first": "2026-12-14",
    "def": [
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "“Grinding” refers to putting in repetitive, long hours on a task."
+    "Qazi playfully suggested it means going on a ship, creating a situation, and whatever happens when the ship shuts down.",
+    "A ‘situationship’ refers to a romantic or intimate connection that hasn't been clearly defined as a committed relationship.",
+    "A water - borne vessel generally larger than a boat"
    ],
    "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
+    "I ship Kirk and Spock in Star Trek .",
+    "I ship Peggy and Angie in Marvel's Agent Carter .",
+    "A 'situationship' is a romantic or intimate connection that lacks clear definition or commitment.",
+    "This third party aspect is actually critical to the functionality of Ship."
    ],
-   "at": "2026-12-13T09:09:57.904081Z",
-   "cue": 3
+   "at": "2026-12-14T09:33:23.531676Z",
+   "cue": 6
   },
   {
    "t": "ratioed",

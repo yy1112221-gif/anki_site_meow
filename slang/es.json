@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:33:23.531676Z",
+ "updated": "2026-12-15T15:29:06.931924Z",
  "lang": "es",
  "terms": [
   {
@@ -22,7 +22,7 @@
     "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade .",
     "As chamadas batalhas de “aura farming” ou “farmear aura” trouxeram para a rua uma linguagem nascida nas redes sociais."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 3
   },
   {
@@ -35,7 +35,7 @@
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 3
   },
   {
@@ -53,12 +53,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
+    "Tutti ora vorremmo essere un po' “demure”."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 9
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 14
   },
   {
    "t": "six seven",
@@ -72,8 +72,8 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 4
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 2
   },
   {
    "t": "mbappé special",
@@ -89,7 +89,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 1
   },
   {
@@ -107,7 +107,7 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 6
   },
   {
@@ -123,21 +123,8 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 24
-  },
-  {
-   "t": "doomscrolling",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-09",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 2
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 26
   },
   {
    "t": "mogging",
@@ -154,8 +141,34 @@
     "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
     "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 6
+  },
+  {
+   "t": "anotop at",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-15",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 1
+  },
+  {
+   "t": "doomscrolling",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-09",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 2
   },
   {
    "t": "divorciada",
@@ -175,7 +188,7 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 2
   },
   {
@@ -196,7 +209,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 5
   },
   {
@@ -218,7 +231,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 5
   },
   {
@@ -240,8 +253,8 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 2
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 3
   },
   {
    "t": "shippear",
@@ -252,18 +265,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "Si es así, ¡entonces ya sabes lo que significa shippear !",
     "Responder a @livhg0 significado de #shippear en la chamacada ????????",
-    "to ship ; to support or approve of a fictional romantic relationship between two characters"
+    "De acuerdo con la RAE \"Shippear\" proviene de la palabra en inglés \"relationship\", que significa \"relación\".",
+    "Si es así, ¡entonces ya sabes lo que significa shippear !"
    ],
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
-    "Es importante señalar que “shippear” no siempre es un acto serio.",
-    "Por lo que “shippear” hace referencia al acto de desear o apoyar una relación entre dos personajes o personas.",
-    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
+    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
+    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
+    "Es importante señalar que “shippear” no siempre es un acto serio."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 8
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 4
   },
   {
    "t": "delulu",
@@ -274,17 +287,17 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
+    "Delulu vem de “delusional”, que, em português, significa “delirante”.",
     "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês).",
-    "Delulu vem de “delusional”, que, em português, significa “delirante”."
+    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?"
    ],
    "ex": [
+    "Você sabe o que é ser “delulu” ?",
     "Exemplo: alguém interpretar uma curtida como prova de interesse amoroso pode ser chamado de delulu em tom de brincadeira.",
-    "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos.",
     "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
-    "Você sabe o que é ser “delulu” ?"
+    "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 4
   },
   {
@@ -302,11 +315,11 @@
    ],
    "ex": [
     "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
+    "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así.",
-    "\"Mi padre no deja de decir que desde que se ha comprado ropa nueva está en su prime\"."
+    "No es la primera vez que sucede algo así."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
+   "at": "2026-12-15T15:29:06.931924Z",
    "cue": 4
   },
   {
@@ -328,8 +341,8 @@
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura.",
     "Por supuesto que estamos hablando de ghostear sin motivo aparente."
    ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 2
+   "at": "2026-12-15T15:29:06.931924Z",
+   "cue": 3
   },
   {
    "t": "chats",
@@ -337,17 +350,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-13",
-   "def": [],
-   "ex": [
-    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
-    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
-    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones.",
-    "Cabe precisar que al borrar la memoria caché no estarás eliminando documentos ni muchos menos fotos, videos o chats."
-   ],
-   "at": "2026-12-14T09:33:23.531676Z",
-   "cue": 2
+   "s": 3
   },
   {
    "t": "aura",
