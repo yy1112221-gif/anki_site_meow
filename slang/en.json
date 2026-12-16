@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-15T15:29:06.931924Z",
+ "updated": "2026-12-16T09:31:31.834762Z",
  "lang": "en",
  "terms": [
+  {
+   "t": "mogging",
+   "n": 10,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 14,
+   "first": "2026-11-18",
+   "def": [
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 19
+  },
   {
    "t": "aura farming",
    "n": 10,
@@ -21,39 +43,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 22
   },
   {
-   "t": "mogging",
-   "n": 9,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 13,
-   "first": "2026-11-18",
-   "def": [
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
-   ],
-   "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
-   ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 18
-  },
-  {
    "t": "rizz",
-   "n": 7,
+   "n": 6,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 11,
+   "s": 10,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -66,8 +66,27 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 20
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 19
+  },
+  {
+   "t": "human",
+   "n": 6,
+   "src": [
+    "google_news"
+   ],
+   "s": 8,
+   "first": "2026-12-05",
+   "def": [
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
+   ],
+   "ex": [
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !"
+   ],
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 6
   },
   {
    "t": "unc",
@@ -80,27 +99,8 @@
    "first": "2026-12-15",
    "def": [],
    "ex": [],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 11
-  },
-  {
-   "t": "human",
-   "n": 5,
-   "src": [
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-12-05",
-   "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
-   ],
-   "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !"
-   ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 5
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 9
   },
   {
    "t": "ate",
@@ -113,8 +113,8 @@
    "first": "2026-12-15",
    "def": [],
    "ex": [],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 20
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 21
   },
   {
    "t": "cringe",
@@ -136,8 +136,8 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 10
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 6
   },
   {
    "t": "snl",
@@ -155,8 +155,8 @@
     "SNL captioned the video, \"He said what he said.\"",
     "The actor said, \"I'm Robert De Niro, and I'll be hosting SNL this week with musical guest Slayyyter.\""
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 5
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 6
   },
   {
    "t": "clock it",
@@ -174,7 +174,7 @@
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 8
   },
   {
@@ -186,8 +186,8 @@
    "s": 5,
    "first": "2026-12-11",
    "def": [
-    "“Grinding” refers to putting in repetitive, long hours on a task.",
-    "\"Grinding\" refers to putting in repetitive, long hours on a task."
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "“Grinding” refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
     "Production came grinding to a halt.",
@@ -195,41 +195,7 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 3
-  },
-  {
-   "t": "anupamaa",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-08",
-   "def": [],
-   "ex": [
-    "What is the general sentiment of fans towards 'Anupamaa' using modern lingo?",
-    "This is not the first time Anupamaa has become meme material.",
-    "However, with Anupamaa, the memes that come out of it also work in favour of its popularity."
-   ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 40
-  },
-  {
-   "t": "slopaganda",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-14",
-   "def": [],
-   "ex": [
-    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
-    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
-    "Slopaganda is not a brand new invention."
-   ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 4
   },
   {
@@ -248,8 +214,41 @@
     "Take this book and put it on the shelf.",
     "Take each day as it comes."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
-   "cue": 71
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 66
+  },
+  {
+   "t": "slopaganda",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-14",
+   "def": [],
+   "ex": [
+    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
+    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
+    "Slopaganda is not a brand new invention."
+   ],
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 3
+  },
+  {
+   "t": "because they can",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-16",
+   "def": [],
+   "ex": [
+    "They want to adopt a child because they can't have a baby.",
+    "People are sickeningly jealous of all Capricorns because they can't be them."
+   ],
+   "at": "2026-12-16T09:31:31.834762Z",
+   "cue": 2
   },
   {
    "t": "gooner",
@@ -264,7 +263,7 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 2
   },
   {
@@ -286,7 +285,7 @@
     "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 12
   },
   {
@@ -307,7 +306,7 @@
     "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
     "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 12
   },
   {
@@ -323,7 +322,7 @@
     "The buzzy term \"crine\" is the intentional misspelling of \"crying,\" which Alphas use to describe extreme laughter.",
     "The buzzy term “crine” is the intentional misspelling of “crying,” which Alphas use to describe extreme laughter."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 5
   },
   {
@@ -342,11 +341,27 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-15T15:29:06.931924Z",
+   "at": "2026-12-16T09:31:31.834762Z",
    "cue": 4
   },
   {
-   "t": "bussy",
+   "t": "lock in",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4
+  },
+  {
+   "t": "delulu",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4
+  },
+  {
+   "t": "meaning",
    "n": 1,
    "src": [
     "google_news"
@@ -362,15 +377,7 @@
    "s": 3
   },
   {
-   "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it bro",
+   "t": "bussy",
    "n": 1,
    "src": [
     "google_news"
@@ -379,6 +386,22 @@
   },
   {
    "t": "maxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "anupamaa",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "clock it bro",
    "n": 1,
    "src": [
     "google_news"
@@ -410,7 +433,7 @@
    "s": 3
   },
   {
-   "t": "postliterate",
+   "t": "to",
    "n": 1,
    "src": [
     "google_news"
@@ -418,10 +441,10 @@
    "s": 3
   },
   {
-   "t": "to",
+   "t": "shrek",
    "n": 1,
    "src": [
-    "google_news"
+    "bing_news"
    ],
    "s": 3
   },
@@ -491,30 +514,6 @@
   },
   {
    "t": "goodfellas",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "salty",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "banned",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "feel old",
    "n": 1,
    "src": [
     "bing_news"
