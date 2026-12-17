@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16T09:31:31.834762Z",
+ "updated": "2026-12-17T01:49:22.862897Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 10,
+   "n": 14,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 14,
+   "s": 18,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -21,8 +21,8 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 19
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 21
   },
   {
    "t": "aura farming",
@@ -43,17 +43,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 22
   },
   {
    "t": "rizz",
-   "n": 6,
+   "n": 5,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 10,
+   "s": 9,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -66,64 +66,31 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 19
-  },
-  {
-   "t": "human",
-   "n": 6,
-   "src": [
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-05",
-   "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
-   ],
-   "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !"
-   ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 6
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 17
   },
   {
    "t": "unc",
-   "n": 4,
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 8,
+   "s": 7,
    "first": "2026-12-15",
    "def": [],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 9
   },
   {
-   "t": "ate",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-15",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 21
-  },
-  {
    "t": "cringe",
-   "n": 2,
+   "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 6,
+   "s": 7,
    "first": "2026-12-05",
    "def": [
     "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
@@ -136,26 +103,44 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 6
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 7
   },
   {
-   "t": "snl",
+   "t": "human",
+   "n": 4,
+   "src": [
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-05",
+   "def": [
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
+   ],
+   "ex": [
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !"
+   ],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 4
+  },
+  {
+   "t": "looksmaxxing",
    "n": 2,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 6,
-   "first": "2026-12-13",
+   "first": "2026-12-17",
    "def": [],
    "ex": [
-    "You're not canceled; you literally just hosted SNL.",
-    "De Niro appeared alongside SNL cast member Ashley Padilla and musical guest Slayyyter .",
-    "SNL captioned the video, \"He said what he said.\"",
-    "The actor said, \"I'm Robert De Niro, and I'll be hosting SNL this week with musical guest Slayyyter.\""
+    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing.",
+    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
+    "Meanwhile, away from his usual looksmaxxing drama, Clavicular's online notoriety continues to land him in legal trouble."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 6
   },
   {
@@ -174,7 +159,7 @@
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 8
   },
   {
@@ -186,8 +171,8 @@
    "s": 5,
    "first": "2026-12-11",
    "def": [
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "“Grinding” refers to putting in repetitive, long hours on a task."
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "\"Grinding\" refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
     "Production came grinding to a halt.",
@@ -195,27 +180,40 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 4
   },
   {
-   "t": "it",
-   "n": 2,
+   "t": "to",
+   "n": 3,
    "src": [
     "google_news"
    ],
-   "s": 4,
-   "first": "2026-12-11",
+   "s": 5,
+   "first": "2026-12-17",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 104
+  },
+  {
+   "t": "huzz",
+   "n": 3,
+   "src": [
+    "bing_news"
+   ],
+   "s": 5,
+   "first": "2026-12-15",
    "def": [
-    "ISO 639-1 language code for Italian",
-    "The third-person singular neuter personal pronoun used to refer to an inanimate object, abstract entity, or non-human living thing"
+    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
    ],
    "ex": [
-    "Take this book and put it on the shelf.",
-    "Take each day as it comes."
+    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
+    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
+    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 66
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 5
   },
   {
    "t": "slopaganda",
@@ -225,30 +223,16 @@
    ],
    "s": 4,
    "first": "2026-12-14",
-   "def": [],
+   "def": [
+    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
+   ],
    "ex": [
     "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
     "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
     "Slopaganda is not a brand new invention."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 3
-  },
-  {
-   "t": "because they can",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-16",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
-   ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 2
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 6
   },
   {
    "t": "gooner",
@@ -263,7 +247,7 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 2
   },
   {
@@ -285,29 +269,21 @@
     "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 12
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 13
   },
   {
-   "t": "skibidi",
+   "t": "bt mat de",
    "n": 2,
    "src": [
-    "bing_news"
+    "google_news"
    ],
    "s": 4,
-   "first": "2026-12-15",
-   "def": [
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
-    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
-   ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 12
+   "first": "2026-12-17",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 2
   },
   {
    "t": "crine",
@@ -322,51 +298,24 @@
     "The buzzy term \"crine\" is the intentional misspelling of \"crying,\" which Alphas use to describe extreme laughter.",
     "The buzzy term “crine” is the intentional misspelling of “crying,” which Alphas use to describe extreme laughter."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 5
   },
   {
-   "t": "huzz",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-15",
-   "def": [
-    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
-   ],
-   "ex": [
-    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
-    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
-    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
-   ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 4
-  },
-  {
-   "t": "lock in",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4
-  },
-  {
-   "t": "delulu",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4
-  },
-  {
-   "t": "meaning",
+   "t": "ate",
    "n": 1,
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-15",
+   "def": [
+    "ISO 639-3 language code for Atemble",
+    "past participle of eat"
+   ],
+   "ex": [],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 20
   },
   {
    "t": "down bad",
@@ -374,10 +323,36 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-17",
+   "def": [
+    "In a difficult situation, despondent",
+    "Romantically or sexually attracted to someone at the expense of one's dignity"
+   ],
+   "ex": [
+    "Lord forgive me, I'm down bad for a white boy again."
+   ],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 1
   },
   {
    "t": "bussy",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "it",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "because they can",
    "n": 1,
    "src": [
     "google_news"
@@ -401,7 +376,23 @@
    "s": 3
   },
   {
+   "t": "snl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "clock it bro",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "no cap bro",
    "n": 1,
    "src": [
     "google_news"
@@ -421,30 +412,6 @@
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "no cap bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "to",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "shrek",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -497,7 +464,39 @@
    "s": 3
   },
   {
-   "t": "looksmaxxing",
+   "t": "skibidi",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ohio",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "lock in",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "delulu",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "glazing",
    "n": 1,
    "src": [
     "bing_news"
@@ -506,14 +505,6 @@
   },
   {
    "t": "s why i",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "goodfellas",
    "n": 1,
    "src": [
     "bing_news"

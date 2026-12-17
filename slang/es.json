@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:31:31.834762Z",
+ "updated": "2026-12-17T01:49:22.862897Z",
  "lang": "es",
  "terms": [
   {
@@ -17,12 +17,12 @@
     "Para entender qué significa farmear aura hay que separar sus dos partes."
    ],
    "ex": [
+    "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet.",
     "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
     "Praticamente qualquer elemento pode transformar-se numa ferramenta para “farmear aura”.",
-    "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade .",
-    "As chamadas batalhas de “aura farming” ou “farmear aura” trouxeram para a rua uma linguagem nascida nas redes sociais."
+    "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade ."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 3
   },
   {
@@ -35,8 +35,29 @@
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 3
+  },
+  {
+   "t": "neumático",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-16",
+   "def": [
+    "¿Alguna vez te has preguntado qué significa XL en un neumático ?",
+    "Ahora sabes qué significa XL en un neumático: carga extra y resistencia mejorada ."
+   ],
+   "ex": [
+    "Un clavo pinchó el neumático.",
+    "El neumático es de otro fabricante.",
+    "Cada tipo de vehículo debe contar con un neumático adaptado a su uso habitual.",
+    "“Con calor el neumático sufre más y se gasta mucho más”, explica Cabanas."
+   ],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 10
   },
   {
    "t": "demure",
@@ -57,7 +78,7 @@
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
     "Tutti ora vorremmo essere un po' “demure”."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 14
   },
   {
@@ -72,7 +93,7 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 2
   },
   {
@@ -89,7 +110,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 1
   },
   {
@@ -107,7 +128,7 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 6
   },
   {
@@ -123,8 +144,21 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 25
+  },
+  {
+   "t": "doomscrolling",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-09",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 2
   },
   {
    "t": "mogging",
@@ -141,8 +175,8 @@
     "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
     "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 6
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 4
   },
   {
    "t": "anotop at",
@@ -154,41 +188,7 @@
    "first": "2026-12-15",
    "def": [],
    "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 1
-  },
-  {
-   "t": "neumático",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-16",
-   "def": [
-    "¿Alguna vez te has preguntado qué significa XL en un neumático ?",
-    "Ahora sabes qué significa XL en un neumático: carga extra y resistencia mejorada ."
-   ],
-   "ex": [
-    "Un clavo pinchó el neumático.",
-    "El neumático es de otro fabricante.",
-    "Cada tipo de vehículo debe contar con un neumático adaptado a su uso habitual.",
-    "“Con calor el neumático sufre más y se gasta mucho más”, explica Cabanas."
-   ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 9
-  },
-  {
-   "t": "doomscrolling",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-09",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 2
   },
   {
@@ -209,7 +209,7 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 2
   },
   {
@@ -230,7 +230,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 5
   },
   {
@@ -252,7 +252,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 5
   },
   {
@@ -274,8 +274,8 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 4
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 3
   },
   {
    "t": "shippear",
@@ -288,16 +288,16 @@
    "def": [
     "Responder a @livhg0 significado de #shippear en la chamacada ????????",
     "De acuerdo con la RAE \"Shippear\" proviene de la palabra en inglés \"relationship\", que significa \"relación\".",
-    "Si es así, ¡entonces ya sabes lo que significa shippear !"
+    "to ship ; to support or approve of a fictional romantic relationship between two characters"
    ],
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "- Shippear (querer que dos personas sean pareja).",
-    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real."
+    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
+    "- Shippear (querer que dos personas sean pareja)."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 3
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 4
   },
   {
    "t": "delulu",
@@ -308,18 +308,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
     "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês).",
+    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
     "Delulu vem de “delusional”, que, em português, significa “delirante”."
    ],
    "ex": [
-    "Delulu é uma abreviação informal de delusional.",
     "Exemplo: alguém interpretar uma curtida como prova de interesse amoroso pode ser chamado de delulu em tom de brincadeira.",
     "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos.",
-    "Você sabe o que é ser “delulu” ?"
+    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
+    "Delulu é uma abreviação informal de delusional."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
-   "cue": 4
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 3
   },
   {
    "t": "prime",
@@ -340,7 +340,7 @@
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
     "No es la primera vez que sucede algo así."
    ],
-   "at": "2026-12-16T09:31:31.834762Z",
+   "at": "2026-12-17T01:49:22.862897Z",
    "cue": 4
   },
   {
@@ -352,7 +352,7 @@
    "s": 3
   },
   {
-   "t": "chats",
+   "t": "aura",
    "n": 1,
    "src": [
     "bing_news"
@@ -360,7 +360,15 @@
    "s": 3
   },
   {
-   "t": "aura",
+   "t": "padrear",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "padre",
    "n": 1,
    "src": [
     "bing_news"
