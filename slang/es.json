@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:49:22.862897Z",
+ "updated": "2026-12-18T00:45:44.446021Z",
  "lang": "es",
  "terms": [
   {
@@ -12,31 +12,18 @@
    "s": 7,
    "first": "2026-11-18",
    "def": [
-    "Mas o que significa exatamente “farmear aura” e porque é que há adolescentes a competir para a conseguir?",
-    "to aura farm",
-    "Para entender qué significa farmear aura hay que separar sus dos partes."
+    "En el lenguaje juvenil, 'farmear aura' significa ganar puntos imaginarios de carisma o popularidad .",
+    "Entre los mayores de 55 años que han escuchado 'farmear aura', el 62 por ciento afirma conocer su significado.",
+    "Mas o que significa exatamente “farmear aura” e porque é que há adolescentes a competir para a conseguir?"
    ],
    "ex": [
-    "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet.",
     "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
-    "Praticamente qualquer elemento pode transformar-se numa ferramenta para “farmear aura”.",
-    "“Farmear aura” consiste, portanto, em fazer ou mostrar algo que permita ganhar simbolicamente pontos de carisma, estilo ou popularidade ."
+    "El 60,8 por ciento de los encuestados reconoce haber escuchado alguna vez la expresión 'farmear aura'.",
+    "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet.",
+    "Praticamente qualquer elemento pode transformar-se numa ferramenta para “farmear aura”."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 3
-  },
-  {
-   "t": "slopaganda",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-01",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 3
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 5
   },
   {
    "t": "neumático",
@@ -47,17 +34,18 @@
    "s": 4,
    "first": "2026-12-16",
    "def": [
+    "¿Qué significa el punto rojo y amarillo de los neumáticos?",
     "¿Alguna vez te has preguntado qué significa XL en un neumático ?",
     "Ahora sabes qué significa XL en un neumático: carga extra y resistencia mejorada ."
    ],
    "ex": [
-    "Un clavo pinchó el neumático.",
-    "El neumático es de otro fabricante.",
-    "Cada tipo de vehículo debe contar con un neumático adaptado a su uso habitual.",
-    "“Con calor el neumático sufre más y se gasta mucho más”, explica Cabanas."
+    "Al revisar un neumático recién comprado, es habitual encontrar pequeñas marcas de color.",
+    "¿Te has fijado en los pequeños puntos de color que traen los neumáticos nuevos?",
+    "Esto ayuda a mejorar la estabilidad, reducir vibraciones y aumentar la vida útil del neumático.",
+    "Un clavo pinchó el neumático."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 10
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 12
   },
   {
    "t": "demure",
@@ -74,12 +62,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 14
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 9
   },
   {
    "t": "six seven",
@@ -93,8 +81,8 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 2
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 4
   },
   {
    "t": "mbappé special",
@@ -110,7 +98,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 1
   },
   {
@@ -128,8 +116,8 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 6
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 5
   },
   {
    "t": "si",
@@ -144,8 +132,8 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 25
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 21
   },
   {
    "t": "doomscrolling",
@@ -157,26 +145,21 @@
    "first": "2026-12-09",
    "def": [],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 2
   },
   {
-   "t": "mogging",
+   "t": "slopaganda",
    "n": 1,
    "src": [
     "google_news"
    ],
    "s": 3,
-   "first": "2026-11-18",
+   "first": "2026-12-01",
    "def": [],
-   "ex": [
-    "Si alguien sostiene que otra persona está “mogging” al resto en una reunión, indica que sobresale de manera evidente.",
-    "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri .",
-    "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
-    "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás."
-   ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 4
+   "ex": [],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 2
   },
   {
    "t": "anotop at",
@@ -187,9 +170,11 @@
    "s": 3,
    "first": "2026-12-15",
    "def": [],
-   "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 2
+   "ex": [
+    "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 3
   },
   {
    "t": "divorciada",
@@ -209,8 +194,8 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 2
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 1
   },
   {
    "t": "alv",
@@ -230,7 +215,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 5
   },
   {
@@ -252,7 +237,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 5
   },
   {
@@ -274,7 +259,7 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 3
   },
   {
@@ -293,10 +278,10 @@
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real.",
-    "- Shippear (querer que dos personas sean pareja)."
+    "- Shippear (querer que dos personas sean pareja).",
+    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 4
   },
   {
@@ -308,18 +293,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "Delulu vem de “delusional”, que, em português, significa “delirante”.",
     "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês).",
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
-    "Delulu vem de “delusional”, que, em português, significa “delirante”."
+    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?"
    ],
    "ex": [
+    "Você sabe o que é ser “delulu” ?",
+    "Delulu é uma abreviação informal de delusional.",
     "Exemplo: alguém interpretar uma curtida como prova de interesse amoroso pode ser chamado de delulu em tom de brincadeira.",
-    "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos.",
-    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
-    "Delulu é uma abreviação informal de delusional."
+    "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 3
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 4
   },
   {
    "t": "prime",
@@ -335,12 +320,12 @@
     "second-person singular imperative"
    ],
    "ex": [
-    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
     "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así."
+    "No es la primera vez que sucede algo así.",
+    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 4
   },
   {
@@ -349,26 +334,29 @@
    "src": [
     "bing_news"
    ],
+   "s": 3,
+   "first": "2026-12-18",
+   "def": [
+    "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear ."
+   ],
+   "ex": [
+    "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
+    "Esta acción tiene un nombre y se llama ghostear.",
+    "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura."
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 3
+  },
+  {
+   "t": "chats",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
    "s": 3
   },
   {
    "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "padrear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "padre",
    "n": 1,
    "src": [
     "bing_news"
@@ -406,6 +394,24 @@
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "mogging",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [],
+   "ex": [
+    "Si alguien sostiene que otra persona está “mogging” al resto en una reunión, indica que sobresale de manera evidente.",
+    "Su TikTok e Instagram, mogging viene utilizzato soprattutto per commentare fotografie, video e situazioni in cui qualcuno sembra avere una marcia in più rispetto agli altri .",
+    "Aunque en la actualidad se utiliza con tono humorístico, “mogging” tiene antecedentes en comunidades digitales masculinas.",
+    "Si alguien afirma que una persona está “mogging” al resto en una reunión, suele señalar que sobresale de manera evidente frente a los demás."
+   ],
+   "at": "2026-12-17T01:49:22.862897Z",
+   "cue": 4
   },
   {
    "t": "bibi",

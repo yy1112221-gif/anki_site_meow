@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:49:22.862897Z",
+ "updated": "2026-12-18T00:45:44.446021Z",
  "lang": "en",
  "terms": [
   {
@@ -21,8 +21,8 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 21
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 20
   },
   {
    "t": "aura farming",
@@ -43,17 +43,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 22
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 21
   },
   {
    "t": "rizz",
-   "n": 5,
+   "n": 6,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 9,
+   "s": 10,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -66,21 +66,21 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 17
   },
   {
    "t": "unc",
-   "n": 3,
+   "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 8,
    "first": "2026-12-15",
    "def": [],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 9
   },
   {
@@ -103,27 +103,46 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 7
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 8
   },
   {
-   "t": "human",
+   "t": "grinding",
    "n": 4,
    "src": [
     "google_news"
    ],
    "s": 6,
-   "first": "2026-12-05",
+   "first": "2026-12-11",
    "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "\"Grinding\" refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !"
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often.",
+    "While some may find repetitive grinding soothing and even addictive, others may find it mind-numbing and frustrating.",
+    "Production came grinding to a halt."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 4
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 5
+  },
+  {
+   "t": "ate",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-15",
+   "def": [
+    "ISO 639-3 language code for Atemble",
+    "past participle of eat"
+   ],
+   "ex": [],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 19
   },
   {
    "t": "looksmaxxing",
@@ -134,14 +153,17 @@
    ],
    "s": 6,
    "first": "2026-12-17",
-   "def": [],
-   "ex": [
-    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing.",
-    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
-    "Meanwhile, away from his usual looksmaxxing drama, Clavicular's online notoriety continues to land him in legal trouble."
+   "def": [
+    "Looksmaxxing means trying to make yourself as attractive as possible – through grooming, fitness and, at the more extreme end, pseudoscientific practices."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 6
+   "ex": [
+    "The early looksmaxxing crowd was mostly young men, including some in the manosphere.",
+    "The first big one was “looksmaxxing”, which took shape on Reddit and other forums.",
+    "Nevertheless, the mockery alone implies the troubling nature of looksmaxxing.",
+    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing."
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 3
   },
   {
    "t": "clock it",
@@ -159,28 +181,7 @@
     "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
     "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 8
-  },
-  {
-   "t": "grinding",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-11",
-   "def": [
-    "“Grinding” refers to putting in repetitive, long hours on a task.",
-    "\"Grinding\" refers to putting in repetitive, long hours on a task."
-   ],
-   "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
-   ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 4
   },
   {
@@ -193,8 +194,8 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 104
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 105
   },
   {
    "t": "huzz",
@@ -212,7 +213,7 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 5
   },
   {
@@ -227,12 +228,26 @@
     "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
    ],
    "ex": [
-    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting.",
-    "The winner is “slopaganda.” It beat three other finalists in a year dominated by AI and online life.",
-    "Slopaganda is not a brand new invention."
+    "Not all slopaganda includes Trump, although a lot sure does.",
+    "He later reposted a slopaganda image of himself sitting in a plane full of cats and ducks.",
+    "But even if slopaganda seems obviously unreal, it still can cause problems, the Oxford University Press said.",
+    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting."
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 6
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 4
+  },
+  {
+   "t": "because they can",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-18",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 2
   },
   {
    "t": "gooner",
@@ -247,7 +262,26 @@
     "An individual addicted to sexual or sexualized content"
    ],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 2
+  },
+  {
+   "t": "human",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "Of or belonging to the species Homo sapiens or its closest relatives",
+    "Having the nature or attributes of a human being"
+   ],
+   "ex": [
+    "To err is human ; to forgive, divine.",
+    "She's only human , so give her a break !"
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 2
   },
   {
@@ -269,8 +303,8 @@
     "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
    ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 13
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 12
   },
   {
    "t": "bt mat de",
@@ -282,8 +316,28 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
+   "at": "2026-12-18T00:45:44.446021Z",
    "cue": 2
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-18",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
+   ],
+   "ex": [
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 12
   },
   {
    "t": "crine",
@@ -291,31 +345,15 @@
    "src": [
     "bing_news"
    ],
-   "s": 4,
-   "first": "2026-12-15",
-   "def": [],
-   "ex": [
-    "The buzzy term \"crine\" is the intentional misspelling of \"crying,\" which Alphas use to describe extreme laughter.",
-    "The buzzy term “crine” is the intentional misspelling of “crying,” which Alphas use to describe extreme laughter."
-   ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 5
+   "s": 4
   },
   {
-   "t": "ate",
+   "t": "werwulf",
    "n": 1,
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-15",
-   "def": [
-    "ISO 639-3 language code for Atemble",
-    "past participle of eat"
-   ],
-   "ex": [],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 20
+   "s": 3
   },
   {
    "t": "down bad",
@@ -323,17 +361,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-17",
-   "def": [
-    "In a difficult situation, despondent",
-    "Romantically or sexually attracted to someone at the expense of one's dignity"
-   ],
-   "ex": [
-    "Lord forgive me, I'm down bad for a white boy again."
-   ],
-   "at": "2026-12-17T01:49:22.862897Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "bussy",
@@ -352,22 +380,6 @@
    "s": 3
   },
   {
-   "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "maxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "anupamaa",
    "n": 1,
    "src": [
@@ -377,6 +389,14 @@
   },
   {
    "t": "snl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "maxxing",
    "n": 1,
    "src": [
     "google_news"
@@ -464,14 +484,6 @@
    "s": 3
   },
   {
-   "t": "skibidi",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "ohio",
    "n": 1,
    "src": [
@@ -497,14 +509,6 @@
   },
   {
    "t": "glazing",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "s why i",
    "n": 1,
    "src": [
     "bing_news"
