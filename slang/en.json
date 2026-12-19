@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:45:44.446021Z",
+ "updated": "2026-12-19T00:39:29.073911Z",
  "lang": "en",
  "terms": [
   {
@@ -21,7 +21,7 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 20
   },
   {
@@ -43,8 +43,8 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 21
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 25
   },
   {
    "t": "rizz",
@@ -66,22 +66,8 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 17
-  },
-  {
-   "t": "unc",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-15",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 9
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 19
   },
   {
    "t": "cringe",
@@ -103,7 +89,7 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 8
   },
   {
@@ -119,30 +105,13 @@
     "\"Grinding\" refers to putting in repetitive, long hours on a task."
    ],
    "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
     "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often.",
-    "While some may find repetitive grinding soothing and even addictive, others may find it mind-numbing and frustrating.",
-    "Production came grinding to a halt."
+    "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
-  },
-  {
-   "t": "ate",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-15",
-   "def": [
-    "ISO 639-3 language code for Atemble",
-    "past participle of eat"
-   ],
-   "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 19
   },
   {
    "t": "looksmaxxing",
@@ -154,35 +123,31 @@
    "s": 6,
    "first": "2026-12-17",
    "def": [
+    "Origins and risks Vs. feminine beauty expectations Seeing a doctor Summary Looksmaxxing is an online trend that describes self-enhancement practices typically followed by young men.",
     "Looksmaxxing means trying to make yourself as attractive as possible – through grooming, fitness and, at the more extreme end, pseudoscientific practices."
    ],
    "ex": [
-    "The early looksmaxxing crowd was mostly young men, including some in the manosphere.",
-    "The first big one was “looksmaxxing”, which took shape on Reddit and other forums.",
-    "Nevertheless, the mockery alone implies the troubling nature of looksmaxxing.",
-    "She thinks more rules are needed to rein in social media platforms that promote looksmaxxing."
+    "Looksmaxxing content typically exists in forums on the internet and across social media.",
+    "Viewing looksmaxxing content may have an effect on the mental health of young men.",
+    "Looksmaxxing can range from a new haircut to undergoing cosmetic surgery.",
+    "The early looksmaxxing crowd was mostly young men, including some in the manosphere."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 3
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 5
   },
   {
-   "t": "clock it",
-   "n": 3,
+   "t": "delulu",
+   "n": 2,
    "src": [
+    "bing_news",
     "google_news"
    ],
-   "s": 5,
-   "first": "2026-12-05",
-   "def": [
-    "Here's what it means and how it became the basis for many memes.\",\"headline\":\"What Is The 'Clock It' Meme?",
-    "A congratulation of success"
-   ],
-   "ex": [
-    "In this context, phrases such as \"clock it\" and \"clock that tea\" function as affirmations, signaling agreement with or praise for someone's observation.",
-    "For the full history of Clock It, be sure to check out Know Your Meme's encyclopedia entry for more information."
-   ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 4
+   "s": 6,
+   "first": "2026-12-19",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 9
   },
   {
    "t": "to",
@@ -194,7 +159,7 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 105
   },
   {
@@ -213,7 +178,27 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 5
+  },
+  {
+   "t": "bussy",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-19",
+   "def": [
+    "Want to know what bussy means, and how you might use the term in your sex life?",
+    "In the process, he learned what the word \"bussy\" — a sexual slang word sometimes used in gay communities — means."
+   ],
+   "ex": [
+    "Because for some, saying “bussy” mid-coitus is a bit beyond the pale.",
+    "\"Damn jack antonoff come produce this bussy,\" the tweet reads.",
+    "But it's not just the definition of “bussy” that may vary, depending on who you ask."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
   },
   {
@@ -233,8 +218,8 @@
     "But even if slopaganda seems obviously unreal, it still can cause problems, the Oxford University Press said.",
     "Slopaganda is about content built to persuade, often with AI doing the heavy lifting."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 4
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 3
   },
   {
    "t": "because they can",
@@ -245,8 +230,11 @@
    "s": 4,
    "first": "2026-12-18",
    "def": [],
-   "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "ex": [
+    "They want to adopt a child because they can't have a baby.",
+    "People are sickeningly jealous of all Capricorns because they can't be them."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 2
   },
   {
@@ -261,9 +249,28 @@
     "An individual who practices gooning ( a form of masturbation that involves edging for a long period of time )",
     "An individual addicted to sexual or sexualized content"
    ],
-   "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 2
+   "ex": [
+    "Zane adds that gooners may also choose to engage solo and then seek out community support.",
+    "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
+    "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 4
+  },
+  {
+   "t": "snl",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-19",
+   "def": [],
+   "ex": [
+    "You're not canceled; you literally just hosted SNL."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 4
   },
   {
    "t": "human",
@@ -281,8 +288,8 @@
     "To err is human ; to forgive, divine.",
     "She's only human , so give her a break !"
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 2
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 3
   },
   {
    "t": "huss",
@@ -303,7 +310,7 @@
     "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
     "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 12
   },
   {
@@ -316,28 +323,8 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 2
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-18",
-   "def": [
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
-    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
-   ],
-   "ex": [
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
-   ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 12
   },
   {
    "t": "crine",
@@ -345,10 +332,29 @@
    "src": [
     "bing_news"
    ],
-   "s": 4
+   "s": 4,
+   "first": "2026-12-19",
+   "def": [
+    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
+    "To wither , wilt , shrivel",
+    "Hair of the head"
+   ],
+   "ex": [
+    "It's often written as \"I'm crine\" or \"I'm crine son.\""
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 4
   },
   {
    "t": "werwulf",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ate",
    "n": 1,
    "src": [
     "google_news"
@@ -364,15 +370,7 @@
    "s": 3
   },
   {
-   "t": "bussy",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "it",
+   "t": "maxxing",
    "n": 1,
    "src": [
     "google_news"
@@ -381,22 +379,6 @@
   },
   {
    "t": "anupamaa",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "snl",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "maxxing",
    "n": 1,
    "src": [
     "google_news"
@@ -432,6 +414,30 @@
    "n": 1,
    "src": [
     "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "clock it",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "spill it",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
    "s": 3
   },
@@ -484,7 +490,15 @@
    "s": 3
   },
   {
-   "t": "ohio",
+   "t": "skibidi",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "unc",
    "n": 1,
    "src": [
     "bing_news"
@@ -493,14 +507,6 @@
   },
   {
    "t": "lock in",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "delulu",
    "n": 1,
    "src": [
     "bing_news"
@@ -640,26 +646,6 @@
    ],
    "at": "2026-12-08T07:09:24.175827Z",
    "cue": 3
-  },
-  {
-   "t": "tea",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-06",
-   "def": [
-    "ISO 639-3 language code for Temiar",
-    "The tea plant ( Camellia sinensis ); a variety of this plant"
-   ],
-   "ex": [
-    "Darjeeling tea is grown in India.",
-    "We put together definitions for each one and selected videos of teachers explaining how this inscrutable, secret language is used in schools.",
-    "Some teachers think slang is distracting, even going as far in some cases to ban it from the classroom ."
-   ],
-   "at": "2026-12-06T22:07:35.211235Z",
-   "cue": 8
   },
   {
    "t": "or",

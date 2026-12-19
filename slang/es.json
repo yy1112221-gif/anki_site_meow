@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:45:44.446021Z",
+ "updated": "2026-12-19T00:39:29.073911Z",
  "lang": "es",
  "terms": [
   {
@@ -22,8 +22,30 @@
     "A expressão \"farmear aura\" se tornou um dos novos códigos da cultura da internet.",
     "Praticamente qualquer elemento pode transformar-se numa ferramenta para “farmear aura”."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
+  },
+  {
+   "t": "demure",
+   "n": 3,
+   "src": [
+    "bing_news"
+   ],
+   "s": 5,
+   "first": "2026-11-18",
+   "def": [
+    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
+    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
+    "Pero, ¿qué significa 'demure' exactamente?"
+   ],
+   "ex": [
+    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
+    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 8
   },
   {
    "t": "neumático",
@@ -39,35 +61,13 @@
     "Ahora sabes qué significa XL en un neumático: carga extra y resistencia mejorada ."
    ],
    "ex": [
-    "Al revisar un neumático recién comprado, es habitual encontrar pequeñas marcas de color.",
-    "¿Te has fijado en los pequeños puntos de color que traen los neumáticos nuevos?",
-    "Esto ayuda a mejorar la estabilidad, reducir vibraciones y aumentar la vida útil del neumático.",
-    "Un clavo pinchó el neumático."
+    "Un clavo pinchó el neumático.",
+    "El neumático es de otro fabricante.",
+    "Cada tipo de vehículo debe contar con un neumático adaptado a su uso habitual.",
+    "Este código lo encontramos en el flanco del neumático ."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 12
-  },
-  {
-   "t": "demure",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
-    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
-    "Pero, ¿qué significa 'demure' exactamente?"
-   ],
-   "ex": [
-    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
-   ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 9
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 2
   },
   {
    "t": "six seven",
@@ -81,7 +81,7 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 4
   },
   {
@@ -98,7 +98,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 1
   },
   {
@@ -116,7 +116,7 @@
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
   },
   {
@@ -132,8 +132,8 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 21
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 20
   },
   {
    "t": "doomscrolling",
@@ -144,9 +144,13 @@
    "s": 3,
    "first": "2026-12-09",
    "def": [],
-   "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 2
+   "ex": [
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling.",
+    "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 1
   },
   {
    "t": "slopaganda",
@@ -158,7 +162,7 @@
    "first": "2026-12-01",
    "def": [],
    "ex": [],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 2
   },
   {
@@ -173,29 +177,8 @@
    "ex": [
     "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 3
-  },
-  {
-   "t": "divorciada",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-25",
-   "def": [
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
-    "female equivalent of divorciado",
-    "feminine singular of divorciado"
-   ],
-   "ex": [
-    "Para ellos, divorciada no se está, se es.",
-    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
-    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
-   ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 1
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 4
   },
   {
    "t": "alv",
@@ -206,16 +189,16 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "¿Qué significa “ALV” en los mensajes de WhatsApp?",
     "initialism of a la verga",
-    "Qué significa ALV para los jóvenes",
-    "Te explicamos el verdadero significado de las siglas virales ‘ALV’ Que los jóvenes tienen su propio idioma parece una realidad universal."
+    "Qué significa ALV para los jóvenes"
    ],
    "ex": [
     "Esto es lo que ha pasado con las siglas ‘ALV’ .",
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
   },
   {
@@ -237,7 +220,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
   },
   {
@@ -259,8 +242,8 @@
     "Sin embargo, existen otros NPC que, por el contrario, son aliados y ayudan a los principales.",
     "Partiendo del lenguaje de gamers , NPC no pareciera ser un insulto o un adjetivo descalificativo."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
-   "cue": 3
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 2
   },
   {
    "t": "shippear",
@@ -277,11 +260,11 @@
    ],
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
-    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "- Shippear (querer que dos personas sean pareja).",
-    "En pocas palabras, shippear es unir a dos personas en un romance aunque no sea real."
+    "Fundéu propone alternativas como emparejar o emparejamiento, aunque shippear se ha extendido en el lenguaje de los fandoms.",
+    "También se puede shippear a una pareja que ya existe dentro de la obra y desear que siga junta.",
+    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 4
   },
   {
@@ -303,7 +286,7 @@
     "Exemplo: alguém interpretar uma curtida como prova de interesse amoroso pode ser chamado de delulu em tom de brincadeira.",
     "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 4
   },
   {
@@ -320,12 +303,12 @@
     "second-person singular imperative"
    ],
    "ex": [
+    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
     "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así.",
-    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii."
+    "Para ver los comentarios de nuestros socias y socios, primero tienes que iniciar sesión o registrarte ."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 4
   },
   {
@@ -344,7 +327,7 @@
     "Esta acción tiene un nombre y se llama ghostear.",
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura."
    ],
-   "at": "2026-12-18T00:45:44.446021Z",
+   "at": "2026-12-19T00:39:29.073911Z",
    "cue": 3
   },
   {
@@ -353,7 +336,19 @@
    "src": [
     "bing_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-19",
+   "def": [
+    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?"
+   ],
+   "ex": [
+    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
+    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
+    "El punto verde ayuda a localizar los mensajes o chats pendientes por leer.",
+    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones."
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 5
   },
   {
    "t": "aura",
@@ -394,6 +389,27 @@
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "divorciada",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-25",
+   "def": [
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
+    "female equivalent of divorciado",
+    "feminine singular of divorciado"
+   ],
+   "ex": [
+    "Para ellos, divorciada no se está, se es.",
+    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
+    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
+   ],
+   "at": "2026-12-18T00:45:44.446021Z",
+   "cue": 1
   },
   {
    "t": "mogging",
