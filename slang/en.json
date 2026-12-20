@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T00:39:29.073911Z",
+ "updated": "2026-12-19T23:55:18.557010Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 14,
+   "n": 13,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 18,
+   "s": 17,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -21,8 +21,8 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 20
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 19
   },
   {
    "t": "aura farming",
@@ -43,7 +43,7 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 25
   },
   {
@@ -66,8 +66,8 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 19
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 20
   },
   {
    "t": "cringe",
@@ -89,29 +89,27 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 8
   },
   {
-   "t": "grinding",
-   "n": 4,
+   "t": "tea",
+   "n": 2,
    "src": [
+    "bing_news",
     "google_news"
    ],
    "s": 6,
-   "first": "2026-12-11",
+   "first": "2026-12-19",
    "def": [
-    "“Grinding” refers to putting in repetitive, long hours on a task.",
-    "\"Grinding\" refers to putting in repetitive, long hours on a task."
+    "ISO 639-3 language code for Temiar",
+    "The tea plant ( Camellia sinensis ); a variety of this plant"
    ],
    "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
+    "Darjeeling tea is grown in India."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 5
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 8
   },
   {
    "t": "looksmaxxing",
@@ -123,16 +121,17 @@
    "s": 6,
    "first": "2026-12-17",
    "def": [
+    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )",
     "Origins and risks Vs. feminine beauty expectations Seeing a doctor Summary Looksmaxxing is an online trend that describes self-enhancement practices typically followed by young men.",
     "Looksmaxxing means trying to make yourself as attractive as possible – through grooming, fitness and, at the more extreme end, pseudoscientific practices."
    ],
    "ex": [
-    "Looksmaxxing content typically exists in forums on the internet and across social media.",
-    "Viewing looksmaxxing content may have an effect on the mental health of young men.",
-    "Looksmaxxing can range from a new haircut to undergoing cosmetic surgery.",
-    "The early looksmaxxing crowd was mostly young men, including some in the manosphere."
+    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
+    "Nevertheless, the mockery alone implies the troubling nature of looksmaxxing.",
+    "Meanwhile, away from his usual looksmaxxing drama, Clavicular's online notoriety continues to land him in legal trouble.",
+    "Looksmaxxing content typically exists in forums on the internet and across social media."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 5
   },
   {
@@ -144,10 +143,35 @@
    ],
    "s": 6,
    "first": "2026-12-19",
-   "def": [],
+   "def": [
+    "Delusional",
+    "Delusion ; delusional attitudes or thoughts"
+   ],
    "ex": [],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 9
+  },
+  {
+   "t": "grinding",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-11",
+   "def": [
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "The action of grinding together or crushing into small particles ; the sound of this action"
+   ],
+   "ex": [
+    "Ominous creakings and grindings came from the innards of the machine.",
+    "Grinding sometimes involves tight tolerances on the order of a few microns.",
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
+   ],
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 4
   },
   {
    "t": "to",
@@ -159,8 +183,8 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 105
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 109
   },
   {
    "t": "huzz",
@@ -178,7 +202,7 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 5
   },
   {
@@ -195,11 +219,12 @@
    ],
    "ex": [
     "Because for some, saying “bussy” mid-coitus is a bit beyond the pale.",
-    "\"Damn jack antonoff come produce this bussy,\" the tweet reads.",
-    "But it's not just the definition of “bussy” that may vary, depending on who you ask."
+    "But it's not just the definition of “bussy” that may vary, depending on who you ask.",
+    "As with most things, “bussy” has both enthusiasts and detractors.",
+    "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 5
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 7
   },
   {
    "t": "slopaganda",
@@ -213,12 +238,12 @@
     "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
    ],
    "ex": [
-    "Not all slopaganda includes Trump, although a lot sure does.",
-    "He later reposted a slopaganda image of himself sitting in a plane full of cats and ducks.",
-    "But even if slopaganda seems obviously unreal, it still can cause problems, the Oxford University Press said.",
-    "Slopaganda is about content built to persuade, often with AI doing the heavy lifting."
+    "A decade later, the recognition of slopaganda brings the story full circle.",
+    "Slopaganda may not inform us, but it still shapes our opinions.",
+    "This is what makes slopaganda more than a passing trend.",
+    "Not all slopaganda includes Trump, although a lot sure does."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 3
   },
   {
@@ -234,7 +259,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 2
   },
   {
@@ -254,8 +279,8 @@
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 4
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 2
   },
   {
    "t": "snl",
@@ -269,49 +294,8 @@
    "ex": [
     "You're not canceled; you literally just hosted SNL."
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 4
-  },
-  {
-   "t": "human",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "Of or belonging to the species Homo sapiens or its closest relatives",
-    "Having the nature or attributes of a human being"
-   ],
-   "ex": [
-    "To err is human ; to forgive, divine.",
-    "She's only human , so give her a break !"
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 3
-  },
-  {
-   "t": "huss",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-11-20",
-   "def": [
-    "But what exactly does \"huss\" mean, and where did it come from?",
-    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
-    "A dogfish"
-   ],
-   "ex": [
-    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
-    "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing.",
-    "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
-    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 12
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 6
   },
   {
    "t": "bt mat de",
@@ -323,7 +307,7 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 2
   },
   {
@@ -342,7 +326,7 @@
    "ex": [
     "It's often written as \"I'm crine\" or \"I'm crine son.\""
    ],
-   "at": "2026-12-19T00:39:29.073911Z",
+   "at": "2026-12-19T23:55:18.557010Z",
    "cue": 4
   },
   {
@@ -351,7 +335,15 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-19",
+   "def": [],
+   "ex": [
+    "Werwulf will be the third time that Eggers has partnered with Focus Features to release a film.",
+    "Werwulf will be released in theaters on Christmas Day 2026."
+   ],
+   "at": "2026-12-19T23:55:18.557010Z",
+   "cue": 1
   },
   {
    "t": "ate",
@@ -370,7 +362,23 @@
    "s": 3
   },
   {
+   "t": "office cat",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "maxxing",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "human",
    "n": 1,
    "src": [
     "google_news"
@@ -402,6 +410,14 @@
    "s": 3
   },
   {
+   "t": "it",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "breadcrumber",
    "n": 1,
    "src": [
@@ -422,14 +438,6 @@
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tea",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -482,6 +490,14 @@
    "s": 3
   },
   {
+   "t": "unc",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "bruh",
    "n": 1,
    "src": [
@@ -498,7 +514,7 @@
    "s": 3
   },
   {
-   "t": "unc",
+   "t": "ohio",
    "n": 1,
    "src": [
     "bing_news"
@@ -506,20 +522,26 @@
    "s": 3
   },
   {
-   "t": "lock in",
-   "n": 1,
+   "t": "huss",
+   "n": 2,
    "src": [
-    "bing_news"
+    "google_news"
    ],
-   "s": 3
-  },
-  {
-   "t": "glazing",
-   "n": 1,
-   "src": [
-    "bing_news"
+   "s": 4,
+   "first": "2026-11-20",
+   "def": [
+    "But what exactly does \"huss\" mean, and where did it come from?",
+    "In memes, the term \"huss\" is used to refer to the act of sprinting or exerting yourself in some other way.",
+    "A dogfish"
    ],
-   "s": 3
+   "ex": [
+    "While telling the story, he's seen \"hussing\" while dribbling a basketball.",
+    "As a verb, \"hussing\" is used to describe the act of sprinting or exerting yourself with controlled breathing.",
+    "For the full history of Huss, be sure to check out Know Your Meme's encyclopedia entry for more information.",
+    "Throughout the video, while telling the story, we see him dribbling a basketball and yelling, \"Huss, huss, huss!\""
+   ],
+   "at": "2026-12-19T00:39:29.073911Z",
+   "cue": 12
   },
   {
    "t": "ship",
