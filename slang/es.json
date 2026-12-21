@@ -1,14 +1,15 @@
 {
- "updated": "2026-12-19T23:55:18.557010Z",
+ "updated": "2026-12-21T00:29:03.293517Z",
  "lang": "es",
  "terms": [
   {
    "t": "farmear aura",
-   "n": 2,
+   "n": 3,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 4,
+   "s": 7,
    "first": "2026-11-18",
    "def": [
     "En el lenguaje juvenil, 'farmear aura' significa ganar puntos imaginarios de carisma o popularidad .",
@@ -21,8 +22,8 @@
     "“Farmear aura”, “tirar factos”, “tiene alto lore” o “ entró la balubi”.",
     "El 60,8 por ciento de los encuestados reconoce haber escuchado alguna vez la expresión 'farmear aura'."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 3
   },
   {
    "t": "demure",
@@ -39,12 +40,105 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
+    "Tutti ora vorremmo essere un po' “demure”."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 9
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 14
+  },
+  {
+   "t": "six seven",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-11",
+   "def": [
+    "Six seven ha un significato preciso?"
+   ],
+   "ex": [],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 2
+  },
+  {
+   "t": "mbappé special",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-11",
+   "def": [
+    "En 2026, expresiones como “ farmear aura ”, “facto”, “six seven” y “Mbappé special” se instalaron entre los términos más utilizados por los adolescentes."
+   ],
+   "ex": [
+    "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 1
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "if , whether",
+    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
+   ],
+   "ex": [],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 19
+  },
+  {
+   "t": "doomscrolling",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-09",
+   "def": [],
+   "ex": [
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling.",
+    "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 1
+  },
+  {
+   "t": "slopaganda",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-21",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 1
+  },
+  {
+   "t": "anotop at",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-15",
+   "def": [],
+   "ex": [
+    "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 3
   },
   {
    "t": "divorciada",
@@ -64,29 +158,8 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 2
-  },
-  {
-   "t": "alv",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "¿Qué significa “ALV” en los mensajes de WhatsApp?",
-    "initialism of a la verga",
-    "Qué significa ALV para los jóvenes"
-   ],
-   "ex": [
-    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
-    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
-    "Las siglas 'ALV' son un ejemplo."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
   },
   {
    "t": "cringe",
@@ -97,18 +170,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "El subreddit r/cringe, activo desde principios de los 2010, consolidó el término como categoría.",
-    "“Cringe” no es un acrónimo, sino una palabra que en inglés significa “encogerse” o “sentir vergüenza ajena”.",
-    "Entre los nuevos modismos, está el término “cringe” ."
+    "Entre los nuevos modismos, está el término “cringe” .",
+    "Cringe: cuál es su significado Ahora dicen “me da cringe” .",
+    "El subreddit r/cringe, activo desde principios de los 2010, consolidó el término como categoría."
    ],
    "ex": [
     "La RAE recomienda sustituir cringe por vergüenza ajena, grima o dentera según el contexto.",
-    "Tanto FOMO como cringe reflejan cómo se comunican las nuevas generaciones: rápido, directo y con códigos compartidos en Internet.",
-    "Si alguien hace un comentario fuera de lugar, exagerado o intenta ser gracioso sin lograrlo, es común leer en los comentarios: “Qué cringe”.",
-    "El anterior “me da vergüenza ajena” es el actual “me da cringe” ."
+    "El anterior “me da vergüenza ajena” es el actual “me da cringe” .",
+    "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
+    "Tanto FOMO como cringe reflejan cómo se comunican las nuevas generaciones: rápido, directo y con códigos compartidos en Internet."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 7
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 5
   },
   {
    "t": "npc",
@@ -124,12 +197,12 @@
     "Sin embargo, su significado original es mucho más sencillo y no tiene necesariamente una connotación negativa: un NPC es, simplemente, un personaje que no controla el jugador ."
    ],
    "ex": [
+    "- NPC (persona que actúa sin personalidad o de modo automático).",
     "Sobre el registro: NPC es coloquial-juvenil y funciona bien en redes, chats y conversaciones informales.",
     "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
-    "Merriam-Webster documenta la abreviatura NPC desde esa misma década.",
-    "- NPC (persona que actúa sin personalidad o de modo automático)."
+    "Merriam-Webster documenta la abreviatura NPC desde esa misma década."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 3
   },
   {
@@ -147,12 +220,12 @@
    ],
    "ex": [
     "Shippear es desear que dos personas estén en una relación de pareja.",
-    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales.",
-    "- Shippear (querer que dos personas sean pareja).",
-    "Fundéu propone alternativas como emparejar o emparejamiento, aunque shippear se ha extendido en el lenguaje de los fandoms."
+    "Fundéu propone alternativas como emparejar o emparejamiento, aunque shippear se ha extendido en el lenguaje de los fandoms.",
+    "También se puede shippear a una pareja que ya existe dentro de la obra y desear que siga junta.",
+    "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 3
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 4
   },
   {
    "t": "delulu",
@@ -173,7 +246,7 @@
     "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
     "Delulu é uma abreviação informal de delusional."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 4
   },
   {
@@ -195,8 +268,8 @@
     "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
     "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 3
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 4
   },
   {
    "t": "ghostear",
@@ -214,8 +287,28 @@
     "Esta acción tiene un nombre y se llama ghostear.",
     "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 3
+  },
+  {
+   "t": "aura",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-21",
+   "def": [
+    "aura",
+    "the turkey vulture and related species in the genus Cathartes , carrion -eating birds native to the Americas"
+   ],
+   "ex": [
+    "A Laura se le ve el aura.",
+    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo)."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 6
   },
   {
    "t": "no puedo más",
@@ -229,7 +322,7 @@
    "ex": [
     "No puedo más con ello."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 1
   },
   {
@@ -248,8 +341,8 @@
     "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
     "FOMO son las siglas de fear of missing out , en español «miedo a perderse algo»."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 6
   },
   {
    "t": "side quest",
@@ -257,12 +350,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "boomers",
@@ -270,16 +358,28 @@
    "src": [
     "bing_news"
    ],
+   "s": 3
+  },
+  {
+   "t": "alv",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
    "s": 3,
-   "first": "2026-12-19",
-   "def": [],
+   "first": "2026-11-18",
+   "def": [
+    "¿Qué significa “ALV” en los mensajes de WhatsApp?",
+    "initialism of a la verga",
+    "Qué significa ALV para los jóvenes"
+   ],
    "ex": [
-    "Cuidarse es clave, y los boomers lo hacen.",
-    "Aquí va una guía básica con el argot que ya salpica las conversaciones de un grueso de boomers y da un nuevo nervio al habla.",
-    "Existe la idea -y se bromea sobre ello- de que los boomers no acaban de encajar en un mundo 100% tecnológico."
+    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
+    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
+    "Las siglas 'ALV' son un ejemplo."
    ],
    "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 3
+   "cue": 5
   },
   {
    "t": "neumático",
@@ -304,38 +404,6 @@
    "cue": 2
   },
   {
-   "t": "six seven",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [
-    "Six seven ha un significato preciso?"
-   ],
-   "ex": [],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 4
-  },
-  {
-   "t": "mbappé special",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [
-    "En 2026, expresiones como “ farmear aura ”, “facto”, “six seven” y “Mbappé special” se instalaron entre los términos más utilizados por los adolescentes."
-   ],
-   "ex": [
-    "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 1
-  },
-  {
    "t": "a la",
    "n": 1,
    "src": [
@@ -352,54 +420,6 @@
    ],
    "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
-  },
-  {
-   "t": "si",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "if , whether",
-    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
-   ],
-   "ex": [],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 20
-  },
-  {
-   "t": "doomscrolling",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-09",
-   "def": [],
-   "ex": [
-    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling.",
-    "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
-    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 1
-  },
-  {
-   "t": "anotop at",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-15",
-   "def": [],
-   "ex": [
-    "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 4
   },
   {
    "t": "chats",

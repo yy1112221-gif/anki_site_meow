@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-19T23:55:18.557010Z",
+ "updated": "2026-12-21T00:29:03.293517Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 13,
+   "n": 12,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 17,
+   "s": 16,
    "first": "2026-11-18",
    "def": [
     "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
@@ -21,17 +21,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 19
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 20
   },
   {
    "t": "aura farming",
-   "n": 10,
+   "n": 8,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 14,
+   "s": 12,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -43,17 +43,16 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 25
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 21
   },
   {
    "t": "rizz",
-   "n": 6,
+   "n": 4,
    "src": [
-    "bing_news",
     "google_news"
    ],
-   "s": 10,
+   "s": 6,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -66,73 +65,8 @@
     "You got her number ? W rizz !",
     "Tumhe lagta hai (You think) you have the rizz."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 20
-  },
-  {
-   "t": "cringe",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 8
-  },
-  {
-   "t": "tea",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-19",
-   "def": [
-    "ISO 639-3 language code for Temiar",
-    "The tea plant ( Camellia sinensis ); a variety of this plant"
-   ],
-   "ex": [
-    "Darjeeling tea is grown in India."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 8
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-17",
-   "def": [
-    "The practice of enhancing one's physical appearance in order to increase one's PSL scale rank to ultimately \" ascend \" ( transcend sub-5 status/ inceldom )",
-    "Origins and risks Vs. feminine beauty expectations Seeing a doctor Summary Looksmaxxing is an online trend that describes self-enhancement practices typically followed by young men.",
-    "Looksmaxxing means trying to make yourself as attractive as possible – through grooming, fitness and, at the more extreme end, pseudoscientific practices."
-   ],
-   "ex": [
-    "His alias even comes from the clavicle, or collarbone, a feature prized within the looksmaxxing community.",
-    "Nevertheless, the mockery alone implies the troubling nature of looksmaxxing.",
-    "Meanwhile, away from his usual looksmaxxing drama, Clavicular's online notoriety continues to land him in legal trouble.",
-    "Looksmaxxing content typically exists in forums on the internet and across social media."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 16
   },
   {
    "t": "delulu",
@@ -148,7 +82,7 @@
     "Delusion ; delusional attitudes or thoughts"
    ],
    "ex": [],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 9
   },
   {
@@ -160,18 +94,31 @@
    "s": 5,
    "first": "2026-12-11",
    "def": [
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
     "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
     "The action of grinding together or crushing into small particles ; the sound of this action"
    ],
    "ex": [
-    "Ominous creakings and grindings came from the innards of the machine.",
-    "Grinding sometimes involves tight tolerances on the order of a few microns.",
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 4
+  },
+  {
+   "t": "anupamaa",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-21",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 40
   },
   {
    "t": "to",
@@ -183,27 +130,8 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 109
-  },
-  {
-   "t": "huzz",
-   "n": 3,
-   "src": [
-    "bing_news"
-   ],
-   "s": 5,
-   "first": "2026-12-15",
-   "def": [
-    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
-   ],
-   "ex": [
-    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
-    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
-    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 112
   },
   {
    "t": "bussy",
@@ -223,7 +151,7 @@
     "As with most things, “bussy” has both enthusiasts and detractors.",
     "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 7
   },
   {
@@ -243,8 +171,8 @@
     "This is what makes slopaganda more than a passing trend.",
     "Not all slopaganda includes Trump, although a lot sure does."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 3
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 2
   },
   {
    "t": "because they can",
@@ -259,7 +187,7 @@
     "They want to adopt a child because they can't have a baby.",
     "People are sickeningly jealous of all Capricorns because they can't be them."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 2
   },
   {
@@ -279,23 +207,45 @@
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 2
   },
   {
-   "t": "snl",
+   "t": "cringe",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-19",
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 7
+  },
+  {
+   "t": "no cap bro",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-21",
    "def": [],
    "ex": [
-    "You're not canceled; you literally just hosted SNL."
+    "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 6
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 5
   },
   {
    "t": "bt mat de",
@@ -307,8 +257,42 @@
    "first": "2026-12-17",
    "def": [],
    "ex": [],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 2
+  },
+  {
+   "t": "unc",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-21",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 10
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-21",
+   "def": [
+    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
+    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "Definition: There is no one definition for skibidi, it is more of an expression.",
+    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
+    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 12
   },
   {
    "t": "crine",
@@ -326,7 +310,26 @@
    "ex": [
     "It's often written as \"I'm crine\" or \"I'm crine son.\""
    ],
-   "at": "2026-12-19T23:55:18.557010Z",
+   "at": "2026-12-21T00:29:03.293517Z",
+   "cue": 4
+  },
+  {
+   "t": "huzz",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-15",
+   "def": [
+    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
+   ],
+   "ex": [
+    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
+    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
+    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
+   ],
+   "at": "2026-12-21T00:29:03.293517Z",
    "cue": 4
   },
   {
@@ -335,15 +338,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [],
-   "ex": [
-    "Werwulf will be the third time that Eggers has partnered with Focus Features to release a film.",
-    "Werwulf will be released in theaters on Christmas Day 2026."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "ate",
@@ -362,7 +357,23 @@
    "s": 3
   },
   {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "office cat",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "snl",
    "n": 1,
    "src": [
     "google_news"
@@ -386,23 +397,7 @@
    "s": 3
   },
   {
-   "t": "anupamaa",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "clock it bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "no cap bro",
    "n": 1,
    "src": [
     "google_news"
@@ -442,38 +437,6 @@
    "s": 3
   },
   {
-   "t": "spill it",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "atp",
    "n": 1,
    "src": [
@@ -490,14 +453,6 @@
    "s": 3
   },
   {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "bruh",
    "n": 1,
    "src": [
@@ -506,7 +461,7 @@
    "s": 3
   },
   {
-   "t": "skibidi",
+   "t": "ohio",
    "n": 1,
    "src": [
     "bing_news"
@@ -514,7 +469,39 @@
    "s": 3
   },
   {
-   "t": "ohio",
+   "t": "lock in",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "crashing out",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "banned",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "feel old",
    "n": 1,
    "src": [
     "bing_news"
