@@ -1,37 +1,36 @@
 {
- "updated": "2026-12-21T00:29:03.293517Z",
+ "updated": "2026-12-22T02:43:53.741049Z",
  "lang": "en",
  "terms": [
   {
-   "t": "mogging",
-   "n": 12,
+   "t": "rizz",
+   "n": 3,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 16,
-   "first": "2026-11-18",
+   "s": 5,
+   "first": "2026-12-04",
    "def": [
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
+    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
+    "Often followed by up : to attract or seduce (a love interest )",
+    "To “rizz” someone means to charm or seduce them."
    ],
    "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+    "My rizz is silent but deadly.",
+    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
+    "Tumhe lagta hai (You think) you have the rizz.",
+    "You got her number ? W rizz !"
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 20
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 5
   },
   {
    "t": "aura farming",
-   "n": 8,
+   "n": 3,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 12,
+   "s": 5,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -43,47 +42,357 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 21
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 7
   },
   {
-   "t": "rizz",
-   "n": 4,
+   "t": "huzz",
+   "n": 3,
    "src": [
-    "google_news"
+    "bing_news"
    ],
-   "s": 6,
-   "first": "2026-12-04",
+   "s": 5,
+   "first": "2026-12-15",
    "def": [
-    "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
-    "Often followed by up : to attract or seduce (a love interest )",
-    "To “rizz” someone means to charm or seduce them."
+    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
    ],
    "ex": [
-    "My rizz is silent but deadly.",
-    "There is more than a fine line between unspoken rizz and surreptitious sexual harassment.",
-    "You got her number ? W rizz !",
-    "Tumhe lagta hai (You think) you have the rizz."
+    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
+    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
+    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 16
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 4
+  },
+  {
+   "t": "crine",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-19",
+   "def": [
+    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
+    "To wither , wilt , shrivel",
+    "Hair of the head"
+   ],
+   "ex": [
+    "It's often written as \"I'm crine\" or \"I'm crine son.\""
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 4
+  },
+  {
+   "t": "mogging",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-11-18",
+   "def": [
+    "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 6
+  },
+  {
+   "t": "cringe",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "This article originally appeared on USA TODAY: 'Sus' meaning: Definition and usage of the online slang term.",
+    "Depending on the context, the word sus can mean either of those two words interchangeably or just mean both of them at the same time."
+   ],
+   "ex": [
+    "Here is what \"sus\" stands for and how to use it in conversation.",
+    "Used in texting and everyday speech, sus can be either a noun or an adjective.",
+    "But \"sus\" as we know it wasn't imported by English tourists."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 12
+  },
+  {
+   "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "According to Urban Dictionary , the slang \"mid\" is used to describe something or someone as below average or low quality.",
+    "The slang more so describes something that is just OK or mid-tier and is not used for things that are truly bad or awful."
+   ],
+   "ex": [
+    "According to Malik, \"mid\" was used by people in cannabis culture.",
+    "According to Wright, \"mid\" is older than modern English.",
+    "See more \"Mid\" is a slang word for anything that's ... blah."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 9
+  },
+  {
+   "t": "ijbol",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "Find out IJBOL's meaning—and how to use the term like you know what you're doing."
+   ],
+   "ex": [
+    "Another reason IJBOL is often misidentified as a Korean word has to do with how it was popularized.",
+    "According to several reports, IJBOL has captured the fancy of Generation-Z who feel like it better represents their reaction to seeing something funny on the internet."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 9
+  },
+  {
+   "t": "atp",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "ATP can also mean \"answer the phone.\"",
+    "Outside of social media, ATP has a different meaning altogether."
+   ],
+   "ex": [
+    "Phosphorylation is an important step in the synthesis of ATP.",
+    "Apart from ATP, the mitochondria can also synthesize neurotransmitters and many other vital molecules important for the functioning of the human body.",
+    "ATP I'm ready to just give up on the relationship.",
+    "Do you think ATP she should be here already?"
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 18
+  },
+  {
+   "t": "charismatic",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "Of, related to, or having charisma : having a form of compelling charm or personality which inspires devotion in others; charming , fascinating , magnetic",
+    "Of, related to, or being a member of a form of Christianity that emphasizes the role of the Holy Spirit"
+   ],
+   "ex": [
+    "Highly charismatic people have conversation patterns that they use to be more memorable.",
+    "There are five phrases that the most charismatic people use over and over again."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
+  },
+  {
+   "t": "lock in",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "Whether the test is two months from now or tomorrow, you still have got time to lock in."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
   },
   {
    "t": "delulu",
-   "n": 2,
+   "n": 1,
    "src": [
-    "bing_news",
-    "google_news"
+    "bing_news"
    ],
-   "s": 6,
+   "s": 3,
    "first": "2026-12-19",
    "def": [
-    "Delusional",
-    "Delusion ; delusional attitudes or thoughts"
+    "If someone calls you \"delulu,\" what does that mean?",
+    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?",
+    "Delusional"
    ],
-   "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 9
+   "ex": [
+    "Meanwhile, words like Delulu are shortened versions of existing words.",
+    "Perhaps that is why delulu resonates so strongly with us.",
+    "Delulu without effort is a daydream with good lighting."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 14
+  },
+  {
+   "t": "crashing out",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "Well, not literally — though, plenty of people actually are crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
+  },
+  {
+   "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "Origins and risks Vs. feminine beauty expectations Seeing a doctor Summary Looksmaxxing is an online trend that describes self-enhancement practices typically followed by young men."
+   ],
+   "ex": [
+    "Looksmaxxing content typically exists in forums on the internet and across social media.",
+    "Viewing looksmaxxing content may have an effect on the mental health of young men.",
+    "Looksmaxxing can range from a new haircut to undergoing cosmetic surgery."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 5
+  },
+  {
+   "t": "glazing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [
+    "\"Glazing,\" which saw more than 49,000 searches, means giving over-the-top compliments."
+   ],
+   "ex": [
+    "Skylight glazing and automobile windshields typically use laminated glass.",
+    "Chances are, you might be “glazing,” and we're not talking about doughnuts or pottery.",
+    "“Glazing” is a popular internet slang term that originated in the 2020s."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 6
+  },
+  {
+   "t": "banned",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "\"What prompted me to create the list of banned words was the constant repetition I heard from my students in class,\" she told The Sun ."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
+  },
+  {
+   "t": "feel old",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "I feel old and useless."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
+  },
+  {
+   "t": "beef",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "bling",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "stan",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "skibidi",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "gyat",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "unc",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "grinding",
@@ -106,32 +415,6 @@
    ],
    "at": "2026-12-21T00:29:03.293517Z",
    "cue": 4
-  },
-  {
-   "t": "anupamaa",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-21",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 40
-  },
-  {
-   "t": "to",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-17",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 112
   },
   {
    "t": "bussy",
@@ -211,28 +494,6 @@
    "cue": 2
   },
   {
-   "t": "cringe",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 7
-  },
-  {
    "t": "no cap bro",
    "n": 2,
    "src": [
@@ -246,267 +507,6 @@
    ],
    "at": "2026-12-21T00:29:03.293517Z",
    "cue": 5
-  },
-  {
-   "t": "bt mat de",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-17",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
-  },
-  {
-   "t": "unc",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-21",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 10
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-21",
-   "def": [
-    "Not every new entry comes with a clear-cut meaning, and skibidi is no exception.",
-    "Skibidi word has various different meaning in some cases it can mean \"bad\" or \"cool,\" or it can be used in a meaningless way, according to the dictionary."
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "Definition: There is no one definition for skibidi, it is more of an expression.",
-    "Skibidi toilet, gyatt, Ohio, rizz — what are the kids going on about these days?",
-    "Oh, and if you're sick of skibidi toilet, you might have skibidi toilet syndrome ."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 12
-  },
-  {
-   "t": "crine",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-19",
-   "def": [
-    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
-    "To wither , wilt , shrivel",
-    "Hair of the head"
-   ],
-   "ex": [
-    "It's often written as \"I'm crine\" or \"I'm crine son.\""
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 4
-  },
-  {
-   "t": "huzz",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-15",
-   "def": [
-    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
-   ],
-   "ex": [
-    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
-    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
-    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 4
-  },
-  {
-   "t": "werwulf",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ate",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "down bad",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tea",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "office cat",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "snl",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "maxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it bro",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "it",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "breadcrumber",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future-faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "clock it",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "atp",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "charismatic",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bruh",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ohio",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "lock in",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "crashing out",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "banned",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "feel old",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
   },
   {
    "t": "huss",
@@ -566,23 +566,6 @@
    ],
    "at": "2026-12-11T10:56:51.866931Z",
    "cue": 3
-  },
-  {
-   "t": "gyat",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-10",
-   "def": [],
-   "ex": [
-    "Burke says GYAT is not an insult.",
-    "See more What's GYAT, how do you pronounce it ... and should you be saying it in the first place?",
-    "\"Specifically, a heightened way of saying it has always been 'GOT-damn!' which GYAT is based on.\""
-   ],
-   "at": "2026-12-10T09:47:04.195871Z",
-   "cue": 10
   },
   {
    "t": "code rot",

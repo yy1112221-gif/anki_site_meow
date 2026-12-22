@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:29:03.293517Z",
+ "updated": "2026-12-22T02:43:53.741049Z",
  "lang": "es",
  "terms": [
   {
@@ -18,12 +18,12 @@
    ],
    "ex": [
     "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo).",
+    "El 60,8 por ciento de los encuestados reconoce haber escuchado alguna vez la expresión 'farmear aura'.",
     "Farmear aura significa realizar determinadas acciones para ganar puntos de imagen o quedar bien frente a los demás.",
-    "“Farmear aura”, “tirar factos”, “tiene alto lore” o “ entró la balubi”.",
-    "El 60,8 por ciento de los encuestados reconoce haber escuchado alguna vez la expresión 'farmear aura'."
+    "“Farmear aura”, “tirar factos”, “tiene alto lore” o “ entró la balubi”."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 3
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 5
   },
   {
    "t": "demure",
@@ -40,12 +40,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 14
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 9
   },
   {
    "t": "six seven",
@@ -59,8 +59,8 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 6
   },
   {
    "t": "mbappé special",
@@ -76,7 +76,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 1
   },
   {
@@ -92,8 +92,8 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 19
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 23
   },
   {
    "t": "doomscrolling",
@@ -109,8 +109,8 @@
     "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
     "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 1
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
   },
   {
    "t": "slopaganda",
@@ -122,8 +122,23 @@
    "first": "2026-12-21",
    "def": [],
    "ex": [],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 1
+  },
+  {
+   "t": "bero-kupula",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "La nueva expresión en euskera para referirse a episodios de calor extremo, bero-kupula, es la palabra del año, según Euskaltzaindia y UZEI ."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 3
   },
   {
    "t": "anotop at",
@@ -137,8 +152,54 @@
    "ex": [
     "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
+  },
+  {
+   "t": "neumáticos",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "Tienes los neumáticos hechos polvo.",
+    "Llenos los neumáticos con aire.",
+    "Sin embargo, Michelin no limita esta tecnología a una única marca de neumáticos.",
+    "Además, los neumáticos son el único punto de contacto del coche con el asfalto."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 3
+  },
+  {
+   "t": "horno microondas",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "Un horno microondas, con que tenga una función de calentado, ya va bien."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
+  },
+  {
+   "t": "crema anestésica",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
   },
   {
    "t": "divorciada",
@@ -158,8 +219,29 @@
     "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
     "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 1
+  },
+  {
+   "t": "alv",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-18",
+   "def": [
+    "¿Qué significa “ALV” en los mensajes de WhatsApp?",
+    "initialism of a la verga",
+    "Qué significa ALV para los jóvenes"
+   ],
+   "ex": [
+    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
+    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
+    "Las siglas 'ALV' son un ejemplo."
+   ],
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 5
   },
   {
    "t": "cringe",
@@ -180,7 +262,7 @@
     "Cringe y el diccionario de los centennials Como se decía, los especialistas respetan a los chicos en esto.",
     "Tanto FOMO como cringe reflejan cómo se comunican las nuevas generaciones: rápido, directo y con códigos compartidos en Internet."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 5
   },
   {
@@ -202,7 +284,7 @@
     "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
     "Merriam-Webster documenta la abreviatura NPC desde esa misma década."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 3
   },
   {
@@ -224,7 +306,7 @@
     "También se puede shippear a una pareja que ya existe dentro de la obra y desear que siga junta.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
+   "at": "2026-12-22T02:43:53.741049Z",
    "cue": 4
   },
   {
@@ -236,18 +318,18 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
+    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
     "Delulu vem de “delusional”, que, em português, significa “delirante”.",
-    "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês).",
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?"
+    "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês)."
    ],
    "ex": [
-    "Você sabe o que é ser “delulu” ?",
+    "Delulu é uma abreviação informal de delusional.",
     "Exemplo: alguém interpretar uma curtida como prova de interesse amoroso pode ser chamado de delulu em tom de brincadeira.",
-    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
-    "Delulu é uma abreviação informal de delusional."
+    "Delulu é uma adaptação informal da palavra inglesa 'delusional', muito usada em comunidades de fãs e depois em vídeos curtos.",
+    "Você sabe o que é ser “delulu” ?"
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 4
+   "at": "2026-12-22T02:43:53.741049Z",
+   "cue": 2
   },
   {
    "t": "prime",
@@ -255,21 +337,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "prime ( the most active, thriving, or successful stage or period )",
-    "prime ( of a period (in someone's life, career, etc.) : in which one is most active, thriving or successful )",
-    "second-person singular imperative"
-   ],
-   "ex": [
-    "Le hije de mi prime vive en Algeciras.",
-    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
-    "De esta manera, el peak puede coincidir durante el prime , aunque no necesariamente.",
-    "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 4
+   "s": 3
   },
   {
    "t": "ghostear",
@@ -277,18 +345,15 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-18",
-   "def": [
-    "Te contamos todo sobre esta forma de crueldad romántica Aquí te contamos qué significa ghostear ."
+   "s": 3
+  },
+  {
+   "t": "chats",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
-   "ex": [
-    "Ghostear puede causar daños emocionales en la persona que ha sido “ghosteada” .",
-    "Esta acción tiene un nombre y se llama ghostear.",
-    "Ghostear a una persona origina un dolor emocional y a veces es peor que una simple ruptura."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 3
+   "s": 3
   },
   {
    "t": "aura",
@@ -296,19 +361,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-21",
-   "def": [
-    "aura",
-    "the turkey vulture and related species in the genus Cathartes , carrion -eating birds native to the Americas"
-   ],
-   "ex": [
-    "A Laura se le ve el aura.",
-    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
-    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo)."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "no puedo más",
@@ -316,14 +369,15 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [],
-   "ex": [
-    "No puedo más con ello."
+   "s": 3
+  },
+  {
+   "t": "generación lamine yamal",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "fomo",
@@ -331,18 +385,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [
-    "Pero tener FOMO no significa tener un trastorno de ansiedad (se abre en otra pestaña) ."
-   ],
-   "ex": [
-    "La forma corta —FOMO— fue McGinnis quien la consolidó y puso en circulación.",
-    "Si el FOMO es la ansiedad, el JOMO es la cura voluntaria.",
-    "FOMO son las siglas de fear of missing out , en español «miedo a perderse algo»."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "side quest",
@@ -359,27 +402,6 @@
     "bing_news"
    ],
    "s": 3
-  },
-  {
-   "t": "alv",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "¿Qué significa “ALV” en los mensajes de WhatsApp?",
-    "initialism of a la verga",
-    "Qué significa ALV para los jóvenes"
-   ],
-   "ex": [
-    "Esto es lo que ha pasado con las siglas ‘ALV’ .",
-    "Alguna cosa similar ha ocurrido con ‘ALV’ .",
-    "Las siglas 'ALV' son un ejemplo."
-   ],
-   "at": "2026-12-19T23:55:18.557010Z",
-   "cue": 5
   },
   {
    "t": "neumático",
@@ -417,26 +439,6 @@
    ],
    "ex": [
     "Y esto no sólo ha afectado a la moda o a la música, sino también al lenguaje ."
-   ],
-   "at": "2026-12-19T00:39:29.073911Z",
-   "cue": 5
-  },
-  {
-   "t": "chats",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [
-    "A pesar de su amplio uso, no todos conocen su funcionamiento, por ejemplo ¿qué significa el punto verde en los chats ?"
-   ],
-   "ex": [
-    "Los trolls se dedican a sembrar cizaña por chats, foros, blogs y páginas web colaborativas.",
-    "Los trolls se dedican a sembrar cizaña en chats, foros, blogs y páginas web colaborativas.",
-    "El punto verde ayuda a localizar los mensajes o chats pendientes por leer.",
-    "En los chats de WhatsApp hay varios códigos secretos para comunicar ideas o emociones."
    ],
    "at": "2026-12-19T00:39:29.073911Z",
    "cue": 5
