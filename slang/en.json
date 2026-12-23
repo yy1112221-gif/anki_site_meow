@@ -1,14 +1,60 @@
 {
- "updated": "2026-12-22T02:43:53.741049Z",
+ "updated": "2026-12-23T01:27:59.722606Z",
  "lang": "en",
  "terms": [
   {
-   "t": "rizz",
-   "n": 3,
+   "t": "mogging",
+   "n": 14,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 5,
+   "s": 18,
+   "first": "2026-11-18",
+   "def": [
+    "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
+    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
+    "The act or habit of being superior to someone or something"
+   ],
+   "ex": [
+    "And now, “mogging” is truly outshining all other words this year.",
+    "“Mogging” is mogging extra hard right now.",
+    "Are you mogging or maxxing?",
+    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 22
+  },
+  {
+   "t": "aura farming",
+   "n": 12,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 16,
+   "first": "2026-11-24",
+   "def": [
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 26
+  },
+  {
+   "t": "rizz",
+   "n": 8,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 12,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -21,29 +67,93 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 5
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 22
   },
   {
-   "t": "aura farming",
-   "n": 3,
+   "t": "cringe",
+   "n": 4,
    "src": [
-    "bing_news"
+    "bing_news",
+    "google_news"
    ],
-   "s": 5,
-   "first": "2026-11-24",
+   "s": 8,
+   "first": "2026-12-05",
    "def": [
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
    ],
    "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
-    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 7
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 8
+  },
+  {
+   "t": "anupamaa",
+   "n": 4,
+   "src": [
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 45
+  },
+  {
+   "t": "to",
+   "n": 4,
+   "src": [
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 110
+  },
+  {
+   "t": "maxxing",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 4
+  },
+  {
+   "t": "grinding",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-11",
+   "def": [
+    "“Grinding” refers to putting in repetitive, long hours on a task.",
+    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
+    "The action of grinding together or crushing into small particles ; the sound of this action"
+   ],
+   "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 4
   },
   {
    "t": "huzz",
@@ -61,8 +171,92 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-22T02:43:53.741049Z",
+   "at": "2026-12-23T01:27:59.722606Z",
    "cue": 4
+  },
+  {
+   "t": "slopaganda",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-14",
+   "def": [
+    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
+   ],
+   "ex": [
+    "A decade later, the recognition of slopaganda brings the story full circle.",
+    "Slopaganda may not inform us, but it still shapes our opinions.",
+    "This is what makes slopaganda more than a passing trend.",
+    "Not all slopaganda includes Trump, although a lot sure does."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
+  },
+  {
+   "t": "because they can",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-18",
+   "def": [],
+   "ex": [
+    "They want to adopt a child because they can't have a baby.",
+    "People are sickeningly jealous of all Capricorns because they can't be them."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
+  },
+  {
+   "t": "gooner",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-05",
+   "def": [
+    "An individual who practices gooning ( a form of masturbation that involves edging for a long period of time )",
+    "An individual addicted to sexual or sexualized content"
+   ],
+   "ex": [
+    "Zane adds that gooners may also choose to engage solo and then seek out community support.",
+    "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
+    "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
+  },
+  {
+   "t": "no cap bro",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-21",
+   "def": [],
+   "ex": [
+    "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 5
+  },
+  {
+   "t": "bt mat de",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
   },
   {
    "t": "crine",
@@ -80,194 +274,16 @@
    "ex": [
     "It's often written as \"I'm crine\" or \"I'm crine son.\""
    ],
-   "at": "2026-12-22T02:43:53.741049Z",
+   "at": "2026-12-23T01:27:59.722606Z",
    "cue": 4
   },
   {
-   "t": "mogging",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
-    "The act or habit of being significantly more attractive than someone or something; a domination in appearance",
-    "The act or habit of being superior to someone or something"
-   ],
-   "ex": [
-    "And now, “mogging” is truly outshining all other words this year.",
-    "“Mogging” is mogging extra hard right now.",
-    "Are you mogging or maxxing?",
-    "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 6
-  },
-  {
-   "t": "cringe",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 2
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "This article originally appeared on USA TODAY: 'Sus' meaning: Definition and usage of the online slang term.",
-    "Depending on the context, the word sus can mean either of those two words interchangeably or just mean both of them at the same time."
-   ],
-   "ex": [
-    "Here is what \"sus\" stands for and how to use it in conversation.",
-    "Used in texting and everyday speech, sus can be either a noun or an adjective.",
-    "But \"sus\" as we know it wasn't imported by English tourists."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 12
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "According to Urban Dictionary , the slang \"mid\" is used to describe something or someone as below average or low quality.",
-    "The slang more so describes something that is just OK or mid-tier and is not used for things that are truly bad or awful."
-   ],
-   "ex": [
-    "According to Malik, \"mid\" was used by people in cannabis culture.",
-    "According to Wright, \"mid\" is older than modern English.",
-    "See more \"Mid\" is a slang word for anything that's ... blah."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 9
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "Find out IJBOL's meaning—and how to use the term like you know what you're doing."
-   ],
-   "ex": [
-    "Another reason IJBOL is often misidentified as a Korean word has to do with how it was popularized.",
-    "According to several reports, IJBOL has captured the fancy of Generation-Z who feel like it better represents their reaction to seeing something funny on the internet."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 9
-  },
-  {
-   "t": "atp",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "ATP can also mean \"answer the phone.\"",
-    "Outside of social media, ATP has a different meaning altogether."
-   ],
-   "ex": [
-    "Phosphorylation is an important step in the synthesis of ATP.",
-    "Apart from ATP, the mitochondria can also synthesize neurotransmitters and many other vital molecules important for the functioning of the human body.",
-    "ATP I'm ready to just give up on the relationship.",
-    "Do you think ATP she should be here already?"
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 18
-  },
-  {
-   "t": "charismatic",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "Of, related to, or having charisma : having a form of compelling charm or personality which inspires devotion in others; charming , fascinating , magnetic",
-    "Of, related to, or being a member of a form of Christianity that emphasizes the role of the Holy Spirit"
-   ],
-   "ex": [
-    "Highly charismatic people have conversation patterns that they use to be more memorable.",
-    "There are five phrases that the most charismatic people use over and over again."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 1
-  },
-  {
-   "t": "lock in",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [],
-   "ex": [
-    "Whether the test is two months from now or tomorrow, you still have got time to lock in."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 1
-  },
-  {
-   "t": "delulu",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-19",
-   "def": [
-    "If someone calls you \"delulu,\" what does that mean?",
-    "Here is what \\\"delulu\\\" means.\",\"headline\":\"What does 'delulu' mean?",
-    "Delusional"
-   ],
-   "ex": [
-    "Meanwhile, words like Delulu are shortened versions of existing words.",
-    "Perhaps that is why delulu resonates so strongly with us.",
-    "Delulu without effort is a daydream with good lighting."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 14
-  },
-  {
    "t": "crashing out",
-   "n": 1,
+   "n": 2,
    "src": [
     "bing_news"
    ],
-   "s": 3,
+   "s": 4,
    "first": "2026-12-22",
    "def": [],
    "ex": [
@@ -275,8 +291,217 @@
     "Well, not literally — though, plenty of people actually are crashing out.",
     "For some, “crashing out” can be a liberating release of pent-up emotions."
    ],
-   "at": "2026-12-22T02:43:53.741049Z",
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
+  },
+  {
+   "t": "werwulf",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-23T01:27:59.722606Z",
    "cue": 1
+  },
+  {
+   "t": "cooked",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-23",
+   "def": [
+    "Urban Dictionary states that “cooked” can mean someone is exhausted, high on marijuana or about to feel some consequences.",
+    "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage."
+   ],
+   "ex": [
+    "Cooked : Being in trouble, failing at something or showing a bad level skill.",
+    "The phrase \"we're cooked\" usually has a negative connotation.",
+    "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook."
+   ],
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 6
+  },
+  {
+   "t": "ate",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "down bad",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "office cat",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "i don",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "maybe",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "in my opinion",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "away from keyboard",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "say less",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "human",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "snl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "clock it bro",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "it",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "breadcrumber",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "future-faker",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "mid",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "ijbol",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "atp",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "charismatic",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "lock in",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "delulu",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
   },
   {
    "t": "looksmaxxing",
@@ -347,76 +572,6 @@
    "cue": 2
   },
   {
-   "t": "beef",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bling",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "stan",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "skibidi",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "gyat",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "unc",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "grinding",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-11",
-   "def": [
-    "“Grinding” refers to putting in repetitive, long hours on a task.",
-    "\"Grinding\" refers to putting in repetitive, long hours on a task.",
-    "The action of grinding together or crushing into small particles ; the sound of this action"
-   ],
-   "ex": [
-    "Production came grinding to a halt.",
-    "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 4
-  },
-  {
    "t": "bussy",
    "n": 2,
    "src": [
@@ -436,77 +591,6 @@
    ],
    "at": "2026-12-21T00:29:03.293517Z",
    "cue": 7
-  },
-  {
-   "t": "slopaganda",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-14",
-   "def": [
-    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
-   ],
-   "ex": [
-    "A decade later, the recognition of slopaganda brings the story full circle.",
-    "Slopaganda may not inform us, but it still shapes our opinions.",
-    "This is what makes slopaganda more than a passing trend.",
-    "Not all slopaganda includes Trump, although a lot sure does."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
-  },
-  {
-   "t": "because they can",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-18",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
-  },
-  {
-   "t": "gooner",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "An individual who practices gooning ( a form of masturbation that involves edging for a long period of time )",
-    "An individual addicted to sexual or sexualized content"
-   ],
-   "ex": [
-    "Zane adds that gooners may also choose to engage solo and then seek out community support.",
-    "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
-    "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 2
-  },
-  {
-   "t": "no cap bro",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-21",
-   "def": [],
-   "ex": [
-    "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 5
   },
   {
    "t": "huss",
