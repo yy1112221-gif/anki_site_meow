@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T01:27:59.722606Z",
+ "updated": "2026-12-24T01:33:21.325413Z",
  "lang": "en",
  "terms": [
   {
    "t": "mogging",
-   "n": 14,
+   "n": 15,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 18,
+   "s": 19,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -22,17 +22,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 22
   },
   {
    "t": "aura farming",
-   "n": 12,
+   "n": 14,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 16,
+   "s": 18,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -44,17 +44,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 26
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 27
   },
   {
    "t": "rizz",
-   "n": 8,
+   "n": 9,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 12,
+   "s": 13,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -67,7 +67,7 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 22
   },
   {
@@ -90,21 +90,35 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 8
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 9
   },
   {
    "t": "anupamaa",
-   "n": 4,
+   "n": 5,
    "src": [
     "google_news"
    ],
-   "s": 6,
+   "s": 7,
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 45
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 48
+  },
+  {
+   "t": "unc",
+   "n": 3,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 7,
+   "first": "2026-12-24",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 10
   },
   {
    "t": "to",
@@ -116,8 +130,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 110
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 119
   },
   {
    "t": "maxxing",
@@ -130,8 +144,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 4
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 6
   },
   {
    "t": "grinding",
@@ -152,7 +166,7 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 4
   },
   {
@@ -171,7 +185,7 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 4
   },
   {
@@ -191,24 +205,8 @@
     "This is what makes slopaganda more than a passing trend.",
     "Not all slopaganda includes Trump, although a lot sure does."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 2
-  },
-  {
-   "t": "because they can",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-18",
-   "def": [],
-   "ex": [
-    "They want to adopt a child because they can't have a baby.",
-    "People are sickeningly jealous of all Capricorns because they can't be them."
-   ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 2
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 4
   },
   {
    "t": "gooner",
@@ -227,7 +225,7 @@
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 2
   },
   {
@@ -242,7 +240,7 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 5
   },
   {
@@ -255,7 +253,7 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 2
   },
   {
@@ -274,25 +272,8 @@
    "ex": [
     "It's often written as \"I'm crine\" or \"I'm crine son.\""
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 4
-  },
-  {
-   "t": "crashing out",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-22",
-   "def": [],
-   "ex": [
-    "If you've been online lately, you've likely seen people talking about crashing out.",
-    "Well, not literally — though, plenty of people actually are crashing out.",
-    "For some, “crashing out” can be a liberating release of pent-up emotions."
-   ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 2
   },
   {
    "t": "werwulf",
@@ -304,8 +285,21 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 1
+  },
+  {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-24",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 7
   },
   {
    "t": "cooked",
@@ -316,27 +310,21 @@
    "s": 3,
    "first": "2026-12-23",
    "def": [
+    "Whereas the slang “ let him cook ” means something positive—let him get his point across, or let him speak—“cooked” is a darker euphemism .",
     "Urban Dictionary states that “cooked” can mean someone is exhausted, high on marijuana or about to feel some consequences.",
     "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage."
    ],
    "ex": [
     "Cooked : Being in trouble, failing at something or showing a bad level skill.",
+    "You can get cooked in the group chat if your joke falls flat, or get cooked in the Chipotle line if the worker thinks your order is despicable.",
     "The phrase \"we're cooked\" usually has a negative connotation.",
     "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 6
   },
   {
    "t": "ate",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "tea",
    "n": 1,
    "src": [
     "google_news"
@@ -392,6 +380,14 @@
    "s": 3
   },
   {
+   "t": "hodl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "say less",
    "n": 1,
    "src": [
@@ -400,7 +396,7 @@
    "s": 3
   },
   {
-   "t": "human",
+   "t": "because they can",
    "n": 1,
    "src": [
     "google_news"
@@ -409,6 +405,14 @@
   },
   {
    "t": "snl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "human",
    "n": 1,
    "src": [
     "google_news"
@@ -441,6 +445,14 @@
   },
   {
    "t": "future-faker",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "huss huss huss",
    "n": 1,
    "src": [
     "google_news"
@@ -488,20 +500,21 @@
    "s": 3
   },
   {
-   "t": "lock in",
-   "n": 1,
+   "t": "crashing out",
+   "n": 2,
    "src": [
     "bing_news"
    ],
-   "s": 3
-  },
-  {
-   "t": "delulu",
-   "n": 1,
-   "src": [
-    "bing_news"
+   "s": 4,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "If you've been online lately, you've likely seen people talking about crashing out.",
+    "Well, not literally — though, plenty of people actually are crashing out.",
+    "For some, “crashing out” can be a liberating release of pent-up emotions."
    ],
-   "s": 3
+   "at": "2026-12-23T01:27:59.722606Z",
+   "cue": 2
   },
   {
    "t": "looksmaxxing",

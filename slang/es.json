@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:27:59.722606Z",
+ "updated": "2026-12-24T01:33:21.325413Z",
  "lang": "es",
  "terms": [
   {
@@ -22,8 +22,25 @@
     "Farmear aura significa realizar determinadas acciones para ganar puntos de imagen o quedar bien frente a los demás.",
     "“Farmear aura”, “tirar factos”, “tiene alto lore” o “ entró la balubi”."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 5
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 3
+  },
+  {
+   "t": "aura",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-24",
+   "def": [],
+   "ex": [
+    "A Laura se le ve el aura.",
+    "El aura fantasmal del palacete nos inquietaba a todos aunque nadie lo comentara.",
+    "- Farmear aura (ganar popularidad o mejorar la reputación dentro del grupo)."
+   ],
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 8
   },
   {
    "t": "demure",
@@ -40,12 +57,12 @@
    ],
    "ex": [
     "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
     "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
+    "Tutti ora vorremmo essere un po' “demure”.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 14
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 9
   },
   {
    "t": "six seven",
@@ -59,8 +76,8 @@
     "Six seven ha un significato preciso?"
    ],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 4
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 2
   },
   {
    "t": "mbappé special",
@@ -76,7 +93,7 @@
    "ex": [
     "La respuesta se convirtió en un fenómeno de las redes sociales y dio origen a la expresión Mbappé special."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 1
   },
   {
@@ -92,8 +109,8 @@
     "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
    ],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 24
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 25
   },
   {
    "t": "doomscrolling",
@@ -109,7 +126,7 @@
     "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
     "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 2
   },
   {
@@ -122,8 +139,8 @@
    "first": "2026-12-21",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 1
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 2
   },
   {
    "t": "bero-kupula",
@@ -137,7 +154,7 @@
    "ex": [
     "La nueva expresión en euskera para referirse a episodios de calor extremo, bero-kupula, es la palabra del año, según Euskaltzaindia y UZEI ."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 3
   },
   {
@@ -148,12 +165,14 @@
    ],
    "s": 3,
    "first": "2026-12-15",
-   "def": [],
+   "def": [
+    "El líder del Partido Popular (PP) recurrió a una expresión que, aunque carece de significado, se convirtió en una de las protagonistas de su campaña electoral: \"Anotop At\"."
+   ],
    "ex": [
     "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 1
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 2
   },
   {
    "t": "neumáticos",
@@ -167,10 +186,10 @@
    "ex": [
     "Tienes los neumáticos hechos polvo.",
     "Llenos los neumáticos con aire.",
-    "Sin embargo, Michelin no limita esta tecnología a una única marca de neumáticos.",
-    "Además, los neumáticos son el único punto de contacto del coche con el asfalto."
+    "En estos casos, inflar los neumáticos o reiniciar el sistema no resolverá el problema.",
+    "Cuando baja la temperatura, el aire del interior de los neumáticos se contrae y disminuye su presión ."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 1
   },
   {
@@ -185,7 +204,7 @@
    "ex": [
     "Un horno microondas, con que tenga una función de calentado, ya va bien."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 1
   },
   {
@@ -198,7 +217,28 @@
    "first": "2026-12-22",
    "def": [],
    "ex": [],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
+   "cue": 1
+  },
+  {
+   "t": "divorciada",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-11-25",
+   "def": [
+    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
+    "female equivalent of divorciado",
+    "feminine singular of divorciado"
+   ],
+   "ex": [
+    "Para ellos, divorciada no se está, se es.",
+    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
+    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
+   ],
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 1
   },
   {
@@ -219,7 +259,7 @@
     "Alguna cosa similar ha ocurrido con ‘ALV’ .",
     "Las siglas 'ALV' son un ejemplo."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 5
   },
   {
@@ -231,17 +271,17 @@
    "s": 3,
    "first": "2026-11-18",
    "def": [
-    "Un ejemplo de ello es el caso del término ‘cringe’.",
-    "El que sientas cringe frecuentemente, no significa que absolutamente todo te de asco.",
-    "Entre los nuevos modismos, está el término “cringe” ."
+    "El subreddit r/cringe, activo desde principios de los 2010, consolidó el término como categoría.",
+    "“Cringe” no es un acrónimo, sino una palabra que en inglés significa “encogerse” o “sentir vergüenza ajena”.",
+    "Un ejemplo de ello es el caso del término ‘cringe’."
    ],
    "ex": [
     "La RAE recomienda sustituir cringe por vergüenza ajena, grima o dentera según el contexto.",
-    "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas.",
-    "En resumen, evita cualquier acción que podría generarles cringe o vergüenza ajena a otros.",
-    "El anterior “me da vergüenza ajena” es el actual “me da cringe” ."
+    "Tanto FOMO como cringe reflejan cómo se comunican las nuevas generaciones: rápido, directo y con códigos compartidos en Internet.",
+    "Si alguien hace un comentario fuera de lugar, exagerado o intenta ser gracioso sin lograrlo, es común leer en los comentarios: “Qué cringe”.",
+    "Sentir cringe es normal, ya que muchas personas deben afrontar y observar situaciones vergonzosas."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 4
   },
   {
@@ -263,7 +303,7 @@
     "El anglicismo ya ganó: en México, Argentina y España se usa NPC sin traducir.",
     "Merriam-Webster documenta la abreviatura NPC desde esa misma década."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 2
   },
   {
@@ -285,7 +325,7 @@
     "También se puede shippear a una pareja que ya existe dentro de la obra y desear que siga junta.",
     "En los últimos años, la palabra \"shippear\" se ha vuelto muy popular en redes sociales."
    ],
-   "at": "2026-12-23T01:27:59.722606Z",
+   "at": "2026-12-24T01:33:21.325413Z",
    "cue": 4
   },
   {
@@ -294,21 +334,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-11-18",
-   "def": [
-    "Delulu vem de “delusional”, que, em português, significa “delirante”.",
-    "Skibidi, delulu, tradwife: o que significação novas palavras do Dicionário Cambridge?",
-    "\"Delulu\" vem da abreviação de “delusional”, que, em português, significa \"delirante\"✌🏾 , segundo definição no Urban Dictionary (dicionário online de gírias e frases em inglês)."
-   ],
-   "ex": [
-    "Você sabe o que é ser “delulu” ?",
-    "No ambiente de trabalho, \"delulu\" é utilizado para descrever momentos que despertam esperança e ilusão, inclusive relacionados a metas profissionais.",
-    "Segundo os relatos nas redes sociais, a mentalidade \"delulu\" envolve o uso de afirmações, otimismo e pensamento positivo 👍 .",
-    "Delulu é uma abreviação informal de delusional."
-   ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 5
+   "s": 3
   },
   {
    "t": "prime",
@@ -316,17 +342,7 @@
    "src": [
     "bing_news"
    ],
-   "s": 3,
-   "first": "2026-12-23",
-   "def": [],
-   "ex": [
-    "Le hije de mi prime vive en Algeciras.",
-    "\"Metroid Prime 3 : Corruption\" es un videojuego de Nintendo vendido exclusivamente para Wii.",
-    "“Llevo todo el curso sacando sobresalientes, estoy en mi prime”.",
-    "No es la primera vez que sucede algo así."
-   ],
-   "at": "2026-12-23T01:27:59.722606Z",
-   "cue": 4
+   "s": 3
   },
   {
    "t": "ghostear",
@@ -338,14 +354,6 @@
   },
   {
    "t": "chats",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "aura",
    "n": 1,
    "src": [
     "bing_news"
@@ -391,27 +399,6 @@
     "bing_news"
    ],
    "s": 3
-  },
-  {
-   "t": "divorciada",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-11-25",
-   "def": [
-    "El término ‘divorciada’, en este caso, entraña también algo de comicidad .",
-    "female equivalent of divorciado",
-    "feminine singular of divorciado"
-   ],
-   "ex": [
-    "Para ellos, divorciada no se está, se es.",
-    "Esta clase de expresiones, como PEC , divorciada o zorra , han surgido más bien en entornos LGTBI y de chicas cisheterosexuales politizados.",
-    "Una divorciada es una persona que se elige a sí misma, que deja atrás algo que no le es bueno y que prioriza su cuidado."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 1
   },
   {
    "t": "neumático",
