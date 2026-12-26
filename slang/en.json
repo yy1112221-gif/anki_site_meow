@@ -1,15 +1,37 @@
 {
- "updated": "2026-12-25T01:26:11.336397Z",
+ "updated": "2026-12-26T01:18:27.129352Z",
  "lang": "en",
  "terms": [
   {
-   "t": "mogging",
-   "n": 13,
+   "t": "aura farming",
+   "n": 12,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 17,
+   "s": 16,
+   "first": "2026-11-24",
+   "def": [
+    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
+    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
+   ],
+   "ex": [
+    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
+    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
+    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
+    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
+   ],
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 27
+  },
+  {
+   "t": "mogging",
+   "n": 12,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 16,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -22,52 +44,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 21
-  },
-  {
-   "t": "aura farming",
-   "n": 11,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 15,
-   "first": "2026-11-24",
-   "def": [
-    "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
-    "This of where the slang meaning of aura farming intersects with Mystical Michaela's wisdom."
-   ],
-   "ex": [
-    "Aura farming is the art of cultivating an undeniable, magnetic energy that draws people in.",
-    "Whether it's exuding confidence, radiating charm, or just owning the room, aura farming is often used to elevate one's status and influence.",
-    "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
-    "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
-   ],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 24
-  },
-  {
-   "t": "unc",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-24",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 10
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 20
   },
   {
    "t": "rizz",
-   "n": 5,
+   "n": 6,
    "src": [
+    "bing_news",
     "google_news"
    ],
-   "s": 7,
+   "s": 10,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -80,22 +67,22 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 19
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 17
   },
   {
-   "t": "maxxing",
+   "t": "unc",
    "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 7,
-   "first": "2026-12-23",
+   "first": "2026-12-24",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 7
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 13
   },
   {
    "t": "anupamaa",
@@ -107,7 +94,7 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 42
   },
   {
@@ -120,22 +107,22 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 115
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 116
   },
   {
-   "t": "tea",
+   "t": "maxxing",
    "n": 2,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 6,
-   "first": "2026-12-24",
+   "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 9
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 6
   },
   {
    "t": "grinding",
@@ -156,7 +143,7 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 4
   },
   {
@@ -176,7 +163,7 @@
     "This is what makes slopaganda more than a passing trend.",
     "Not all slopaganda includes Trump, although a lot sure does."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 4
   },
   {
@@ -196,7 +183,7 @@
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 2
   },
   {
@@ -218,7 +205,7 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 6
   },
   {
@@ -233,7 +220,7 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 4
   },
   {
@@ -246,27 +233,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 2
-  },
-  {
-   "t": "crine",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-19",
-   "def": [
-    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
-    "To wither , wilt , shrivel",
-    "Hair of the head"
-   ],
-   "ex": [
-    "It's often written as \"I'm crine\" or \"I'm crine son.\""
-   ],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 4
   },
   {
    "t": "huzz",
@@ -284,7 +252,7 @@
     "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
     "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 3
   },
   {
@@ -297,8 +265,21 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 1
+  },
+  {
+   "t": "tea",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-24",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 8
   },
   {
    "t": "cooked",
@@ -319,8 +300,29 @@
     "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook.",
     "Cooked : Being in trouble, failing at something or showing a bad level skill."
    ],
-   "at": "2026-12-25T01:26:11.336397Z",
+   "at": "2026-12-26T01:18:27.129352Z",
    "cue": 9
+  },
+  {
+   "t": "ate",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-26",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 18
+  },
+  {
+   "t": "lowkey",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
   },
   {
    "t": "down bad",
@@ -356,6 +358,14 @@
   },
   {
    "t": "in my opinion",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "hodl",
    "n": 1,
    "src": [
     "google_news"
@@ -427,10 +437,18 @@
    "s": 3
   },
   {
-   "t": "huss huss huss",
+   "t": "lake ontario",
    "n": 1,
    "src": [
     "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "shrek",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
    "s": 3
   },
@@ -443,7 +461,7 @@
    "s": 3
   },
   {
-   "t": "spill it",
+   "t": "sus",
    "n": 1,
    "src": [
     "bing_news"
@@ -451,7 +469,7 @@
    "s": 3
   },
   {
-   "t": "bruh",
+   "t": "mid",
    "n": 1,
    "src": [
     "bing_news"
@@ -459,7 +477,7 @@
    "s": 3
   },
   {
-   "t": "skibidi",
+   "t": "ijbol",
    "n": 1,
    "src": [
     "bing_news"
@@ -467,7 +485,7 @@
    "s": 3
   },
   {
-   "t": "ohio",
+   "t": "atp",
    "n": 1,
    "src": [
     "bing_news"
@@ -475,28 +493,23 @@
    "s": 3
   },
   {
-   "t": "crashing out",
-   "n": 1,
+   "t": "crine",
+   "n": 2,
    "src": [
     "bing_news"
    ],
-   "s": 3
-  },
-  {
-   "t": "lock in",
-   "n": 1,
-   "src": [
-    "bing_news"
+   "s": 4,
+   "first": "2026-12-19",
+   "def": [
+    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
+    "To wither , wilt , shrivel",
+    "Hair of the head"
    ],
-   "s": 3
-  },
-  {
-   "t": "delulu",
-   "n": 1,
-   "src": [
-    "bing_news"
+   "ex": [
+    "It's often written as \"I'm crine\" or \"I'm crine son.\""
    ],
-   "s": 3
+   "at": "2026-12-25T01:26:11.336397Z",
+   "cue": 4
   },
   {
    "t": "looksmaxxing",
