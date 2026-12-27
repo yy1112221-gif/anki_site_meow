@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T01:18:27.129352Z",
+ "updated": "2026-12-27T00:55:37.212694Z",
  "lang": "en",
  "terms": [
   {
    "t": "aura farming",
-   "n": 12,
+   "n": 11,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 16,
+   "s": 15,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -21,17 +21,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 27
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 25
   },
   {
    "t": "mogging",
-   "n": 12,
+   "n": 11,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 16,
+   "s": 15,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -44,17 +44,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 20
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 18
   },
   {
    "t": "rizz",
-   "n": 6,
+   "n": 7,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 10,
+   "s": 11,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -67,8 +67,22 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 17
+  },
+  {
+   "t": "aura debt",
+   "n": 5,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 9,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 5
   },
   {
    "t": "unc",
@@ -81,8 +95,8 @@
    "first": "2026-12-24",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 13
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 11
   },
   {
    "t": "anupamaa",
@@ -94,8 +108,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 42
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 39
   },
   {
    "t": "to",
@@ -107,22 +121,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 116
-  },
-  {
-   "t": "maxxing",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-23",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 6
   },
   {
    "t": "grinding",
@@ -143,8 +143,30 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 4
+  },
+  {
+   "t": "cringe",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 6
   },
   {
    "t": "slopaganda",
@@ -163,7 +185,7 @@
     "This is what makes slopaganda more than a passing trend.",
     "Not all slopaganda includes Trump, although a lot sure does."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 4
   },
   {
@@ -183,30 +205,8 @@
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 2
-  },
-  {
-   "t": "cringe",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 6
   },
   {
    "t": "no cap bro",
@@ -220,7 +220,7 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 4
   },
   {
@@ -233,27 +233,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 2
-  },
-  {
-   "t": "huzz",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-15",
-   "def": [
-    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
-   ],
-   "ex": [
-    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
-    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
-    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
-   ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 3
   },
   {
    "t": "werwulf",
@@ -265,7 +246,7 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
+   "at": "2026-12-27T00:55:37.212694Z",
    "cue": 1
   },
   {
@@ -278,8 +259,8 @@
    "first": "2026-12-24",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 8
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 6
   },
   {
    "t": "cooked",
@@ -291,17 +272,17 @@
    "first": "2026-12-23",
    "def": [
     "Urban Dictionary states that “cooked” can mean someone is exhausted, high on marijuana or about to feel some consequences.",
-    "Whereas the slang “ let him cook ” means something positive—let him get his point across, or let him speak—“cooked” is a darker euphemism .",
-    "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage."
+    "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage.",
+    "Whereas the slang “ let him cook ” means something positive—let him get his point across, or let him speak—“cooked” is a darker euphemism ."
    ],
    "ex": [
     "The phrase \"we're cooked\" usually has a negative connotation.",
-    "You can get cooked in the group chat if your joke falls flat, or get cooked in the Chipotle line if the worker thinks your order is despicable.",
     "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook.",
+    "You can get cooked in the group chat if your joke falls flat, or get cooked in the Chipotle line if the worker thinks your order is despicable.",
     "Cooked : Being in trouble, failing at something or showing a bad level skill."
    ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 9
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 5
   },
   {
    "t": "ate",
@@ -313,8 +294,8 @@
    "first": "2026-12-26",
    "def": [],
    "ex": [],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 18
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 19
   },
   {
    "t": "lowkey",
@@ -322,7 +303,20 @@
    "src": [
     "google_news"
    ],
-   "s": 3
+   "s": 3,
+   "first": "2026-12-27",
+   "def": [
+    "Here is what \\\"lowkey\\\" means.\",\"headline\":\"What does 'lowkey' mean?",
+    "And unlike the \"low-key party\" meaning, new lowkey also has an opposite: highkey."
+   ],
+   "ex": [
+    "Leon went to see some lowkey movie.",
+    "Stefan was walking his dog down a lowkey path in the huge park.",
+    "Although highkey isn't nearly as common as lowkey, there are still lots of examples.",
+    "If someone says something is \"lowkey,\" it could be a compliment."
+   ],
+   "at": "2026-12-27T00:55:37.212694Z",
+   "cue": 6
   },
   {
    "t": "down bad",
@@ -381,7 +375,7 @@
    "s": 3
   },
   {
-   "t": "snl",
+   "t": "maxxing",
    "n": 1,
    "src": [
     "google_news"
@@ -397,6 +391,14 @@
    "s": 3
   },
   {
+   "t": "snl",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "clock it bro",
    "n": 1,
    "src": [
@@ -405,7 +407,7 @@
    "s": 3
   },
   {
-   "t": "another banger",
+   "t": "salty",
    "n": 1,
    "src": [
     "google_news"
@@ -445,15 +447,15 @@
    "s": 3
   },
   {
-   "t": "shrek",
+   "t": "larping",
    "n": 1,
    "src": [
-    "bing_news"
+    "google_news"
    ],
    "s": 3
   },
   {
-   "t": "face card",
+   "t": "shrek",
    "n": 1,
    "src": [
     "bing_news"
@@ -485,12 +487,31 @@
    "s": 3
   },
   {
-   "t": "atp",
+   "t": "face card",
    "n": 1,
    "src": [
     "bing_news"
    ],
    "s": 3
+  },
+  {
+   "t": "huzz",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-15",
+   "def": [
+    "The word huzz, she said, is \"deeply rooted in a highly misogynistic concept\" – yet the children using it might not know what misogyny means."
+   ],
+   "ex": [
+    "This week we're taking a closer look at another eyebrow-raising term: huzz.",
+    "Offering a definition, Mr Lindsay said: \"Basically, huzz is a replacement for hoes.\"",
+    "If your child has been called 'huzz' and feels targeted, the therapist said parents should intervene."
+   ],
+   "at": "2026-12-26T01:18:27.129352Z",
+   "cue": 3
   },
   {
    "t": "crine",
