@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-27T00:55:37.212694Z",
+ "updated": "2026-12-28T01:19:55.978406Z",
  "lang": "en",
  "terms": [
   {
    "t": "aura farming",
-   "n": 11,
+   "n": 12,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 15,
+   "s": 16,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -21,17 +21,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 25
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 26
   },
   {
    "t": "mogging",
-   "n": 11,
+   "n": 9,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 15,
+   "s": 13,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -44,17 +44,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 18
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 14
   },
   {
    "t": "rizz",
-   "n": 7,
+   "n": 8,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 11,
+   "s": 12,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -67,22 +67,31 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 17
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 20
   },
   {
-   "t": "aura debt",
-   "n": 5,
+   "t": "cringe",
+   "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 9,
-   "first": "2026-12-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 5
+   "s": 8,
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 7
   },
   {
    "t": "unc",
@@ -95,8 +104,22 @@
    "first": "2026-12-24",
    "def": [],
    "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 11
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 10
+  },
+  {
+   "t": "delulu",
+   "n": 3,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 7,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 6
   },
   {
    "t": "anupamaa",
@@ -108,8 +131,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 39
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 41
   },
   {
    "t": "to",
@@ -121,8 +144,38 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 116
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 126
+  },
+  {
+   "t": "maxxing",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 6
+  },
+  {
+   "t": "pookie",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 5
   },
   {
    "t": "grinding",
@@ -140,53 +193,32 @@
    "ex": [
     "Production came grinding to a halt.",
     "The hard drive is grinding away.",
-    "But so is the hope that grinding will pay off in the end.",
-    "Like grinding, this is another activity that could be detrimental if done too often."
+    "Ominous creakings and grindings came from the innards of the machine.",
+    "Grinding sometimes involves tight tolerances on the order of a few microns."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
+   "at": "2026-12-28T01:19:55.978406Z",
    "cue": 4
   },
   {
-   "t": "cringe",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 6
-  },
-  {
-   "t": "slopaganda",
+   "t": "bussy",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-14",
+   "first": "2026-12-19",
    "def": [
-    "According to the Oxford University Press, ‘slopaganda’ is the term used to describe propaganda propelled by AI, which enables online content to be distributed automatically."
+    "Want to know what bussy means, and how you might use the term in your sex life?",
+    "In the process, he learned what the word \"bussy\" — a sexual slang word sometimes used in gay communities — means."
    ],
    "ex": [
-    "A decade later, the recognition of slopaganda brings the story full circle.",
-    "Slopaganda may not inform us, but it still shapes our opinions.",
-    "This is what makes slopaganda more than a passing trend.",
-    "Not all slopaganda includes Trump, although a lot sure does."
+    "Because for some, saying “bussy” mid-coitus is a bit beyond the pale.",
+    "But it's not just the definition of “bussy” that may vary, depending on who you ask.",
+    "As with most things, “bussy” has both enthusiasts and detractors.",
+    "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 4
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 7
   },
   {
    "t": "gooner",
@@ -202,10 +234,10 @@
    ],
    "ex": [
     "Zane adds that gooners may also choose to engage solo and then seek out community support.",
-    "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners.",
-    "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says."
+    "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says.",
+    "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
+   "at": "2026-12-28T01:19:55.978406Z",
    "cue": 2
   },
   {
@@ -220,8 +252,34 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
+   "at": "2026-12-28T01:19:55.978406Z",
    "cue": 4
+  },
+  {
+   "t": "gyurareru",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 5
+  },
+  {
+   "t": "aura debt",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 2
   },
   {
    "t": "bt mat de",
@@ -232,9 +290,31 @@
    "s": 4,
    "first": "2026-12-23",
    "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
+   "ex": [
+    "Larp, LMAO, Clock It, Newt, BT Mat De, Niche వంటి పదాలు ఈ ఏడాది నెట్టింట తెగ ట్రెండ్ అయ్యాయి."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
    "cue": 2
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news"
+   ],
+   "s": 4,
+   "first": "2026-12-28",
+   "def": [
+    "Cambridge Dictionary added the word “skibidi” in August 2025, defining it as a word that can mean “cool” or “bad”, or nothing at all.",
+    "Cambridge Dictionary added “skibidi” in August 2025, describing it as a word that can mean “cool” or “bad”, or be used with no real meaning as a joke."
+   ],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads.",
+    "“A parent saying ‘skibidi’ or a brand using ‘6-7’ in an ad is often the thing that makes it cringe,” Nguyen says."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 9
   },
   {
    "t": "werwulf",
@@ -242,12 +322,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-23",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "tea",
@@ -255,12 +330,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-24",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "cooked",
@@ -268,21 +338,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-23",
-   "def": [
-    "Urban Dictionary states that “cooked” can mean someone is exhausted, high on marijuana or about to feel some consequences.",
-    "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage.",
-    "Whereas the slang “ let him cook ” means something positive—let him get his point across, or let him speak—“cooked” is a darker euphemism ."
-   ],
-   "ex": [
-    "The phrase \"we're cooked\" usually has a negative connotation.",
-    "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook.",
-    "You can get cooked in the group chat if your joke falls flat, or get cooked in the Chipotle line if the worker thinks your order is despicable.",
-    "Cooked : Being in trouble, failing at something or showing a bad level skill."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 5
+   "s": 3
   },
   {
    "t": "ate",
@@ -290,12 +346,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-26",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 19
+   "s": 3
   },
   {
    "t": "lowkey",
@@ -303,20 +354,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2026-12-27",
-   "def": [
-    "Here is what \\\"lowkey\\\" means.\",\"headline\":\"What does 'lowkey' mean?",
-    "And unlike the \"low-key party\" meaning, new lowkey also has an opposite: highkey."
-   ],
-   "ex": [
-    "Leon went to see some lowkey movie.",
-    "Stefan was walking his dog down a lowkey path in the huge park.",
-    "Although highkey isn't nearly as common as lowkey, there are still lots of examples.",
-    "If someone says something is \"lowkey,\" it could be a compliment."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "down bad",
@@ -359,14 +397,6 @@
    "s": 3
   },
   {
-   "t": "hodl",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "because they can",
    "n": 1,
    "src": [
@@ -375,7 +405,7 @@
    "s": 3
   },
   {
-   "t": "maxxing",
+   "t": "snl",
    "n": 1,
    "src": [
     "google_news"
@@ -384,14 +414,6 @@
   },
   {
    "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "snl",
    "n": 1,
    "src": [
     "google_news"
@@ -408,6 +430,22 @@
   },
   {
    "t": "salty",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "rizz dad",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "another banger",
    "n": 1,
    "src": [
     "google_news"
@@ -439,58 +477,18 @@
    "s": 3
   },
   {
+   "t": "slopaganda",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "lake ontario",
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "larping",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "shrek",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "sus",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "mid",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ijbol",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "face card",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -599,27 +597,6 @@
    ],
    "at": "2026-12-22T02:43:53.741049Z",
    "cue": 2
-  },
-  {
-   "t": "bussy",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-19",
-   "def": [
-    "Want to know what bussy means, and how you might use the term in your sex life?",
-    "In the process, he learned what the word \"bussy\" — a sexual slang word sometimes used in gay communities — means."
-   ],
-   "ex": [
-    "Because for some, saying “bussy” mid-coitus is a bit beyond the pale.",
-    "But it's not just the definition of “bussy” that may vary, depending on who you ask.",
-    "As with most things, “bussy” has both enthusiasts and detractors.",
-    "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
-   ],
-   "at": "2026-12-21T00:29:03.293517Z",
-   "cue": 7
   },
   {
    "t": "huss",

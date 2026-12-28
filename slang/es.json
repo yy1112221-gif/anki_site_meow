@@ -1,7 +1,213 @@
 {
- "updated": "2026-12-27T00:55:37.212694Z",
+ "updated": "2026-12-28T01:19:55.978406Z",
  "lang": "es",
  "terms": [
+  {
+   "t": "demure",
+   "n": 3,
+   "src": [
+    "bing_news"
+   ],
+   "s": 5,
+   "first": "2026-11-18",
+   "def": [
+    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
+    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
+    "Pero, ¿qué significa 'demure' exactamente?"
+   ],
+   "ex": [
+    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
+    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
+    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
+    "Tutti ora vorremmo essere un po' “demure”."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 13
+  },
+  {
+   "t": "six seven",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-11",
+   "def": [
+    "Six seven ha un significato preciso?"
+   ],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 3
+  },
+  {
+   "t": "si",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-08",
+   "def": [
+    "if , whether",
+    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
+   ],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 21
+  },
+  {
+   "t": "caramba",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "digamos",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-25",
+   "def": [],
+   "ex": [
+    "Digamos que no me sorprendí.",
+    "Digamos simplemente que no estaba sorprendida.",
+    "Repetir \"digamos\" envía la señal inconsciente de que el hablante todavía no terminó su idea y evita perder el ritmo de la conversación.",
+    "-Atenuar o matizar afirmaciones (efecto \"amortiguador\"): desde la pragmática lingüística, \"digamos\" funciona muchas veces como un suavizador."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "doomscrolling",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-09",
+   "def": [],
+   "ex": [
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling.",
+    "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
+    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "slopaganda",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-21",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 2
+  },
+  {
+   "t": "bero-kupula",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-22",
+   "def": [],
+   "ex": [
+    "La nueva expresión en euskera para referirse a episodios de calor extremo, bero-kupula, es la palabra del año, según Euskaltzaindia y UZEI .",
+    "“Bero-kupula”, o cúpula de calor, es un fenómeno meteorológico."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 3
+  },
+  {
+   "t": "anotop at",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-15",
+   "def": [
+    "El líder del Partido Popular (PP) recurrió a una expresión que, aunque carece de significado, se convirtió en una de las protagonistas de su campaña electoral: \"Anotop At\"."
+   ],
+   "ex": [
+    "Cuando acudió a votar, uno de los integrantes de su mesa electoral le llamó «Anotop At».",
+    "¿Sabéis cómo se va a llamar la serie? ‘Anotop At’» , expresó el líder del PP.",
+    "Las cuentas de redes sociales del PP comenzaron a utilizar «Anotop At» como reclamo para conectar con los usuarios más jóvenes .",
+    "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 2
+  },
+  {
+   "t": "no puedo más",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "No puedo más con ello."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "fomo",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "side quest",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 1
+  },
+  {
+   "t": "boomers",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "Aquí va una guía básica con el argot que ya salpica las conversaciones de un grueso de boomers y da un nuevo nervio al habla."
+   ],
+   "at": "2026-12-28T01:19:55.978406Z",
+   "cue": 3
+  },
   {
    "t": "farmear aura",
    "n": 3,
@@ -23,136 +229,6 @@
    ],
    "at": "2026-12-27T00:55:37.212694Z",
    "cue": 3
-  },
-  {
-   "t": "demure",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-11-18",
-   "def": [
-    "Su uso se ha popularizo en redes sociales y su significado parece que ha adquirido nuevas acepciones Demure, la palabra de moda...",
-    "La traducción literal de la palabra 'demure' es 'recatada'. 'Very mindful, very demure' significaría algo así como ' muy consciente, muy recatada '.",
-    "Pero, ¿qué significa 'demure' exactamente?"
-   ],
-   "ex": [
-    "“Very demure, very mindful”, dice, con tono sottomesso e molto calmo.",
-    "Inizialmente demure descrive una persona, generalmente una donna, caratterizzata da riservatezza, modestia, pudore e discrezione.",
-    "En la cultura pop, \"demure\" ha adquirido un nuevo sentido tras volverse un meme este año.",
-    "Tutti ora vorremmo essere un po' “demure”."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 14
-  },
-  {
-   "t": "six seven",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-11",
-   "def": [
-    "Six seven ha un significato preciso?"
-   ],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 2
-  },
-  {
-   "t": "si",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-08",
-   "def": [
-    "if , whether",
-    "precedes something obvious that the other person didn't consider when saying something precedes a counterargument / rebuttal : but ; (why is X Y) if...(?); (why did X happen) if...(?); (why would you do that) when...(?); (why did you do that) if...(?), etc"
-   ],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 27
-  },
-  {
-   "t": "caramba",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 1
-  },
-  {
-   "t": "digamos",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-25",
-   "def": [],
-   "ex": [
-    "Digamos que no me sorprendí.",
-    "Digamos simplemente que no estaba sorprendida.",
-    "Desde la pragmática lingüística, \"digamos\" funciona muchas veces como un suavizador o atenuador .",
-    "Repetir \\\"digamos\\\" envía una señal inconsciente de que el hablante todavía no terminó su idea."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 2
-  },
-  {
-   "t": "doomscrolling",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-09",
-   "def": [],
-   "ex": [
-    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling.",
-    "Según Mayo Clinic, la exposición a redes sociales tienen una importante vinculación con la propagación del doomscrolling.",
-    "Sin embargo, esta revolución tecnológica de las comunicaciones también impulsó la irrupción de nuevos fenómenos negativos como el doomscrolling ."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 2
-  },
-  {
-   "t": "slopaganda",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-21",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 2
-  },
-  {
-   "t": "bero-kupula",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [],
-   "ex": [
-    "“Bero-kupula”, o cúpula de calor, es un fenómeno meteorológico.",
-    "La nueva expresión en euskera para referirse a episodios de calor extremo, bero-kupula, es la palabra del año, según Euskaltzaindia y UZEI ."
-   ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 4
   },
   {
    "t": "neumáticos",
@@ -187,19 +263,6 @@
    "ex": [
     "Un horno microondas, con que tenga una función de calentado, ya va bien."
    ],
-   "at": "2026-12-27T00:55:37.212694Z",
-   "cue": 1
-  },
-  {
-   "t": "crema anestésica",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [],
-   "ex": [],
    "at": "2026-12-27T00:55:37.212694Z",
    "cue": 1
   },
@@ -331,82 +394,6 @@
    ],
    "at": "2026-12-27T00:55:37.212694Z",
    "cue": 4
-  },
-  {
-   "t": "prime",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ghostear",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "aura",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "no puedo más",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "fomo",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "side quest",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "boomers",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "anotop at",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-15",
-   "def": [
-    "El líder del Partido Popular (PP) recurrió a una expresión que, aunque carece de significado, se convirtió en una de las protagonistas de su campaña electoral: \"Anotop At\"."
-   ],
-   "ex": [
-    "Cuando acudió a votar, uno de los integrantes de su mesa electoral le llamó «Anotop At».",
-    "¿Sabéis cómo se va a llamar la serie? ‘Anotop At’» , expresó el líder del PP.",
-    "Las cuentas de redes sociales del PP comenzaron a utilizar «Anotop At» como reclamo para conectar con los usuarios más jóvenes .",
-    "La frase que quedó registrada, en cambio, sonó como “Anotop At” y provocó risas en el recinto."
-   ],
-   "at": "2026-12-26T01:18:27.129352Z",
-   "cue": 1
   },
   {
    "t": "mbappé special",
