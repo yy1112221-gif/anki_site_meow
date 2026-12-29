@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:19:55.978406Z",
+ "updated": "2026-12-29T03:45:59.367082Z",
  "lang": "en",
  "terms": [
   {
@@ -21,17 +21,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 26
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 25
   },
   {
    "t": "mogging",
-   "n": 9,
+   "n": 11,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 13,
+   "s": 15,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -44,17 +44,17 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 14
   },
   {
    "t": "rizz",
-   "n": 8,
+   "n": 7,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 12,
+   "s": 11,
    "first": "2026-12-04",
    "def": [
     "A person 's ability to attract a love interest , usually female ; attractiveness , charm",
@@ -67,45 +67,51 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 20
   },
   {
-   "t": "cringe",
+   "t": "unc",
    "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 8,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
-   "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
-   ],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 7
+   "first": "2026-12-24",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 10
   },
   {
-   "t": "unc",
+   "t": "to",
+   "n": 5,
+   "src": [
+    "google_news"
+   ],
+   "s": 7,
+   "first": "2026-12-23",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 123
+  },
+  {
+   "t": "pookie",
    "n": 3,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 7,
-   "first": "2026-12-24",
+   "first": "2026-12-28",
    "def": [],
-   "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 10
+   "ex": [
+    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
+   ],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 7
   },
   {
    "t": "delulu",
@@ -118,8 +124,8 @@
    "first": "2026-12-28",
    "def": [],
    "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 6
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 7
   },
   {
    "t": "anupamaa",
@@ -131,24 +137,11 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 41
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 45
   },
   {
-   "t": "to",
-   "n": 4,
-   "src": [
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-23",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 126
-  },
-  {
-   "t": "maxxing",
+   "t": "skibidi",
    "n": 2,
    "src": [
     "bing_news",
@@ -156,26 +149,17 @@
    ],
    "s": 6,
    "first": "2026-12-28",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 6
-  },
-  {
-   "t": "pookie",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
+   "def": [
+    "Cambridge Dictionary added the word “skibidi” in August 2025, defining it as a word that can mean “cool” or “bad”, or nothing at all.",
+    "Cambridge Dictionary added “skibidi” in August 2025, describing it as a word that can mean “cool” or “bad”, or be used with no real meaning as a joke."
    ],
-   "s": 6,
-   "first": "2026-12-28",
-   "def": [],
    "ex": [
-    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
+    "Skibidi we put the rhythm to the 'tism!",
+    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads.",
+    "“A parent saying ‘skibidi’ or a brand using ‘6-7’ in an ad is often the thing that makes it cringe,” Nguyen says."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 5
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 7
   },
   {
    "t": "grinding",
@@ -193,11 +177,63 @@
    "ex": [
     "Production came grinding to a halt.",
     "The hard drive is grinding away.",
-    "Ominous creakings and grindings came from the innards of the machine.",
-    "Grinding sometimes involves tight tolerances on the order of a few microns."
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 4
+  },
+  {
+   "t": "cringe",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 7
+  },
+  {
+   "t": "gyurareru",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "Gyurareru does not prove that AI is eliminating jobs in Japan.",
+    "Japan has several competing year-end word contests, and gyurareru did not win them all.",
+    "Gyurareru began appearing on social media in early 2025, according to Sanseido, but its use grew sharply this year."
+   ],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 8
+  },
+  {
+   "t": "aura debt",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 3
   },
   {
    "t": "bussy",
@@ -217,8 +253,8 @@
     "As with most things, “bussy” has both enthusiasts and detractors.",
     "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 7
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 5
   },
   {
    "t": "gooner",
@@ -237,7 +273,7 @@
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says.",
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 2
   },
   {
@@ -252,34 +288,21 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 4
   },
   {
-   "t": "gyurareru",
+   "t": "it",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-28",
+   "first": "2026-12-29",
    "def": [],
    "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 5
-  },
-  {
-   "t": "aura debt",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 2
+   "at": "2026-12-29T03:45:59.367082Z",
+   "cue": 103
   },
   {
    "t": "bt mat de",
@@ -293,28 +316,8 @@
    "ex": [
     "Larp, LMAO, Clock It, Newt, BT Mat De, Niche వంటి పదాలు ఈ ఏడాది నెట్టింట తెగ ట్రెండ్ అయ్యాయి."
    ],
-   "at": "2026-12-28T01:19:55.978406Z",
+   "at": "2026-12-29T03:45:59.367082Z",
    "cue": 2
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-28",
-   "def": [
-    "Cambridge Dictionary added the word “skibidi” in August 2025, defining it as a word that can mean “cool” or “bad”, or nothing at all.",
-    "Cambridge Dictionary added “skibidi” in August 2025, describing it as a word that can mean “cool” or “bad”, or be used with no real meaning as a joke."
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads.",
-    "“A parent saying ‘skibidi’ or a brand using ‘6-7’ in an ad is often the thing that makes it cringe,” Nguyen says."
-   ],
-   "at": "2026-12-28T01:19:55.978406Z",
-   "cue": 9
   },
   {
    "t": "werwulf",
@@ -334,14 +337,6 @@
   },
   {
    "t": "cooked",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "ate",
    "n": 1,
    "src": [
     "google_news"
@@ -373,7 +368,7 @@
    "s": 3
   },
   {
-   "t": "i don",
+   "t": "right now",
    "n": 1,
    "src": [
     "google_news"
@@ -382,6 +377,14 @@
   },
   {
    "t": "maybe",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "i don",
    "n": 1,
    "src": [
     "google_news"
@@ -405,7 +408,7 @@
    "s": 3
   },
   {
-   "t": "snl",
+   "t": "maxxing",
    "n": 1,
    "src": [
     "google_news"
@@ -414,6 +417,14 @@
   },
   {
    "t": "human",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "snl",
    "n": 1,
    "src": [
     "google_news"
@@ -430,30 +441,6 @@
   },
   {
    "t": "salty",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "rizz dad",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "another banger",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "it",
    "n": 1,
    "src": [
     "google_news"
@@ -485,10 +472,26 @@
    "s": 3
   },
   {
-   "t": "lake ontario",
+   "t": "larping",
    "n": 1,
    "src": [
     "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "shrek",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "sus",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
    "s": 3
   },
