@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-29T03:45:59.367082Z",
+ "updated": "2026-12-30T01:55:30.099111Z",
  "lang": "en",
  "terms": [
   {
    "t": "aura farming",
-   "n": 12,
+   "n": 14,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 16,
+   "s": 18,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -21,8 +21,8 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 25
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 27
   },
   {
    "t": "mogging",
@@ -44,7 +44,7 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 14
   },
   {
@@ -67,21 +67,44 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 20
   },
   {
-   "t": "unc",
+   "t": "cringe",
    "n": 4,
    "src": [
     "bing_news",
     "google_news"
    ],
    "s": 8,
-   "first": "2026-12-24",
+   "first": "2026-12-05",
+   "def": [
+    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
+    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
+    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
+   ],
+   "ex": [
+    "He cringed as the bird collided with the window.",
+    "He glanced with a cringe at the mess on his desk.",
+    "Suddenly, this use of “cringe” seems to be everywhere.",
+    "“Cringe is a VERB,” an anonymous user insisted."
+   ],
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 8
+  },
+  {
+   "t": "delulu",
+   "n": 4,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 8,
+   "first": "2026-12-28",
    "def": [],
    "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 10
   },
   {
@@ -94,38 +117,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 123
-  },
-  {
-   "t": "pookie",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-12-28",
-   "def": [],
-   "ex": [
-    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
-   ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 7
-  },
-  {
-   "t": "delulu",
-   "n": 3,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 7,
-   "first": "2026-12-28",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 7
   },
   {
    "t": "anupamaa",
@@ -137,29 +130,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 45
-  },
-  {
-   "t": "skibidi",
-   "n": 2,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 6,
-   "first": "2026-12-28",
-   "def": [
-    "Cambridge Dictionary added the word “skibidi” in August 2025, defining it as a word that can mean “cool” or “bad”, or nothing at all.",
-    "Cambridge Dictionary added “skibidi” in August 2025, describing it as a word that can mean “cool” or “bad”, or be used with no real meaning as a joke."
-   ],
-   "ex": [
-    "Skibidi we put the rhythm to the 'tism!",
-    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads.",
-    "“A parent saying ‘skibidi’ or a brand using ‘6-7’ in an ad is often the thing that makes it cringe,” Nguyen says."
-   ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 7
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 50
   },
   {
    "t": "grinding",
@@ -180,30 +152,23 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 4
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 3
   },
   {
-   "t": "cringe",
+   "t": "no cap bro",
    "n": 3,
    "src": [
     "google_news"
    ],
    "s": 5,
-   "first": "2026-12-05",
-   "def": [
-    "“Cringe,” according to my 2006 American Heritage Dictionary, is mainly a verb, though it can also be used as a noun to mean the act of cringing.",
-    "To cower , flinch , recoil , shrink , or tense , as in disgust , embarrassment , or fear",
-    "To experience an inward feeling of disgust, embarrassment, or fear; to feel very embarrassed"
-   ],
+   "first": "2026-12-21",
+   "def": [],
    "ex": [
-    "He cringed as the bird collided with the window.",
-    "He glanced with a cringe at the mess on his desk.",
-    "Suddenly, this use of “cringe” seems to be everywhere.",
-    "“Cringe is a VERB,” an anonymous user insisted."
+    "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 7
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 5
   },
   {
    "t": "gyurareru",
@@ -215,25 +180,13 @@
    "first": "2026-12-28",
    "def": [],
    "ex": [
+    "The slang \"gyurareru\" being named word of the year shows that AI-related anxiety over job loss is spreading globally.",
     "Gyurareru does not prove that AI is eliminating jobs in Japan.",
     "Japan has several competing year-end word contests, and gyurareru did not win them all.",
     "Gyurareru began appearing on social media in early 2025, according to Sanseido, but its use grew sharply this year."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 8
-  },
-  {
-   "t": "aura debt",
-   "n": 3,
-   "src": [
-    "google_news"
-   ],
-   "s": 5,
-   "first": "2026-12-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 3
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 5
   },
   {
    "t": "bussy",
@@ -253,8 +206,8 @@
     "As with most things, “bussy” has both enthusiasts and detractors.",
     "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 5
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 7
   },
   {
    "t": "gooner",
@@ -273,23 +226,21 @@
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says.",
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 2
   },
   {
-   "t": "no cap bro",
+   "t": "larping",
    "n": 2,
    "src": [
     "google_news"
    ],
    "s": 4,
-   "first": "2026-12-21",
+   "first": "2026-12-30",
    "def": [],
-   "ex": [
-    "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
-   ],
-   "at": "2026-12-29T03:45:59.367082Z",
-   "cue": 4
+   "ex": [],
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 7
   },
   {
    "t": "it",
@@ -301,8 +252,36 @@
    "first": "2026-12-29",
    "def": [],
    "ex": [],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 103
+  },
+  {
+   "t": "pookie",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
+   ],
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 7
+  },
+  {
+   "t": "aura debt",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 2
   },
   {
    "t": "bt mat de",
@@ -316,11 +295,24 @@
    "ex": [
     "Larp, LMAO, Clock It, Newt, BT Mat De, Niche వంటి పదాలు ఈ ఏడాది నెట్టింట తెగ ట్రెండ్ అయ్యాయి."
    ],
-   "at": "2026-12-29T03:45:59.367082Z",
+   "at": "2026-12-30T01:55:30.099111Z",
    "cue": 2
   },
   {
    "t": "werwulf",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3,
+   "first": "2026-12-30",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-30T01:55:30.099111Z",
+   "cue": 1
+  },
+  {
+   "t": "cooked",
    "n": 1,
    "src": [
     "google_news"
@@ -336,7 +328,7 @@
    "s": 3
   },
   {
-   "t": "cooked",
+   "t": "down bad",
    "n": 1,
    "src": [
     "google_news"
@@ -345,14 +337,6 @@
   },
   {
    "t": "lowkey",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "down bad",
    "n": 1,
    "src": [
     "google_news"
@@ -408,22 +392,6 @@
    "s": 3
   },
   {
-   "t": "maxxing",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "human",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "snl",
    "n": 1,
    "src": [
@@ -441,6 +409,14 @@
   },
   {
    "t": "salty",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "s viral",
    "n": 1,
    "src": [
     "google_news"
@@ -472,10 +448,18 @@
    "s": 3
   },
   {
-   "t": "larping",
+   "t": "skibidi",
    "n": 1,
    "src": [
     "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "best crossover ever",
+   "n": 1,
+   "src": [
+    "bing_news"
    ],
    "s": 3
   },
@@ -488,7 +472,15 @@
    "s": 3
   },
   {
-   "t": "sus",
+   "t": "lock in",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "looksmaxxing",
    "n": 1,
    "src": [
     "bing_news"
@@ -532,25 +524,6 @@
    ],
    "at": "2026-12-25T01:26:11.336397Z",
    "cue": 4
-  },
-  {
-   "t": "looksmaxxing",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3,
-   "first": "2026-12-22",
-   "def": [
-    "Origins and risks Vs. feminine beauty expectations Seeing a doctor Summary Looksmaxxing is an online trend that describes self-enhancement practices typically followed by young men."
-   ],
-   "ex": [
-    "Looksmaxxing content typically exists in forums on the internet and across social media.",
-    "Viewing looksmaxxing content may have an effect on the mental health of young men.",
-    "Looksmaxxing can range from a new haircut to undergoing cosmetic surgery."
-   ],
-   "at": "2026-12-22T02:43:53.741049Z",
-   "cue": 5
   },
   {
    "t": "glazing",
