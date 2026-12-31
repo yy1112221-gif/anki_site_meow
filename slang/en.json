@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:55:30.099111Z",
+ "updated": "2026-12-31T01:45:18.398653Z",
  "lang": "en",
  "terms": [
   {
@@ -21,7 +21,7 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 27
   },
   {
@@ -44,8 +44,8 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 14
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 13
   },
   {
    "t": "rizz",
@@ -67,8 +67,22 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 20
+  },
+  {
+   "t": "delulu",
+   "n": 5,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 9,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 10
   },
   {
    "t": "cringe",
@@ -90,22 +104,8 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 8
-  },
-  {
-   "t": "delulu",
-   "n": 4,
-   "src": [
-    "bing_news",
-    "google_news"
-   ],
-   "s": 8,
-   "first": "2026-12-28",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 10
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 7
   },
   {
    "t": "to",
@@ -115,10 +115,16 @@
    ],
    "s": 7,
    "first": "2026-12-23",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 123
+   "def": [
+    "ISO 639-1 language code for Tongan",
+    "A particle used for marking the following verb as an infinitive"
+   ],
+   "ex": [
+    "He asked me what to do.",
+    "I have places to go and people to see."
+   ],
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 113
   },
   {
    "t": "anupamaa",
@@ -130,8 +136,8 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 50
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 49
   },
   {
    "t": "grinding",
@@ -152,7 +158,7 @@
     "But so is the hope that grinding will pay off in the end.",
     "Like grinding, this is another activity that could be detrimental if done too often."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 3
   },
   {
@@ -167,7 +173,7 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 5
   },
   {
@@ -185,8 +191,21 @@
     "Japan has several competing year-end word contests, and gyurareru did not win them all.",
     "Gyurareru began appearing on social media in early 2025, according to Sanseido, but its use grew sharply this year."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 5
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 4
+  },
+  {
+   "t": "aura debt",
+   "n": 3,
+   "src": [
+    "google_news"
+   ],
+   "s": 5,
+   "first": "2026-12-27",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 3
   },
   {
    "t": "bussy",
@@ -206,8 +225,21 @@
     "As with most things, “bussy” has both enthusiasts and detractors.",
     "\"Damn jack antonoff come produce this bussy,\" the tweet reads."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 7
+  },
+  {
+   "t": "ate",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2026-12-31",
+   "def": [],
+   "ex": [],
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 27
   },
   {
    "t": "gooner",
@@ -226,7 +258,7 @@
     "Many gooners enjoy \"sharing what porn they're watching with other gooners and how intense their masturbatory experience was,\" he says.",
     "Featuring everything from narrative-driven stories to hypnosis, they are proliferating across X as “bate fuel” for gooners."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 2
   },
   {
@@ -239,7 +271,7 @@
    "first": "2026-12-30",
    "def": [],
    "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 7
   },
   {
@@ -252,7 +284,7 @@
    "first": "2026-12-29",
    "def": [],
    "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 103
   },
   {
@@ -267,21 +299,8 @@
    "ex": [
     "A week before she died she changed her will and left her entire fortune to her dog Pookie."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 7
-  },
-  {
-   "t": "aura debt",
-   "n": 2,
-   "src": [
-    "google_news"
-   ],
-   "s": 4,
-   "first": "2026-12-27",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 2
+   "at": "2026-12-31T01:45:18.398653Z",
+   "cue": 6
   },
   {
    "t": "bt mat de",
@@ -295,24 +314,11 @@
    "ex": [
     "Larp, LMAO, Clock It, Newt, BT Mat De, Niche వంటి పదాలు ఈ ఏడాది నెట్టింట తెగ ట్రెండ్ అయ్యాయి."
    ],
-   "at": "2026-12-30T01:55:30.099111Z",
+   "at": "2026-12-31T01:45:18.398653Z",
    "cue": 2
   },
   {
-   "t": "werwulf",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-30",
-   "def": [],
-   "ex": [],
-   "at": "2026-12-30T01:55:30.099111Z",
-   "cue": 1
-  },
-  {
-   "t": "cooked",
+   "t": "tea",
    "n": 1,
    "src": [
     "google_news"
@@ -320,7 +326,15 @@
    "s": 3
   },
   {
-   "t": "tea",
+   "t": "werwulf",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "cooked",
    "n": 1,
    "src": [
     "google_news"
@@ -352,14 +366,6 @@
    "s": 3
   },
   {
-   "t": "right now",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "maybe",
    "n": 1,
    "src": [
@@ -377,6 +383,14 @@
   },
   {
    "t": "in my opinion",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "go warm eba",
    "n": 1,
    "src": [
     "google_news"
@@ -424,23 +438,15 @@
    "s": 3
   },
   {
-   "t": "breadcrumber",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "future-faker",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "slopaganda",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "no ragebait me",
    "n": 1,
    "src": [
     "google_news"
@@ -456,15 +462,7 @@
    "s": 3
   },
   {
-   "t": "best crossover ever",
-   "n": 1,
-   "src": [
-    "bing_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "shrek",
+   "t": "clock it",
    "n": 1,
    "src": [
     "bing_news"
@@ -481,6 +479,14 @@
   },
   {
    "t": "looksmaxxing",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "crine",
    "n": 1,
    "src": [
     "bing_news"
@@ -505,25 +511,6 @@
    ],
    "at": "2026-12-26T01:18:27.129352Z",
    "cue": 3
-  },
-  {
-   "t": "crine",
-   "n": 2,
-   "src": [
-    "bing_news"
-   ],
-   "s": 4,
-   "first": "2026-12-19",
-   "def": [
-    "\"Crine\" is slang for crying, as in, laughing so hard you're crying.",
-    "To wither , wilt , shrivel",
-    "Hair of the head"
-   ],
-   "ex": [
-    "It's often written as \"I'm crine\" or \"I'm crine son.\""
-   ],
-   "at": "2026-12-25T01:26:11.336397Z",
-   "cue": 4
   },
   {
    "t": "glazing",
