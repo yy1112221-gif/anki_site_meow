@@ -1,15 +1,15 @@
 {
- "updated": "2027-01-01T01:56:09.245920Z",
+ "updated": "2027-01-02T02:01:15.737970Z",
  "lang": "en",
  "terms": [
   {
    "t": "aura farming",
-   "n": 10,
+   "n": 11,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 14,
+   "s": 15,
    "first": "2026-11-24",
    "def": [
     "The act of cultivating an appearance or aesthetic of effortless, nonchalant charisma",
@@ -21,17 +21,17 @@
     "Sung Jinwoo, the protagonist of Solo Leveling , who's become the internet's unofficial king of aura farming .",
     "Aura farming requires the same care, patience, and cultivation as growing a nutritious crop of vegetables."
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 19
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 23
   },
   {
    "t": "mogging",
-   "n": 7,
+   "n": 10,
    "src": [
     "bing_news",
     "google_news"
    ],
-   "s": 11,
+   "s": 14,
    "first": "2026-11-18",
    "def": [
     "\"Mogging,\" which drew nearly 80,000 searches, means outshining others in terms of looks, skill or success.",
@@ -44,8 +44,22 @@
     "Are you mogging or maxxing?",
     "#WordOfTheDay: \"mogging\" Curious about the definition and etymology of our WOTD?"
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 11
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 15
+  },
+  {
+   "t": "delulu",
+   "n": 8,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 12,
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 13
   },
   {
    "t": "rizz",
@@ -67,22 +81,27 @@
     "Tumhe lagta hai (You think) you have the rizz.",
     "You got her number ? W rizz !"
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 16
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 18
   },
   {
-   "t": "delulu",
-   "n": 5,
+   "t": "to",
+   "n": 6,
    "src": [
-    "bing_news",
     "google_news"
    ],
-   "s": 9,
-   "first": "2026-12-28",
-   "def": [],
-   "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 10
+   "s": 8,
+   "first": "2026-12-23",
+   "def": [
+    "ISO 639-1 language code for Tongan",
+    "A particle used for marking the following verb as an infinitive"
+   ],
+   "ex": [
+    "He asked me what to do.",
+    "I have places to go and people to see."
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 123
   },
   {
    "t": "cringe",
@@ -104,8 +123,8 @@
     "Suddenly, this use of “cringe” seems to be everywhere.",
     "“Cringe is a VERB,” an anonymous user insisted."
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 8
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 7
   },
   {
    "t": "anupamaa",
@@ -117,27 +136,78 @@
    "first": "2026-12-23",
    "def": [],
    "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 45
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 47
   },
   {
-   "t": "to",
+   "t": "pookie",
+   "n": 4,
+   "src": [
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2027-01-02",
+   "def": [],
+   "ex": [
+    "A week before she died she changed her will and left her entire fortune to her dog Pookie."
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 9
+  },
+  {
+   "t": "skibidi",
+   "n": 2,
+   "src": [
+    "bing_news",
+    "google_news"
+   ],
+   "s": 6,
+   "first": "2027-01-02",
+   "def": [],
+   "ex": [
+    "Skibidi we put the rhythm to the 'tism!",
+    "It originated from a YouTube videos series called ‘Skibidi Toilet’ that featured animated talking heads."
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 8
+  },
+  {
+   "t": "gyurareru",
    "n": 3,
    "src": [
     "google_news"
    ],
    "s": 5,
-   "first": "2026-12-23",
+   "first": "2026-12-28",
+   "def": [],
+   "ex": [
+    "The slang \"gyurareru\" being named word of the year shows that AI-related anxiety over job loss is spreading globally.",
+    "Gyurareru does not prove that AI is eliminating jobs in Japan.",
+    "Japan has several competing year-end word contests, and gyurareru did not win them all.",
+    "\" Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da .\""
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 6
+  },
+  {
+   "t": "bussy",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2027-01-02",
    "def": [
-    "ISO 639-1 language code for Tongan",
-    "A particle used for marking the following verb as an infinitive"
+    "Want to know what bussy means, and how you might use the term in your sex life?",
+    "In the process, he learned what the word \"bussy\" — a sexual slang word sometimes used in gay communities — means."
    ],
    "ex": [
-    "He asked me what to do.",
-    "I have places to go and people to see."
+    "Because for some, saying “bussy” mid-coitus is a bit beyond the pale.",
+    "But it's not just the definition of “bussy” that may vary, depending on who you ask.",
+    "As with most things, “bussy” has both enthusiasts and detractors."
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 99
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 7
   },
   {
    "t": "ate",
@@ -152,8 +222,28 @@
     "past participle of eat"
    ],
    "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 25
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 24
+  },
+  {
+   "t": "grinding",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2027-01-02",
+   "def": [
+    "“Grinding” refers to putting in repetitive, long hours on a task."
+   ],
+   "ex": [
+    "Production came grinding to a halt.",
+    "The hard drive is grinding away.",
+    "But so is the hope that grinding will pay off in the end.",
+    "Like grinding, this is another activity that could be detrimental if done too often."
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 2
   },
   {
    "t": "no cap bro",
@@ -167,8 +257,23 @@
    "ex": [
     "The hilarious and engaging ‘No Cap Bro’ Gujarati rap remix was made based on requests from online users on the platform."
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
+   "at": "2027-01-02T02:01:15.737970Z",
    "cue": 4
+  },
+  {
+   "t": "larping",
+   "n": 2,
+   "src": [
+    "google_news"
+   ],
+   "s": 4,
+   "first": "2027-01-02",
+   "def": [],
+   "ex": [
+    "Are you truly embodying your new aesthetic, or are you LARPing ?"
+   ],
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 7
   },
   {
    "t": "it",
@@ -186,8 +291,8 @@
     "Take this book and put it on the shelf.",
     "Take each day as it comes."
    ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 94
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 104
   },
   {
    "t": "aura debt",
@@ -199,21 +304,21 @@
    "first": "2026-12-27",
    "def": [],
    "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
+   "at": "2027-01-02T02:01:15.737970Z",
    "cue": 2
   },
   {
-   "t": "unc",
+   "t": "bt mat de",
    "n": 2,
    "src": [
-    "bing_news"
+    "google_news"
    ],
    "s": 4,
-   "first": "2027-01-01",
+   "first": "2027-01-02",
    "def": [],
    "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 10
+   "at": "2027-01-02T02:01:15.737970Z",
+   "cue": 2
   },
   {
    "t": "tea",
@@ -221,12 +326,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2027-01-01",
-   "def": [],
-   "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 7
+   "s": 3
   },
   {
    "t": "werwulf",
@@ -234,12 +334,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2027-01-01",
-   "def": [],
-   "ex": [],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 1
+   "s": 3
   },
   {
    "t": "cooked",
@@ -247,58 +342,7 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2027-01-01",
-   "def": [
-    "Urban Dictionary states that “cooked” can mean someone is exhausted, high on marijuana or about to feel some consequences.",
-    "Teens today might not know what it means when someone's \"goose is cooked,\" meaning someone's in trouble, but it's similar to the current usage."
-   ],
-   "ex": [
-    "Cooked : Being in trouble, failing at something or showing a bad level skill.",
-    "The phrase \"we're cooked\" usually has a negative connotation.",
-    "Teen slang, explained If you're feeling cooked, that's bad, but if someone is cooking, that's good and you should let them cook."
-   ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 7
-  },
-  {
-   "t": "gyurareru",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2026-12-28",
-   "def": [],
-   "ex": [
-    "Gyurareru does not prove that AI is eliminating jobs in Japan.",
-    "Japan has several competing year-end word contests, and gyurareru did not win them all.",
-    "\" Ikura puroguramingu o manande te ni shoku o tsuketa to shite mo, tsumaru tokoro gyurareru dake da .\"",
-    "The slang \"gyurareru\" being named word of the year shows that AI-related anxiety over job loss is spreading globally."
-   ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 6
-  },
-  {
-   "t": "lowkey",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3,
-   "first": "2027-01-01",
-   "def": [
-    "Here is what \\\"lowkey\\\" means.\",\"headline\":\"What does 'lowkey' mean?",
-    "And unlike the \"low-key party\" meaning, new lowkey also has an opposite: highkey."
-   ],
-   "ex": [
-    "Leon went to see some lowkey movie.",
-    "Stefan was walking his dog down a lowkey path in the huge park.",
-    "Although highkey isn't nearly as common as lowkey, there are still lots of examples.",
-    "If someone says something is \"lowkey,\" it could be a compliment."
-   ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 6
+   "s": 3
   },
   {
    "t": "down bad",
@@ -306,24 +350,10 @@
    "src": [
     "google_news"
    ],
-   "s": 3,
-   "first": "2027-01-01",
-   "def": [
-    "\"Down bad\" generally means being in a difficult, unhappy or desperate situation.",
-    "\"I've been down bad since losing my job.\" — Describes someone going through a difficult period.",
-    "In a difficult situation, despondent"
-   ],
-   "ex": [
-    "Lord forgive me, I'm down bad for a white boy again.",
-    "If someone says they're down bad after a breakup, they may be describing genuine emotional distress.",
-    "\"My bank account is down bad right now.\" — A humorous way of describing financial difficulties.",
-    "\"He's down bad for her.\" — Suggests someone is extremely attracted to another person."
-   ],
-   "at": "2027-01-01T01:56:09.245920Z",
-   "cue": 5
+   "s": 3
   },
   {
-   "t": "bussy",
+   "t": "lowkey",
    "n": 1,
    "src": [
     "google_news"
@@ -355,6 +385,14 @@
    "s": 3
   },
   {
+   "t": "i don",
+   "n": 1,
+   "src": [
+    "google_news"
+   ],
+   "s": 3
+  },
+  {
    "t": "in my opinion",
    "n": 1,
    "src": [
@@ -364,22 +402,6 @@
   },
   {
    "t": "because they can",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "gooner",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "grinding",
    "n": 1,
    "src": [
     "google_news"
@@ -411,14 +433,6 @@
    "s": 3
   },
   {
-   "t": "pookie",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
    "t": "s viral",
    "n": 1,
    "src": [
@@ -427,7 +441,7 @@
    "s": 3
   },
   {
-   "t": "larping",
+   "t": "no ragebait me",
    "n": 1,
    "src": [
     "google_news"
@@ -435,34 +449,10 @@
    "s": 3
   },
   {
-   "t": "lion behavior",
+   "t": "perhaps fra",
    "n": 1,
    "src": [
     "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "lion",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "bt mat de",
-   "n": 1,
-   "src": [
-    "google_news"
-   ],
-   "s": 3
-  },
-  {
-   "t": "chicken banana",
-   "n": 1,
-   "src": [
-    "bing_news"
    ],
    "s": 3
   },
@@ -475,7 +465,15 @@
    "s": 3
   },
   {
-   "t": "wfh",
+   "t": "face card",
+   "n": 1,
+   "src": [
+    "bing_news"
+   ],
+   "s": 3
+  },
+  {
+   "t": "maxxing",
    "n": 1,
    "src": [
     "bing_news"
